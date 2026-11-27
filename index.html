@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O'yinli Ta'lim Platformasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+  :root{
+    /* Mazmun Xalqaro Maktabi brand navy + glass palette */
+    --navy-deep:#010a24; --navy:#013183; --navy-light:#0a4bb8; --gold:#f2b84b;
+    --glass-bg:rgba(255,255,255,.08); --glass-bg-strong:rgba(255,255,255,.14);
+    --glass-border:rgba(255,255,255,.28); --glass-border-soft:rgba(255,255,255,.14);
+    --card:rgba(255,255,255,.95); --card-soft:rgba(255,255,255,.9);
+    --accent1:#f2b84b; --accent2:#ff6fa5; --accent3:#2dd4bf; --accent4:#4f8ef7; --accent5:#a78bfa; --accent6:#fb7185;
+    --text-dark:#0b1430; --text-light:#f4f7ff;
+    --radius:22px;
+    --shadow: 0 20px 50px -10px rgba(0,8,40,.55);
+    --blur:22px;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;height:100%;}
+  body{
+    font-family:'Nunito',sans-serif;
+    background:
+      radial-gradient(1200px 800px at 10% -10%, #0a4bb8 0%, transparent 60%),
+      radial-gradient(1000px 700px at 110% 10%, #013183 0%, transparent 55%),
+      radial-gradient(900px 900px at 50% 120%, #000c2e 0%, transparent 60%),
+      linear-gradient(160deg,var(--navy-deep),var(--navy) 55%,#000818);
+    background-attachment:fixed;
+    color:var(--text-light);
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+  }
+  /* ---- Floating liquid-glass blobs for depth ---- */
+  .bg-blob{
+    position:fixed; border-radius:50%; filter:blur(70px); opacity:.45; z-index:0; pointer-events:none;
+    will-change:transform; animation:float 16s var(--ease) infinite alternate;
+  }
+  .bg-blob.b1{width:420px; height:420px; top:-120px; left:-100px; background:#0a4bb8; animation-duration:19s;}
+  .bg-blob.b2{width:360px; height:360px; bottom:-140px; right:-80px; background:#f2b84b; opacity:.22; animation-duration:23s; animation-delay:-5s;}
+  .bg-blob.b3{width:300px; height:300px; top:40%; right:10%; background:#a78bfa; opacity:.18; animation-duration:27s; animation-delay:-11s;}
+  @keyframes float{
+    0%{transform:translate(0,0) scale(1);}
+    50%{transform:translate(30px,-25px) scale(1.08);}
+    100%{transform:translate(-20px,20px) scale(.96);}
+  }
+  h1,h2,h3,.title-font{font-family:'Baloo 2',cursive;}
+  #app{min-height:100vh; display:flex; flex-direction:column; position:relative; z-index:1;}
+
+  /* ===== Liquid Glass base ===== */
+  .glass{
+    background:var(--glass-bg);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(180%);
+    backdrop-filter: blur(var(--blur)) saturate(180%);
+    border:1px solid var(--glass-border);
+    box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 -1px 0 rgba(0,0,0,.15) inset, var(--shadow);
+  }
+
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 34px; position:sticky; top:0; z-index:50;
+    background:rgba(1,10,36,.45);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .brand{display:flex; align-items:center; gap:14px; cursor:pointer;}
+  .brand .logo-badge{
+    width:46px; height:46px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+    font-family:'Baloo 2',cursive; font-weight:800; font-size:20px; color:#fff;
+    background:linear-gradient(145deg,var(--navy-light),var(--navy) 60%,var(--navy-deep));
+    border:1px solid rgba(255,255,255,.35);
+    box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 6px 16px rgba(0,0,0,.4);
+  }
+  .brand .brand-text{display:flex; flex-direction:column; line-height:1.1;}
+  .brand span.main{font-size:21px; font-weight:800;}
+  .brand span.sub{font-size:11px; opacity:.6; font-weight:700; letter-spacing:.04em; text-transform:uppercase;}
+  .nav-btns{display:flex; gap:10px;}
+  .btn{
+    border:none; cursor:pointer; font-family:'Nunito',sans-serif; font-weight:700;
+    padding:12px 22px; border-radius:16px; font-size:15px; color:#fff;
+    position:relative; overflow:hidden;
+    background:var(--glass-bg-strong);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    backdrop-filter: blur(14px) saturate(180%);
+    border:1px solid var(--glass-border);
+    box-shadow:0 1px 0 rgba(255,255,255,.3) inset, 0 6px 18px -6px rgba(0,0,0,.5);
+    transition:transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease);
+    will-change:transform;
+  }
+  .btn:hover{transform:translateY(-2px); background:rgba(255,255,255,.22);}
+  .btn:active{transform:translateY(1px) scale(.98);}
+  .btn-ghost{background:rgba(255,255,255,.08);}
+  .btn-primary{background:linear-gradient(135deg,rgba(79,142,247,.55),rgba(79,142,247,.25));}
+  .btn-green{background:linear-gradient(135deg,rgba(45,212,191,.55),rgba(45,212,191,.25));}
+  .btn-orange{background:linear-gradient(135deg,rgba(242,184,75,.6),rgba(242,184,75,.28)); color:#2b1c00;}
+  .btn-pink{background:linear-gradient(135deg,rgba(255,111,165,.55),rgba(255,111,165,.25));}
+  .btn-purple{background:linear-gradient(135deg,rgba(167,139,250,.55),rgba(167,139,250,.25));}
+  .btn-red{background:linear-gradient(135deg,rgba(251,113,133,.55),rgba(251,113,133,.25));}
+
+  main{flex:1; padding:36px; max-width:1300px; margin:0 auto; width:100%;}
+  .hero{text-align:center; margin-bottom:34px;}
+  .hero h1{font-size:46px; margin:0 0 10px; text-shadow:0 2px 18px rgba(0,0,0,.4);}
+  .hero p{font-size:19px; opacity:.78; margin:0;}
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:22px;
+  }
+  .card{
+    background:var(--glass-bg);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(180%);
+    backdrop-filter: blur(var(--blur)) saturate(180%);
+    border:1px solid var(--glass-border);
+    color:var(--text-light); border-radius:var(--radius);
+    padding:30px 20px; cursor:pointer;
+    box-shadow:0 1px 0 rgba(255,255,255,.3) inset, var(--shadow);
+    transition:transform .4s var(--ease), box-shadow .4s var(--ease), background .4s var(--ease);
+    text-align:center; position:relative; overflow:hidden; will-change:transform;
+  }
+  .card::before{
+    content:''; position:absolute; inset:0; opacity:0; border-radius:inherit;
+    background:linear-gradient(135deg, rgba(255,255,255,.35), transparent 60%);
+    transition:opacity .4s var(--ease);
+  }
+  .card:hover{transform:translateY(-8px) scale(1.015); background:rgba(255,255,255,.14); box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 28px 60px -12px rgba(0,8,40,.65);}
+  .card:hover::before{opacity:1;}
+  .card .emoji{font-size:54px; display:block; margin-bottom:10px; filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));}
+  .card h3{margin:0 0 6px; font-size:22px;}
+  .card p{margin:0; font-size:14px; opacity:.65;}
+  .card .stripe{position:absolute; top:0; left:0; right:0; height:3px; opacity:.9;}
+  .section-title{font-size:28px; margin:0 0 20px; display:flex; align-items:center; gap:12px;}
+  .back-row{display:flex; align-items:center; gap:14px; margin-bottom:22px; flex-wrap:wrap;}
+  .pill{
+    display:inline-block; padding:7px 18px; border-radius:999px;
+    background:var(--glass-bg-strong); border:1px solid var(--glass-border-soft);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    font-size:14px; font-weight:700;
+  }
+  /* ---- Game cards (within subject view) ---- */
+  .game-card{ }
+  /* ---- Jeopardy / Quiz Battle ---- */
+  .board{display:flex; flex-direction:column; gap:10px;}
+  .board-row{display:grid; gap:10px;}
+  .cell{
+    background:rgba(79,142,247,.28); color:#fff; border-radius:16px; display:flex; align-items:center; justify-content:center;
+    font-size:26px; font-weight:800; cursor:pointer; min-height:72px;
+    border:1px solid rgba(255,255,255,.25);
+    -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%);
+    box-shadow:0 1px 0 rgba(255,255,255,.3) inset, 0 10px 24px -8px rgba(0,8,40,.5);
+    transition:transform .3s var(--ease), background .3s var(--ease); will-change:transform;
+  }
+  .cell:hover{transform:scale(1.045) translateY(-2px); background:rgba(79,142,247,.42);}
+  .cell.used{background:rgba(255,255,255,.04); color:rgba(255,255,255,.2); cursor:default; box-shadow:none; border-color:rgba(255,255,255,.08);}
+  .cell.used:hover{transform:none;}
+  .cell.header{background:transparent; box-shadow:none; border:none; font-size:18px; cursor:default; color:var(--text-light); -webkit-backdrop-filter:none; backdrop-filter:none;}
+  .cell.header:hover{transform:none;}
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(1,8,30,.6);
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    display:flex; align-items:center; justify-content:center;
+    z-index:200; padding:20px; animation:fadeIn .3s var(--ease);
+  }
+  @keyframes fadeIn{from{opacity:0;} to{opacity:1;}}
+  .modal{
+    background:rgba(255,255,255,.14);
+    -webkit-backdrop-filter: blur(30px) saturate(190%); backdrop-filter: blur(30px) saturate(190%);
+    border:1px solid rgba(255,255,255,.35);
+    color:var(--text-light); border-radius:28px; padding:46px; max-width:720px; width:100%;
+    text-align:center; box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 30px 70px -10px rgba(0,0,0,.6);
+    animation:popIn .4s var(--ease);
+  }
+  @keyframes popIn{from{opacity:0; transform:scale(.92) translateY(14px);} to{opacity:1; transform:scale(1) translateY(0);}}
+  .modal .points{font-size:16px; font-weight:800; color:var(--gold); margin-bottom:10px;}
+  .modal .question{font-size:30px; font-weight:700; margin:10px 0 28px; line-height:1.35;}
+  .modal .answer{font-size:24px; font-weight:700; color:var(--accent3); margin:18px 0; display:none;}
+  .modal .answer.show{display:block; animation:popIn .3s var(--ease);}
+  .modal-actions{display:flex; gap:12px; justify-content:center; margin-top:10px; flex-wrap:wrap;}
+  /* ---- Wheel ---- */
+  .wheel-wrap{display:flex; flex-direction:column; align-items:center; gap:26px;}
+  .wheel-outer{position:relative; width:min(420px,80vw); height:min(420px,80vw);}
+  .wheel-pointer{
+    position:absolute; top:-18px; left:50%; transform:translateX(-50%);
+    width:0; height:0; border-left:18px solid transparent; border-right:18px solid transparent;
+    border-top:30px solid var(--gold); z-index:10; filter:drop-shadow(0 3px 6px rgba(0,0,0,.5));
+  }
+  .wheel{
+    width:100%; height:100%; border-radius:50%; position:relative; overflow:hidden;
+    border:1px solid rgba(255,255,255,.4);
+    box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 0 0 10px rgba(255,255,255,.08), var(--shadow);
+    transition:transform 4.5s cubic-bezier(.17,.67,.17,1); will-change:transform;
+  }
+  .wheel-seg{
+    position:absolute; width:50%; height:50%; top:0; left:50%; transform-origin:0% 100%;
+    display:flex; align-items:flex-start; justify-content:center; padding-top:14px;
+    font-size:13px; font-weight:800; color:#fff; text-align:center;
+  }
+  .wheel-seg span{transform:rotate(90deg); display:inline-block; max-width:70px; line-height:1.2;}
+  /* ---- Memory ---- */
+  .memory-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; max-width:720px; margin:0 auto;}
+  .mem-card{
+    aspect-ratio:1/1; border-radius:18px; display:flex; align-items:center; justify-content:center;
+    font-size:15px; font-weight:800; color:#fff; cursor:pointer; text-align:center; padding:8px;
+    user-select:none; border:1px solid rgba(255,255,255,.3);
+    -webkit-backdrop-filter: blur(16px) saturate(170%); backdrop-filter: blur(16px) saturate(170%);
+    background:linear-gradient(145deg, rgba(167,139,250,.5), rgba(79,142,247,.4));
+    box-shadow:0 1px 0 rgba(255,255,255,.3) inset, 0 10px 22px -8px rgba(0,8,40,.5);
+    transition:transform .35s var(--ease), background .35s var(--ease); will-change:transform;
+  }
+  .mem-card:hover{transform:translateY(-3px) scale(1.03);}
+  .mem-card.hidden-face .face{display:none;}
+  .mem-card.flipped,.mem-card.matched{background:rgba(255,255,255,.9); color:var(--text-dark);}
+  .mem-card.matched{opacity:.4; cursor:default;}
+  /* ---- True/False Rush ---- */
+  .tf-wrap{text-align:center;}
+  .tf-question{font-size:32px; font-weight:800; margin:30px 0 40px; min-height:90px; display:flex; align-items:center; justify-content:center;}
+  .tf-btns{display:flex; gap:24px; justify-content:center;}
+  .tf-btn{
+    font-size:26px; font-weight:800; padding:30px 60px; border-radius:24px; border:1px solid rgba(255,255,255,.3); cursor:pointer; color:#fff;
+    -webkit-backdrop-filter: blur(18px) saturate(180%); backdrop-filter: blur(18px) saturate(180%);
+    box-shadow:0 1px 0 rgba(255,255,255,.3) inset, 0 14px 30px -8px rgba(0,8,40,.55);
+    transition:transform .3s var(--ease), background .3s var(--ease); will-change:transform;
+  }
+  .tf-true{background:linear-gradient(135deg, rgba(45,212,191,.55), rgba(45,212,191,.3));}
+  .tf-false{background:linear-gradient(135deg, rgba(251,113,133,.55), rgba(251,113,133,.3));}
+  .tf-btn:hover{transform:translateY(-3px) scale(1.03);}
+  .tf-btn:active{transform:translateY(1px) scale(.98);}
+  .scoreboard{font-size:20px; font-weight:800; margin-bottom:10px;}
+  .feedback{font-size:22px; font-weight:800; min-height:34px; margin-top:16px;}
+  .feedback.ok{color:#5eead4;}
+  .feedback.bad{color:#fca5a5;}
+  /* ---- Editor form ---- */
+  .editor-box{
+    background:rgba(255,255,255,.07);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(180%); backdrop-filter: blur(var(--blur)) saturate(180%);
+    border:1px solid var(--glass-border-soft);
+    color:var(--text-light); border-radius:var(--radius); padding:26px; margin-top:26px;
+    box-shadow:0 1px 0 rgba(255,255,255,.25) inset, var(--shadow);
+  }
+  .editor-box h4{margin-top:0;}
+  .form-row{display:flex; flex-direction:column; gap:6px; margin-bottom:14px;}
+  .form-row label{font-weight:700; font-size:14px; opacity:.85;}
+  .form-row input, .form-row textarea, .form-row select{
+    padding:11px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.25); font-family:inherit; font-size:15px;
+    background:rgba(255,255,255,.08); color:var(--text-light);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
+  .form-row input::placeholder, .form-row textarea::placeholder{color:rgba(255,255,255,.4);}
+  .form-row select option{color:#000;}
+  .empty-state{text-align:center; padding:60px 20px; opacity:.85;}
+  .empty-state .emoji{font-size:60px;}
+  footer{text-align:center; padding:18px; font-size:13px; opacity:.45;}
+  /* ---- Auth / Login ---- */
+  .auth-wrap{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; position:relative; z-index:1;}
+  .auth-card{
+    width:100%; max-width:420px; padding:42px 36px;
+    background:var(--glass-bg); -webkit-backdrop-filter: blur(var(--blur)) saturate(180%); backdrop-filter: blur(var(--blur)) saturate(180%);
+    border:1px solid var(--glass-border); border-radius:28px;
+    box-shadow:0 1px 0 rgba(255,255,255,.35) inset, var(--shadow); text-align:center;
+  }
+  .auth-card .logo-badge{width:62px; height:62px; font-size:26px; border-radius:18px; margin:0 auto 18px;}
+  .auth-card h2{margin:0 0 6px; font-size:26px;}
+  .auth-card p.sub-txt{margin:0 0 28px; opacity:.65; font-size:14px;}
+  .auth-card .form-row{text-align:left;}
+  .auth-error{color:#fca5a5; font-size:14px; font-weight:700; min-height:20px; margin-bottom:6px;}
+  .auth-switch{margin-top:18px; font-size:14px; opacity:.75;}
+  .auth-switch a{color:var(--accent4); font-weight:700; cursor:pointer; text-decoration:underline;}
+  .full-btn{width:100%; justify-content:center; display:flex; padding:14px 22px; font-size:16px;}
+  .teacher-tag{display:flex; align-items:center; gap:8px; font-size:13px; opacity:.75; font-weight:700;}
+  /* ---- Books ---- */
+  .book-card{ text-align:left; }
+  .book-card h3{font-size:19px;}
+  .book-card p{opacity:.7; font-size:13px; max-height:54px; overflow:hidden;}
+  .add-book-card{ display:flex; align-items:center; justify-content:center; flex-direction:column; border-style:dashed; opacity:.85; }
+  .add-book-card .emoji{opacity:.8;}
+  .loader-row{ text-align:center; padding:40px; opacity:.7; }
+  @media (max-width:640px){
+    .hero h1{font-size:30px;}
+    main{padding:20px;}
+    .modal{padding:26px;}
+    .modal .question{font-size:22px;}
+    .tf-btn{padding:20px 30px; font-size:20px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .bg-blob{animation:none;}
+    .card,.btn,.cell,.mem-card,.tf-btn{transition:none;}
+  }
+</style>
+</head>
+<body>
+<div class="bg-blob b1"></div>
+<div class="bg-blob b2"></div>
+<div class="bg-blob b3"></div>
+<div id="app"></div>
+
+<script>
+/* =========================================================
+   SUPABASE — login va kitoblar shu orqali saqlanadi
+   ========================================================= */
+const SUPABASE_URL = "https://bcqpfxwtlgxmunzgfibq.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Pr2l6QO9NuJFnAQMnisZAg_snri4wY2";
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+let currentUser = null;
+
+/* =========================================================
+   CONTENT — fanlar, mavzular va o'yin savollari shu yerda.
+   Yangi fan/o'yin qo'shish uchun shu obyektga ma'lumot qo'shing.
+   ========================================================= */
+const CONTENT = {
+  subjects: [
+    { id:"math", title:"Matematika", emoji:"🔢", color:"#3b82f6" },
+    { id:"adabiyot", title:"Adabiyot", emoji:"📖", color:"#ec4899" },
+    { id:"tarix", title:"Tarix", emoji:"🏺", color:"#f59e0b" },
+    { id:"ingliz", title:"Ingliz tili", emoji:"🇬🇧", color:"#10b981" },
+    { id:"biologiya", title:"Biologiya", emoji:"🧬", color:"#8b5cf6" },
+    { id:"geografiya", title:"Geografiya", emoji:"🌍", color:"#ef4444" }
+  ],
+
+  games: [
+    { id:"quizbattle", title:"Bilimlar Jangi", emoji:"🏆", desc:"Toifa va ball tanlab savolga javob bering (Jeopardy uslubida)" },
+    { id:"wheel", title:"Omad G'ildiragi", emoji:"🎡", desc:"G'ildirakni aylantiring — chiqqan savolga javob bering" },
+    { id:"memory", title:"Juftlikni Top", emoji:"🧩", desc:"Atama va ta'rifni mos qiling" },
+    { id:"tfrush", title:"To'g'ri yoki Noto'g'ri", emoji:"⚡", desc:"Tezkor va qiziqarli viktorina" }
+  ],
+
+  /* Har bir fan uchun namuna (demo) ma'lumotlar.
+     Formatga rioya qilib, shu yerga o'z savollaringizni qo'shishingiz mumkin. */
+  data: {
+    math: {
+      quizbattle: {
+        categories: ["Amallar","Geometriya","Tenglamalar"],
+        points: [100,200,300],
+        cells: {
+          "Amallar-100": {q:"7 × 8 = ?", a:"56"},
+          "Amallar-200": {q:"144 ni 12 ga bo'lsak nechchi bo'ladi?", a:"12"},
+          "Amallar-300": {q:"25 ning kvadrat ildizi nechchiga teng?", a:"5"},
+          "Geometriya-100": {q:"Kvadratning nechta tomoni bor?", a:"4 ta"},
+          "Geometriya-200": {q:"Uchburchakning burchaklari yig'indisi?", a:"180°"},
+          "Geometriya-300": {q:"Doiraning yarim diametri qanday ataladi?", a:"Radius"},
+          "Tenglamalar-100": {q:"x + 5 = 10, x = ?", a:"5"},
+          "Tenglamalar-200": {q:"2x = 18, x = ?", a:"9"},
+          "Tenglamalar-300": {q:"3x - 4 = 11, x = ?", a:"5"}
+        }
+      },
+      wheel: [
+        {q:"10 ning 3-darajasi nechchiga teng?", a:"1000"},
+        {q:"Juft son misol keltiring", a:"Masalan: 2, 4, 6"},
+        {q:"1 soatda nechta daqiqa bor?", a:"60"}
+      ],
+      memory: [
+        {term:"Perimetr", def:"Shaklning barcha tomonlari yig'indisi"},
+        {term:"Yuza", def:"Shakl egallagan maydon"},
+        {term:"Diametr", def:"Doiraning eng uzun kesmasi"},
+        {term:"Bo'luvchi", def:"Sonni qoldiqsiz bo'ladigan son"}
+      ],
+      tfrush: [
+        {q:"2 + 2 = 5", a:false},
+        {q:"10 soni juft son", a:true},
+        {q:"Uchburchakda 4 ta tomon bor", a:false},
+        {q:"1 kilometr = 1000 metr", a:true}
+      ]
+    },
+    adabiyot: {
+      quizbattle: { categories:["Mualliflar","Asarlar","Janrlar"], points:[100,200,300], cells:{} },
+      wheel: [{q:"Sizning sevimli kitobingiz qaysi?", a:"Javobingizni ayting"}],
+      memory: [{term:"Doston", def:"Katta hajmdagi she'riy asar"}],
+      tfrush: [{q:"Roman — bu qisqa hikoya", a:false}]
+    },
+    tarix: {
+      quizbattle: { categories:["Voqealar","Shaxslar","Sanalar"], points:[100,200,300], cells:{} },
+      wheel: [{q:"O'zbekiston mustaqilligi qachon e'lon qilindi?", a:"1991-yil 1-sentabr"}],
+      memory: [{term:"Imperiya", def:"Ko'plab xalqlarni birlashtirgan katta davlat"}],
+      tfrush: [{q:"Tarix — o'tmish haqidagi fan", a:true}]
+    },
+    ingliz: {
+      quizbattle: { categories:["Grammar","Vocabulary","Verbs"], points:[100,200,300], cells:{
+        "Grammar-100":{q:"'I ___ a student.' (to be)", a:"am"},
+        "Vocabulary-100":{q:"Translate: Kitob", a:"Book"}
+      }},
+      wheel: [{q:"What is the past tense of 'go'?", a:"went"}],
+      memory: [{term:"Apple", def:"Olma"},{term:"House", def:"Uy"}],
+      tfrush: [{q:"'Cat' is a verb", a:false}]
+    },
+    biologiya: {
+      quizbattle: { categories:["Hujayra","O'simliklar","Hayvonlar"], points:[100,200,300], cells:{} },
+      wheel: [{q:"Fotosintez qayerda sodir bo'ladi?", a:"Barglarda (xlorofillda)"}],
+      memory: [{term:"DNK", def:"Irsiy ma'lumotni saqlovchi molekula"}],
+      tfrush: [{q:"Odam o'simlik hisoblanadi", a:false}]
+    },
+    geografiya: {
+      quizbattle: { categories:["Qit'alar","Daryolar","Davlatlar"], points:[100,200,300], cells:{} },
+      wheel: [{q:"Dunyodagi eng uzun daryo?", a:"Nil daryosi"}],
+      memory: [{term:"Kontinent", def:"Katta quruqlik massasi"}],
+      tfrush: [{q:"Tinch okeani eng kichik okean", a:false}]
+    }
+  }
+};
+
+/* =========================================================
+   STATE va localStorage orqali qo'shimcha kontent
+   ========================================================= */
+let state = { view:"loading", subject:null, game:null, book:null };
+
+function storageKey(subjectId, gameId){ return `otp_${subjectId}_${gameId}`; }
+
+function getExtra(subjectId, gameId){
+  try{
+    const raw = localStorage.getItem(storageKey(subjectId,gameId));
+    return raw ? JSON.parse(raw) : null;
+  }catch(e){ return null; }
+}
+function saveExtra(subjectId, gameId, data){
+  try{ localStorage.setItem(storageKey(subjectId,gameId), JSON.stringify(data)); }catch(e){}
+}
+
+function getGameData(subjectId, gameId){
+  const base = (CONTENT.data[subjectId] && CONTENT.data[subjectId][gameId]) || (gameId==='quizbattle' ? {categories:[],points:[],cells:{}} : []);
+  const extra = getExtra(subjectId, gameId);
+  if(!extra) return base;
+  if(gameId==='quizbattle'){
+    const merged = JSON.parse(JSON.stringify(base));
+    (extra.categories||[]).forEach(c=>{ if(!merged.categories.includes(c)) merged.categories.push(c); });
+    Object.assign(merged.cells, extra.cells||{});
+    return merged;
+  }
+  return base.concat(extra);
+}
+
+/* =========================================================
+   RENDER ROUTER
+   ========================================================= */
+const app = document.getElementById('app');
+
+function render(){
+  if(state.view==='loading') return renderLoading();
+  if(state.view==='login') return renderLogin();
+  if(state.view==='home') return renderHome();
+  if(state.view==='books') return renderBooks();
+  if(state.view==='subject') return renderSubject();
+  if(state.view==='game') return renderGame();
+}
+
+function renderLoading(){
+  app.innerHTML = `<div class="loader-row">⏳ Yuklanmoqda...</div>`;
+}
+
+function topbar(breadcrumbs){
+  const logoutBtn = currentUser ? `<button class="btn btn-ghost" onclick="doLogout()">🚪 Chiqish</button>` : '';
+  const roleTag = currentUser && currentUser.role==='admin' ? `<span class="pill" style="background:rgba(242,184,75,.3); border-color:rgba(242,184,75,.5)">👑 Admin</span>` : '';
+  const emailTag = currentUser ? `<span class="pill teacher-tag">👤 ${escapeHtml(currentUser.email)}</span>` : '';
+  return `
+  <div class="topbar">
+    <div class="brand" onclick="goHome()">
+      <div class="logo-badge">MXM</div>
+      <div class="brand-text">
+        <span class="main">O'yinli Ta'lim</span>
+        <span class="sub">Mazmun Xalqaro Maktabi</span>
+      </div>
+    </div>
+    <div class="nav-btns">${roleTag} ${emailTag} ${breadcrumbs} ${logoutBtn}</div>
+  </div>`;
+}
+
+function goHome(){ state = {view:'home', subject:null, game:null, book:null}; render(); }
+function goSubject(subjId){ state = {view:'books', subject:subjId, game:null, book:null}; render(); }
+function goBookGames(book){ state.view='subject'; state.book=book; render(); }
+function goGame(gameId){ state.view='game'; state.game=gameId; render(); }
+
+/* =========================================================
+   AUTH
+   ========================================================= */
+async function initAuth(){
+  const { data } = await sb.auth.getSession();
+  if(data && data.session){
+    currentUser = data.session.user;
+    await ensureProfile();
+    state.view = 'home';
+  } else {
+    state.view = 'login';
+  }
+  render();
+}
+
+async function ensureProfile(){
+  if(!currentUser) return;
+  const { data: profile } = await sb.from('profiles').select('*').eq('id', currentUser.id).single();
+  if(profile){
+    currentUser.role = profile.role;
+  } else {
+    const { data: created } = await sb.from('profiles').insert({ id: currentUser.id, email: currentUser.email, role:'teacher' }).select().single();
+    currentUser.role = created ? created.role : 'teacher';
+  }
+}
+
+function renderLogin(){
+  app.innerHTML = `
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <div class="logo-badge">MXM</div>
+        <h2 id="auth-title">O'qituvchi kirishi</h2>
+        <p class="sub-txt">Mazmun Xalqaro Maktabi — o'yinli ta'lim platformasi</p>
+        <div class="auth-error" id="auth-error"></div>
+        <div class="form-row"><label>Email</label><input id="auth-email" type="email" placeholder="ism@maktab.uz"></div>
+        <div class="form-row"><label>Parol</label><input id="auth-pass" type="password" placeholder="••••••••"></div>
+        <button class="btn btn-primary full-btn" id="auth-submit" onclick="handleLogin()">Kirish</button>
+        <div class="auth-switch" id="auth-switch">
+          Hali hisobingiz yo'qmi? <a onclick="toggleAuthMode()">Ro'yxatdan o'tish</a>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+let authMode = 'login';
+function toggleAuthMode(){
+  authMode = authMode==='login' ? 'signup' : 'login';
+  document.getElementById('auth-title').textContent = authMode==='login' ? "O'qituvchi kirishi" : "Ro'yxatdan o'tish";
+  document.getElementById('auth-submit').textContent = authMode==='login' ? "Kirish" : "Ro'yxatdan o'tish";
+  document.getElementById('auth-submit').setAttribute('onclick', authMode==='login' ? 'handleLogin()' : 'handleSignup()');
+  document.getElementById('auth-switch').innerHTML = authMode==='login'
+    ? `Hali hisobingiz yo'qmi? <a onclick="toggleAuthMode()">Ro'yxatdan o'tish</a>`
+    : `Hisobingiz bormi? <a onclick="toggleAuthMode()">Kirish</a>`;
+  document.getElementById('auth-error').textContent = '';
+}
+
+async function handleLogin(){
+  const email = document.getElementById('auth-email').value.trim();
+  const password = document.getElementById('auth-pass').value;
+  const errEl = document.getElementById('auth-error');
+  errEl.textContent = '';
+  if(!email || !password){ errEl.textContent = "Email va parolni kiriting"; return; }
+  const { data, error } = await sb.auth.signInWithPassword({ email, password });
+  if(error){ errEl.textContent = translateAuthError(error.message); return; }
+  currentUser = data.user;
+  await ensureProfile();
+  goHome();
+}
+
+async function handleSignup(){
+  const email = document.getElementById('auth-email').value.trim();
+  const password = document.getElementById('auth-pass').value;
+  const errEl = document.getElementById('auth-error');
+  errEl.textContent = '';
+  if(!email || !password){ errEl.textContent = "Email va parolni kiriting"; return; }
+  if(password.length < 6){ errEl.textContent = "Parol kamida 6 belgidan iborat bo'lishi kerak"; return; }
+  const { data, error } = await sb.auth.signUp({ email, password });
+  if(error){ errEl.textContent = translateAuthError(error.message); return; }
+  if(data.session){
+    currentUser = data.user;
+    await ensureProfile();
+    goHome();
+  } else {
+    errEl.style.color = '#5eead4';
+    errEl.textContent = "Ro'yxatdan o'tish muvaffaqiyatli! Emailingizni tasdiqlang va kiring.";
+  }
+}
+
+function translateAuthError(msg){
+  if(/invalid login credentials/i.test(msg)) return "Email yoki parol noto'g'ri";
+  if(/already registered/i.test(msg)) return "Bu email allaqachon ro'yxatdan o'tgan";
+  if(/email not confirmed/i.test(msg)) return "Avval emailingizni tasdiqlang";
+  return msg;
+}
+
+async function handleGoogleLogin(){
+  const { error } = await sb.auth.signInWithOAuth({
+    provider: 'google',
+    options: { redirectTo: window.location.href }
+  });
+  if(error){
+    const errEl = document.getElementById('auth-error');
+    if(errEl) errEl.textContent = translateAuthError(error.message);
+  }
+}
+
+async function doLogout(){
+  await sb.auth.signOut();
+  currentUser = null;
+  state = {view:'login', subject:null, game:null, book:null};
+  render();
+}
+
+function renderHome(){
+  app.innerHTML = `
+    ${topbar('')}
+    <main>
+      <div class="hero">
+        <h1>Qaysi fanni o'rganamiz? 🚀</h1>
+        <p>Fanni tanlang va o'yin orqali mavzuni mustahkamlang — PC yoki interaktiv doskada ko'rsatish uchun qulay</p>
+      </div>
+      <div class="grid">
+        ${CONTENT.subjects.map(s=>`
+          <div class="card" onclick="goSubject('${s.id}')">
+            <div class="stripe" style="background:${s.color}"></div>
+            <span class="emoji">${s.emoji}</span>
+            <h3>${s.title}</h3>
+            <p>${CONTENT.games.length} ta o'yin mavjud</p>
+          </div>`).join('')}
+      </div>
+    </main>
+    <footer>O'qituvchilar uchun o'yinli ta'lim platformasi</footer>
+  `;
+}
+
+/* ================= BOOKS (Supabase) ================= */
+async function renderBooks(){
+  const subj = CONTENT.subjects.find(s=>s.id===state.subject);
+  app.innerHTML = `
+    ${topbar(`<button class="btn btn-ghost" onclick="goHome()">⟵ Bosh sahifa</button>`)}
+    <main>
+      <div class="back-row"><span class="pill">${subj.emoji} ${subj.title}</span></div>
+      <h2 class="section-title">📚 Kitob/Mavzu tanlang</h2>
+      <div class="grid" id="books-grid"><div class="loader-row">⏳ Yuklanmoqda...</div></div>
+      <div class="editor-box" id="add-book-box">
+        <h4>➕ Yangi kitob/mavzu qo'shish</h4>
+        <div class="form-row"><label>Nomi</label><input id="book-title" placeholder="Masalan: Alpomish dostoni"></div>
+        <div class="form-row"><label>Matn/kontent (ixtiyoriy — slayd generatori uchun)</label><textarea id="book-content" rows="4" placeholder="Kitob yoki mavzu matnini shu yerga joylashtiring..."></textarea></div>
+        <button class="btn btn-purple" onclick="addBook('${subj.id}')">Saqlash</button>
+      </div>
+    </main>
+  `;
+  await loadBooks(subj.id);
+}
+
+async function loadBooks(subjectId){
+  const grid = document.getElementById('books-grid');
+  const { data, error } = await sb.from('books').select('*').eq('subject', subjectId).order('created_at', { ascending:false });
+  if(error){ grid.innerHTML = `<div class="loader-row">Xatolik: ${escapeHtml(error.message)}</div>`; return; }
+  if(!data || data.length===0){
+    grid.innerHTML = `<div class="empty-state"><div class="emoji">📖</div><h3>Hali kitob qo'shilmagan</h3><p>Quyidagi shakl orqali birinchi kitobni qo'shing</p></div>`;
+    return;
+  }
+  grid.innerHTML = data.map(b=>`
+    <div class="card book-card" onclick='goBookGames(${JSON.stringify(b).replace(/'/g,"&#39;")})'>
+      <span class="emoji">📘</span>
+      <h3>${escapeHtml(b.title)}</h3>
+      <p>${escapeHtml((b.content||'').slice(0,80))}</p>
+    </div>
+  `).join('');
+}
+
+async function addBook(subjectId){
+  const title = document.getElementById('book-title').value.trim();
+  const content = document.getElementById('book-content').value.trim();
+  if(!title){ alert("Iltimos, nomini kiriting"); return; }
+  const { error } = await sb.from('books').insert({ subject: subjectId, title, content, teacher_id: currentUser.id });
+  if(error){ alert("Xatolik: " + error.message); return; }
+  document.getElementById('book-title').value = '';
+  document.getElementById('book-content').value = '';
+  await loadBooks(subjectId);
+}
+
+function escapeHtml(str){
+  return String(str).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderSubject(){
+  const subj = CONTENT.subjects.find(s=>s.id===state.subject);
+  const book = state.book;
+  app.innerHTML = `
+    ${topbar(`<button class="btn btn-ghost" onclick="goSubject('${subj.id}')">⟵ Kitoblar</button><button class="btn btn-ghost" onclick="goHome()">🏠 Bosh sahifa</button>`)}
+    <main>
+      <div class="back-row">
+        <span class="pill">${subj.emoji} ${subj.title}</span>
+        ${book ? `<span class="pill">📘 ${escapeHtml(book.title)}</span>` : ''}
+      </div>
+      <h2 class="section-title">O'yinni tanlang</h2>
+      <div class="grid">
+        ${CONTENT.games.map(g=>`
+          <div class="card game-card" onclick="goGame('${g.id}')">
+            <span class="emoji">${g.emoji}</span>
+            <h3>${g.title}</h3>
+            <p>${g.desc}</p>
+          </div>`).join('')}
+      </div>
+    </main>
+  `;
+}
+
+function renderGame(){
+  const subj = CONTENT.subjects.find(s=>s.id===state.subject);
+  const game = CONTENT.games.find(g=>g.id===state.game);
+  const headerBtns = `
+    <button class="btn btn-ghost" onclick="goSubject('${subj.id}')">⟵ ${subj.title}</button>
+    <button class="btn btn-ghost" onclick="goHome()">🏠 Bosh sahifa</button>
+  `;
+  app.innerHTML = `
+    ${topbar(headerBtns)}
+    <main>
+      <div class="back-row"><span class="pill">${subj.emoji} ${subj.title}</span><span class="pill">${game.emoji} ${game.title}</span></div>
+      <div id="game-root"></div>
+    </main>
+  `;
+  const root = document.getElementById('game-root');
+  if(state.game==='quizbattle') return renderQuizBattle(root, subj.id);
+  if(state.game==='wheel') return renderWheel(root, subj.id);
+  if(state.game==='memory') return renderMemory(root, subj.id);
+  if(state.game==='tfrush') return renderTFRush(root, subj.id);
+}
+
+/* ================= QUIZ BATTLE (Jeopardy) ================= */
+function renderQuizBattle(root, subjectId){
+  const data = getGameData(subjectId,'quizbattle');
+  const used = (renderQuizBattle._used = renderQuizBattle._used||{});
+  used[subjectId] = used[subjectId] || new Set();
+
+  if(!data.categories || data.categories.length===0){
+    root.innerHTML = emptyState('quizbattle', subjectId);
+    attachEditorQuiz(subjectId);
+    return;
+  }
+
+  const cols = data.categories.length;
+  root.innerHTML = `
+    <h2 class="section-title">🏆 Bilimlar Jangi</h2>
+    <div class="board">
+      <div class="board-row" style="grid-template-columns:repeat(${cols},1fr)">
+        ${data.categories.map(c=>`<div class="cell header">${c}</div>`).join('')}
+      </div>
+      ${data.points.map(p=>`
+        <div class="board-row" style="grid-template-columns:repeat(${cols},1fr)">
+          ${data.categories.map(c=>{
+            const key = `${c}-${p}`;
+            const isUsed = used[subjectId].has(key);
+            const exists = data.cells[key];
+            return `<div class="cell ${isUsed||!exists?'used':''}" ${exists && !isUsed ? `onclick="openCell('${subjectId}','${key.replace(/'/g,"\\'")}')"`:''}>${isUsed||!exists?'':p}</div>`;
+          }).join('')}
+        </div>`).join('')}
+    </div>
+    <div id="editor-slot"></div>
+  `;
+  window.openCell = (subjectId, key)=>{
+    const d = getGameData(subjectId,'quizbattle');
+    const cell = d.cells[key];
+    if(!cell) return;
+    showModal(`
+      <div class="points">${key.split('-')[1]} ball</div>
+      <div class="question">${cell.q}</div>
+      <div class="answer" id="ans-area">${cell.a}</div>
+      <div class="modal-actions">
+        <button class="btn btn-green" onclick="document.getElementById('ans-area').classList.add('show')">Javobni ko'rsatish</button>
+        <button class="btn btn-primary" onclick="markUsed('${subjectId}','${key.replace(/'/g,"\\'")}')">Yopish</button>
+      </div>
+    `);
+  };
+  window.markUsed = (subjectId,key)=>{
+    renderQuizBattle._used[subjectId].add(key);
+    closeModal();
+    renderQuizBattle(root, subjectId);
+  };
+  attachEditorQuiz(subjectId);
+}
+function attachEditorQuiz(subjectId){
+  const slot = document.getElementById('editor-slot');
+  if(!slot) return;
+  slot.innerHTML = `
+    <div class="editor-box">
+      <h4>➕ Yangi savol qo'shish (Bilimlar Jangi)</h4>
+      <div class="form-row"><label>Toifa nomi</label><input id="qb-cat" placeholder="Masalan: Hayvonot dunyosi"></div>
+      <div class="form-row"><label>Ball (100/200/300)</label><select id="qb-pts"><option>100</option><option>200</option><option>300</option></select></div>
+      <div class="form-row"><label>Savol</label><textarea id="qb-q" rows="2"></textarea></div>
+      <div class="form-row"><label>Javob</label><input id="qb-a"></div>
+      <button class="btn btn-purple" onclick="addQuizCell('${subjectId}')">Saqlash</button>
+    </div>`;
+}
+window.addQuizCell = (subjectId)=>{
+  const cat = document.getElementById('qb-cat').value.trim();
+  const pts = document.getElementById('qb-pts').value;
+  const q = document.getElementById('qb-q').value.trim();
+  const a = document.getElementById('qb-a').value.trim();
+  if(!cat || !q || !a){ alert("Iltimos, barcha maydonlarni to'ldiring"); return; }
+  const extra = getExtra(subjectId,'quizbattle') || {categories:[],points:[100,200,300],cells:{}};
+  if(!extra.categories.includes(cat)) extra.categories.push(cat);
+  extra.cells[`${cat}-${pts}`] = {q,a};
+  saveExtra(subjectId,'quizbattle',extra);
+  renderQuizBattle(document.getElementById('game-root'), subjectId);
+};
+
+/* ================= WHEEL ================= */
+const WHEEL_COLORS = ['#3b82f6','#ec4899','#10b981','#f59e0b','#8b5cf6','#ef4444','#06b6d4','#f97316'];
+function renderWheel(root, subjectId){
+  const items = getGameData(subjectId,'wheel');
+  if(!items || items.length===0){
+    root.innerHTML = emptyState('wheel', subjectId);
+    attachEditorWheel(subjectId);
+    return;
+  }
+  const n = items.length;
+  const seg = 360/n;
+  let segsHtml = '';
+  for(let i=0;i<n;i++){
+    const rotate = seg*i;
+    segsHtml += `<div class="wheel-seg" style="transform:rotate(${rotate}deg); background:${WHEEL_COLORS[i%WHEEL_COLORS.length]}; clip-path:polygon(0 0, 100% 0, 100% 100%);">
+      <span style="transform:rotate(${90-seg/2}deg)">${(i+1)}</span>
+    </div>`;
+  }
+  root.innerHTML = `
+    <h2 class="section-title">🎡 Omad G'ildiragi</h2>
+    <div class="wheel-wrap">
+      <div class="wheel-outer">
+        <div class="wheel-pointer"></div>
+        <div class="wheel" id="wheel-el">${segsHtml}</div>
+      </div>
+      <button class="btn btn-orange" style="font-size:20px;padding:16px 40px" onclick="spinWheel('${subjectId}')">🎯 Aylantirish</button>
+    </div>
+    <div id="editor-slot"></div>
+  `;
+  attachEditorWheel(subjectId);
+}
+window.spinWheel = (subjectId)=>{
+  const items = getGameData(subjectId,'wheel');
+  const n = items.length;
+  const wheelEl = document.getElementById('wheel-el');
+  const idx = Math.floor(Math.random()*n);
+  const seg = 360/n;
+  const targetAngle = 360*5 + (360 - (idx*seg + seg/2));
+  wheelEl.style.transform = `rotate(${targetAngle}deg)`;
+  setTimeout(()=>{
+    const item = items[idx];
+    showModal(`
+      <div class="points">Savol</div>
+      <div class="question">${item.q}</div>
+      <div class="answer" id="ans-area">${item.a}</div>
+      <div class="modal-actions">
+        <button class="btn btn-green" onclick="document.getElementById('ans-area').classList.add('show')">Javobni ko'rsatish</button>
+        <button class="btn btn-primary" onclick="closeModal()">Yopish</button>
+      </div>
+    `);
+  }, 4600);
+};
+function attachEditorWheel(subjectId){
+  const container = document.querySelector('main');
+  let slot = document.getElementById('editor-slot');
+  if(!slot) return;
+  slot.innerHTML = `
+    <div class="editor-box">
+      <h4>➕ Yangi savol qo'shish (G'ildirak)</h4>
+      <div class="form-row"><label>Savol</label><textarea id="wh-q" rows="2"></textarea></div>
+      <div class="form-row"><label>Javob</label><input id="wh-a"></div>
+      <button class="btn btn-purple" onclick="addWheelItem('${subjectId}')">Saqlash</button>
+    </div>`;
+}
+window.addWheelItem = (subjectId)=>{
+  const q = document.getElementById('wh-q').value.trim();
+  const a = document.getElementById('wh-a').value.trim();
+  if(!q||!a){ alert("Iltimos, savol va javobni kiriting"); return; }
+  const extra = getExtra(subjectId,'wheel') || [];
+  extra.push({q,a});
+  saveExtra(subjectId,'wheel',extra);
+  renderWheel(document.getElementById('game-root'), subjectId);
+};
+
+/* ================= MEMORY MATCH ================= */
+function renderMemory(root, subjectId){
+  const pairs = getGameData(subjectId,'memory');
+  if(!pairs || pairs.length===0){
+    root.innerHTML = emptyState('memory', subjectId);
+    attachEditorMemory(subjectId);
+    return;
+  }
+  let cards = [];
+  pairs.forEach((p,i)=>{
+    cards.push({key:`t${i}`, face:p.term, pairId:i});
+    cards.push({key:`d${i}`, face:p.def, pairId:i});
+  });
+  cards = cards.sort(()=>Math.random()-0.5);
+  renderMemory._state = { cards, flipped:[], matched:new Set(), locked:false };
+
+  root.innerHTML = `
+    <h2 class="section-title">🧩 Juftlikni Top</h2>
+    <div class="scoreboard">Topilgan juftliklar: <span id="mem-score">0</span> / ${pairs.length}</div>
+    <div class="memory-grid" id="mem-grid">
+      ${cards.map(c=>`<div class="mem-card hidden-face" data-key="${c.key}" onclick="flipCard('${subjectId}','${c.key}')"><span class="face">${c.face}</span></div>`).join('')}
+    </div>
+    <div id="editor-slot"></div>
+  `;
+  attachEditorMemory(subjectId);
+}
+window.flipCard = (subjectId, key)=>{
+  const st = renderMemory._state;
+  if(st.locked) return;
+  const el = document.querySelector(`.mem-card[data-key="${key}"]`);
+  if(!el || el.classList.contains('matched') || el.classList.contains('flipped')) return;
+  el.classList.remove('hidden-face');
+  el.classList.add('flipped');
+  st.flipped.push(key);
+  if(st.flipped.length===2){
+    st.locked = true;
+    const [k1,k2] = st.flipped;
+    const c1 = st.cards.find(c=>c.key===k1);
+    const c2 = st.cards.find(c=>c.key===k2);
+    if(c1.pairId===c2.pairId){
+      setTimeout(()=>{
+        document.querySelector(`.mem-card[data-key="${k1}"]`).classList.add('matched');
+        document.querySelector(`.mem-card[data-key="${k2}"]`).classList.add('matched');
+        st.matched.add(c1.pairId);
+        document.getElementById('mem-score').textContent = st.matched.size;
+        st.flipped = [];
+        st.locked = false;
+      }, 500);
+    } else {
+      setTimeout(()=>{
+        [k1,k2].forEach(k=>{
+          const e = document.querySelector(`.mem-card[data-key="${k}"]`);
+          e.classList.remove('flipped');
+          e.classList.add('hidden-face');
+        });
+        st.flipped = [];
+        st.locked = false;
+      }, 900);
+    }
+  }
+};
+function attachEditorMemory(subjectId){
+  const slot = document.getElementById('editor-slot');
+  if(!slot) return;
+  slot.innerHTML = `
+    <div class="editor-box">
+      <h4>➕ Yangi juftlik qo'shish</h4>
+      <div class="form-row"><label>Atama</label><input id="mm-term"></div>
+      <div class="form-row"><label>Ta'rif</label><textarea id="mm-def" rows="2"></textarea></div>
+      <button class="btn btn-purple" onclick="addMemoryPair('${subjectId}')">Saqlash</button>
+    </div>`;
+}
+window.addMemoryPair = (subjectId)=>{
+  const term = document.getElementById('mm-term').value.trim();
+  const def = document.getElementById('mm-def').value.trim();
+  if(!term||!def){ alert("Iltimos, atama va ta'rifni kiriting"); return; }
+  const extra = getExtra(subjectId,'memory') || [];
+  extra.push({term,def});
+  saveExtra(subjectId,'memory',extra);
+  renderMemory(document.getElementById('game-root'), subjectId);
+};
+
+/* ================= TRUE/FALSE RUSH ================= */
+function renderTFRush(root, subjectId){
+  const qs = getGameData(subjectId,'tfrush');
+  if(!qs || qs.length===0){
+    root.innerHTML = emptyState('tfrush', subjectId);
+    attachEditorTF(subjectId);
+    return;
+  }
+  const shuffled = qs.slice().sort(()=>Math.random()-0.5);
+  renderTFRush._state = { qs:shuffled, idx:0, score:0 };
+  showTFQuestion(subjectId, root);
+}
+function showTFQuestion(subjectId, root){
+  const st = renderTFRush._state;
+  if(st.idx >= st.qs.length){
+    root.innerHTML = `
+      <div class="tf-wrap">
+        <div class="scoreboard">Yakuniy natija</div>
+        <div class="tf-question">🎉 ${st.score} / ${st.qs.length} to'g'ri!</div>
+        <button class="btn btn-primary" onclick="renderTFRush(document.getElementById('game-root'),'${subjectId}')">Qayta boshlash</button>
+      </div>
+      <div id="editor-slot"></div>
+    `;
+    attachEditorTF(subjectId);
+    return;
+  }
+  const q = st.qs[st.idx];
+  root.innerHTML = `
+    <h2 class="section-title">⚡ To'g'ri yoki Noto'g'ri</h2>
+    <div class="scoreboard">Savol ${st.idx+1} / ${st.qs.length} — Ball: ${st.score}</div>
+    <div class="tf-wrap">
+      <div class="tf-question">${q.q}</div>
+      <div class="tf-btns">
+        <button class="tf-btn tf-true" onclick="answerTF('${subjectId}',true)">✅ TO'G'RI</button>
+        <button class="tf-btn tf-false" onclick="answerTF('${subjectId}',false)">❌ NOTO'G'RI</button>
+      </div>
+      <div class="feedback" id="tf-feedback"></div>
+    </div>
+    <div id="editor-slot"></div>
+  `;
+  attachEditorTF(subjectId);
+}
+window.answerTF = (subjectId, choice)=>{
+  const st = renderTFRush._state;
+  const q = st.qs[st.idx];
+  const correct = choice === q.a;
+  if(correct) st.score++;
+  const fb = document.getElementById('tf-feedback');
+  fb.textContent = correct ? "To'g'ri! ✅" : `Noto'g'ri. To'g'ri javob: ${q.a ? "TO'G'RI" : "NOTO'G'RI"}`;
+  fb.className = 'feedback ' + (correct?'ok':'bad');
+  st.idx++;
+  setTimeout(()=>showTFQuestion(subjectId, document.getElementById('game-root')), 1200);
+};
+function attachEditorTF(subjectId){
+  const slot = document.getElementById('editor-slot');
+  if(!slot) return;
+  slot.innerHTML = `
+    <div class="editor-box">
+      <h4>➕ Yangi savol qo'shish</h4>
+      <div class="form-row"><label>Bayonot</label><textarea id="tf-q" rows="2"></textarea></div>
+      <div class="form-row"><label>Bu bayonot to'g'rimi?</label>
+        <select id="tf-a"><option value="true">To'g'ri</option><option value="false">Noto'g'ri</option></select>
+      </div>
+      <button class="btn btn-purple" onclick="addTFItem('${subjectId}')">Saqlash</button>
+    </div>`;
+}
+window.addTFItem = (subjectId)=>{
+  const q = document.getElementById('tf-q').value.trim();
+  const a = document.getElementById('tf-a').value === 'true';
+  if(!q){ alert("Iltimos, bayonotni kiriting"); return; }
+  const extra = getExtra(subjectId,'tfrush') || [];
+  extra.push({q,a});
+  saveExtra(subjectId,'tfrush',extra);
+};
+
+/* ================= HELPERS ================= */
+function emptyState(gameId, subjectId){
+  return `
+    <div class="empty-state">
+      <div class="emoji">✍️</div>
+      <h3>Bu fan uchun hali savollar qo'shilmagan</h3>
+      <p>Quyidagi shakl orqali birinchi savolni qo'shing</p>
+    </div>`;
+}
+function showModal(innerHtml){
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay';
+  overlay.id = 'modal-overlay';
+  overlay.innerHTML = `<div class="modal">${innerHtml}</div>`;
+  overlay.addEventListener('click', (e)=>{ if(e.target===overlay) closeModal(); });
+  document.body.appendChild(overlay);
+}
+function closeModal(){
+  const el = document.getElementById('modal-overlay');
+  if(el) el.remove();
+}
+
+initAuth();
+</script>
+</body>
+</html>
