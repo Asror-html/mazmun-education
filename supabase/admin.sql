@@ -1,6 +1,10 @@
 -- Run once in Supabase -> SQL Editor.
 -- Prerequisite: public.profiles already exists (id, email, role, created_at).
 
+-- 0. Table privileges (newer Supabase projects do not grant these automatically).
+grant usage on schema public to authenticated;
+grant select, insert, update on public.profiles to authenticated;
+
 -- 1. Approval flag. Existing users are approved; new sign-ups wait for the admin.
 alter table public.profiles add column if not exists approved boolean not null default false;
 update public.profiles set approved = true where approved = false and created_at < now();
