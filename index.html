@@ -47,8 +47,9 @@
   .logo-badge{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#fff,#cfe0ff);color:#0a2a7a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex:none;box-shadow:inset 0 1px 0 #fff,0 10px 20px -8px rgba(0,0,0,.5);}
   .logo span.t{font-weight:800;font-size:17px;line-height:1.1;}
   .side nav{display:flex;flex-direction:column;gap:4px;}
-  .side nav button{min-height:46px;display:flex;align-items:center;padding:0 16px;border-radius:999px;border:0;background:transparent;color:#fff;opacity:.8;font-weight:600;font-size:15px;cursor:pointer;text-align:left;}
+  .side nav button{min-height:46px;display:flex;align-items:center;gap:12px;padding:0 16px;border-radius:999px;border:0;background:transparent;color:#fff;opacity:.8;font-weight:600;font-size:15px;cursor:pointer;text-align:left;}
   .side nav button.on{opacity:1;font-weight:700;background:rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 6px 16px -8px rgba(0,0,0,.5);}
+  .tabbar{display:none;}
   .side-bottom{margin-top:auto;display:flex;flex-direction:column;gap:12px;}
   .user-mail{font-size:12px;opacity:.75;overflow-wrap:anywhere;}
   .lang{position:relative;display:flex;gap:0;padding:3px;border-radius:999px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.4);}
@@ -148,6 +149,8 @@
   .tf-true{background:linear-gradient(180deg,#34e0cc,#0e9f95);} .tf-false{background:linear-gradient(180deg,#ff8a9a,#e0405a);}
   .feedback{font-size:20px;font-weight:800;min-height:34px;margin-top:16px;text-align:center;}
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
+  .sec-h{font-size:20px;font-weight:800;margin-bottom:14px;}
+  .sec-n{font-size:14px;font-weight:600;opacity:.65;}
   .btn.sm{min-height:36px;padding:0 16px;font-size:13px;}
   .creds{margin-top:18px;padding:18px 20px;border-radius:22px;background:rgba(45,212,191,.18);border:1px solid rgba(127,240,224,.5);display:flex;flex-direction:column;gap:10px;}
   .creds-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
@@ -209,11 +212,16 @@
   @media (max-width:860px){
     .shell{flex-direction:column;}
     .side{width:auto;height:auto;position:static;margin:14px 14px 0;flex-direction:row;flex-wrap:wrap;align-items:center;padding:14px 18px;gap:12px;border-radius:28px;}
-    .side nav{flex-direction:row;}
+    .side nav{display:none;}
+    .tabbar{display:flex;position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;padding:6px;gap:4px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:var(--shine),var(--shadow);}
+    .tabbar button{flex:1;min-width:0;min-height:56px;padding:6px 4px;border:0;border-radius:999px;background:transparent;color:var(--text);opacity:.8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:700;font-size:11px;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+    .tabbar button.on{opacity:1;background:rgba(255,255,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.5);}
+    .tabbar button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;}
+    .present .tabbar{display:none;}
     .side-bottom{margin-top:0;margin-left:auto;flex-direction:row;align-items:center;flex-wrap:wrap;}
     .user-mail{display:none;}
     .lang{width:150px;}
-    .main{padding:22px 16px 48px;}
+    .main{padding:22px 16px 120px;}
     .page-head h1{font-size:28px;}
     .auth-top{position:static;margin:0 0 16px auto;} .auth{flex-direction:column;justify-content:center;align-items:stretch;}
     .auth-card{max-width:none;padding:28px;}
@@ -245,6 +253,7 @@
     background:radial-gradient(900px 640px at 6% 0%,#cfe0ff 0%,transparent 62%),radial-gradient(760px 600px at 100% 6%,#e3ecff 0%,transparent 60%),radial-gradient(900px 700px at 90% 100%,#ffd9b0 0%,transparent 62%),radial-gradient(700px 520px at 0% 100%,#d7e5ff 0%,transparent 62%),#f1f5ff;background-attachment:fixed;}
   html[data-theme="light"] a,html[data-theme="light"] .crumbs a,html[data-theme="light"] .crumbs button,html[data-theme="light"] .side nav button,html[data-theme="light"] .btn-out,html[data-theme="light"] .btn.ghost,html[data-theme="light"] .card,html[data-theme="light"] .empty h3,html[data-theme="light"] .cell.head,html[data-theme="light"] .modal{color:var(--text);}
   html[data-theme="light"] .ico-wrap{filter:none;}
+  html[data-theme="light"] .tabbar button.on{background:rgba(1,49,131,.12);}
   html[data-theme="light"] .side nav button.on{background:rgba(1,49,131,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.8);}
   html[data-theme="light"] .lang{background:rgba(1,49,131,.07);border-color:rgba(1,49,131,.15);box-shadow:none;}
   html[data-theme="light"] .lang button{color:rgba(10,31,92,.75);}
@@ -329,6 +338,8 @@ const I18N = {
     tab_students:"O'quvchilar", st_all:"Hammasi", st_search:"Ism bo'yicha qidirish", st_import:"Excel'dan yuklash", st_export:"Excel'ga yuklab olish", st_export_class:"Sinfni yuklab olish", st_count:"{0} ta o'quvchi", st_none:"O'quvchilar hali yuklanmagan. Excel faylini yuklang.",
     st_name:"F.I.SH.", st_class:"Sinf", st_birth:"Tug'ilgan sana", st_gender:"Jins", st_m:"Erkak", st_f:"Ayol", st_add:"O'quvchi qo'shish", st_del_confirm:"O'quvchini o'chirasizmi?",
     imp_title:"Yuklashni tasdiqlang", imp_found:"Topildi: {0} ta o'quvchi, {1} ta sinf", imp_errors:"Xato qatorlar: {0}", imp_confirm:"Yuklash", imp_cancel:"Bekor qilish", imp_done:"Qo'shildi: {0}, takrorlanganlar o'tkazib yuborildi: {1}", imp_bad_file:"Faylni o'qib bo'lmadi yoki ustunlar topilmadi (F.I.SH., Sinf)", imp_working:"Yuklanmoqda...",
+    nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", subjects_h:"Fanlar",
+    hub_title:"Qaysi o'yinni o'ynaymiz?", hub_sub:"O'yinni tanlang, keyin fanni belgilang.", hub_pick_subject:"Fanni tanlang", allbooks_title:"Barcha kitoblar", allbooks_sub:"Fanlar bo'yicha guruhlangan kitob va mavzular.", allbooks_empty:"Hali kitob qo'shilmagan", allbooks_empty_sub:"Kitobni fan sahifasidan qo'shing: Bosh sahifa → fan.", books_n:"{0} ta",
     theme_dark:"Qorong'i mavzu", theme_light:"Yorug' mavzu", fullscreen:"Butun ekran", exit_fullscreen:"Oddiy ko'rinish",
     save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
   },
@@ -361,6 +372,8 @@ const I18N = {
     tab_students:"Ученики", st_all:"Все", st_search:"Поиск по ФИО", st_import:"Загрузить из Excel", st_export:"Скачать в Excel", st_export_class:"Скачать класс", st_count:"Учеников: {0}", st_none:"Ученики ещё не загружены. Загрузите файл Excel.",
     st_name:"ФИО", st_class:"Класс", st_birth:"Дата рождения", st_gender:"Пол", st_m:"Мужской", st_f:"Женский", st_add:"Добавить ученика", st_del_confirm:"Удалить ученика?",
     imp_title:"Подтвердите загрузку", imp_found:"Найдено: {0} учеников, {1} классов", imp_errors:"Строк с ошибками: {0}", imp_confirm:"Загрузить", imp_cancel:"Отмена", imp_done:"Добавлено: {0}, дубликатов пропущено: {1}", imp_bad_file:"Не удалось прочитать файл или не найдены колонки (ФИО, Класс)", imp_working:"Загрузка...",
+    nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", subjects_h:"Предметы",
+    hub_title:"Во что играем?", hub_sub:"Выберите игру, затем предмет.", hub_pick_subject:"Выберите предмет", allbooks_title:"Все книги", allbooks_sub:"Книги и темы, сгруппированные по предметам.", allbooks_empty:"Книги ещё не добавлены", allbooks_empty_sub:"Добавьте книгу на странице предмета: Главная → предмет.", books_n:"{0} шт.",
     theme_dark:"Тёмная тема", theme_light:"Светлая тема", fullscreen:"На весь экран", exit_fullscreen:"Обычный вид",
     save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
   },
@@ -393,6 +406,8 @@ const I18N = {
     tab_students:"Students", st_all:"All", st_search:"Search by name", st_import:"Import from Excel", st_export:"Download as Excel", st_export_class:"Download class", st_count:"{0} students", st_none:"No students yet. Import an Excel file.",
     st_name:"Full name", st_class:"Class", st_birth:"Date of birth", st_gender:"Gender", st_m:"Male", st_f:"Female", st_add:"Add student", st_del_confirm:"Delete this student?",
     imp_title:"Confirm import", imp_found:"Found: {0} students, {1} classes", imp_errors:"Rows with errors: {0}", imp_confirm:"Import", imp_cancel:"Cancel", imp_done:"Added: {0}, duplicates skipped: {1}", imp_bad_file:"Could not read the file or find the columns (Full name, Class)", imp_working:"Importing...",
+    nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", subjects_h:"Subjects",
+    hub_title:"What shall we play?", hub_sub:"Choose a game, then a subject.", hub_pick_subject:"Choose a subject", allbooks_title:"All books", allbooks_sub:"Books and topics grouped by subject.", allbooks_empty:"No books added yet", allbooks_empty_sub:"Add a book on a subject page: Home → subject.", books_n:"{0}",
     theme_dark:"Dark theme", theme_light:"Light theme", fullscreen:"Fullscreen", exit_fullscreen:"Exit fullscreen",
     save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
   }
@@ -589,16 +604,30 @@ function renderView(){
   if(state.view==='pending') return renderPending();
   if(state.view==='admin') return renderAdmin();
   if(state.view==='home') return renderHome();
+  if(state.view==='gameshub') return renderGamesHub();
+  if(state.view==='gamesubject') return renderGameSubject();
+  if(state.view==='allbooks') return renderAllBooks();
   if(state.view==='books') return renderBooks();
   if(state.view==='games') return renderGames();
   if(state.view==='game') return renderGame();
+}
+const NAV_ICON = {
+  home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  games:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r=".8" fill="currentColor"/><circle cx="18.5" cy="13.5" r=".8" fill="currentColor"/>',
+  books:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H12v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H12v16h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+  admin:'<path d="M12 3l8 3v6c0 4.5-3.2 7.9-8 9-4.8-1.1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>'
+};
+const NAV_ACT = { home:'goHome()', games:'goGamesHub()', books:'goAllBooks()', admin:'goAdmin()' };
+function navBtn(id){
+  const cur = state.section || 'home';
+  return `<button type="button" class="${cur===id?'on':''}" onclick="${NAV_ACT[id]}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${NAV_ICON[id]}</svg><span>${t('nav_'+id)}</span></button>`;
 }
 function shell(inner){
   return `
   <div class="shell">
     <aside class="side">
       <div class="logo" onclick="goHome()"><div class="logo-tile"><img src="assets/logo-mark.png" alt="Mazmun"></div><span class="t">${t('app')}</span></div>
-      <nav aria-label="${t('nav_subjects')}"><button type="button" class="${state.view==='admin'?'':'on'}" onclick="goHome()">${t('nav_subjects')}</button>${isAdmin() ? `<button type="button" class="${state.view==='admin'?'on':''}" onclick="goAdmin()">${t('nav_admin')}</button>` : ''}</nav>
+      <nav aria-label="${t('nav_home')}">${navBtn('home')}${navBtn('games')}${navBtn('books')}${isAdmin() ? navBtn('admin') : ''}</nav>
       <div class="side-bottom">
         <div class="user-mail">${currentUser ? esc(currentUser.email) : ''}</div>
         ${langSwitch(false)}
@@ -607,6 +636,7 @@ function shell(inner){
       </div>
     </aside>
     <main class="main">${inner}</main>
+    <nav class="tabbar" aria-label="${t('nav_home')}">${navBtn('home')}${navBtn('games')}${navBtn('books')}${isAdmin() ? navBtn('admin') : ''}</nav>
   </div>`;
 }
 function crumbs(parts){
@@ -624,11 +654,25 @@ function togglePresent(){
 document.addEventListener('fullscreenchange', ()=>{
   if(!document.fullscreenElement && document.body.classList.contains('present')){ document.body.classList.remove('present'); render(); }
 });
-function goHome(){ state = {view:'home', subject:null, game:null, book:null}; render(); }
-function goSubject(id){ state = {view:'books', subject:id, game:null, book:null}; render(); }
+function goHome(){ state = {view:'home', section:'home', subject:null, game:null, book:null}; render(); }
+function goSubject(id){ state = {view:'books', section:'home', subject:id, game:null, book:null}; render(); }
 function openBook(i){ state.book = BOOKS[i]; state.view='games'; render(); }
-function goBookGames(){ state.view='games'; state.game=null; render(); }
-function goGame(id){ state.view='game'; state.game=id; render(); }
+function goBookGames(){ state.view = state.book ? 'games' : 'home'; state.game=null; if(!state.book) state.section='home'; render(); }
+function pushRecent(subject, game){
+  try{
+    const r = JSON.parse(localStorage.getItem('otp_recent') || '[]').filter(x => !(x.subject===subject && x.game===game));
+    r.unshift({subject, game}); localStorage.setItem('otp_recent', JSON.stringify(r.slice(0,4)));
+  }catch(e){}
+}
+function getRecent(){ try{ return JSON.parse(localStorage.getItem('otp_recent') || '[]').filter(x=>CONTENT.subjects.some(s=>s.id===x.subject) && CONTENT.games.some(g=>g.id===x.game)); }catch(e){ return []; } }
+function goGame(id){ state.view='game'; state.game=id; if(state.subject) pushRecent(state.subject, id); render(); }
+function playRecent(i){ const r = getRecent()[i]; if(!r) return; state = {view:'game', section:'home', subject:r.subject, game:r.game, book:null}; pushRecent(r.subject, r.game); render(); }
+function goGamesHub(){ state = {view:'gameshub', section:'games', subject:null, game:null, book:null}; render(); }
+function hubPick(gid){ state = {view:'gamesubject', section:'games', subject:null, game:gid, book:null}; render(); }
+function hubPlay(subjectId){ state.subject = subjectId; state.book = null; goGame(state.game); }
+function goAllBooks(){ state = {view:'allbooks', section:'books', subject:null, game:null, book:null}; render(); }
+let ALLBOOKS = [];
+function openAnyBook(i){ const b = ALLBOOKS[i]; state = {view:'games', section:'books', subject:b.subject, game:null, book:b}; render(); }
 
 /* ---------------- AUTH ---------------- */
 async function initAuth(){
@@ -699,7 +743,7 @@ async function loadProfile(){
 }
 async function afterLogin(){
   await loadProfile();
-  state = { view: isApproved() ? 'home' : 'pending', subject:null, game:null, book:null };
+  state = { view: isApproved() ? 'home' : 'pending', section:'home', subject:null, game:null, book:null };
   render();
 }
 function renderPending(){
@@ -713,7 +757,7 @@ function renderPending(){
     </div>
   </div>`;
 }
-function goAdmin(){ if(!isAdmin()) return; state = {view:'admin', subject:null, game:null, book:null}; render(); }
+function goAdmin(){ if(!isAdmin()) return; state = {view:'admin', section:'admin', subject:null, game:null, book:null}; render(); }
 function setAdminTab(tab){ adminTab = tab; renderAdmin(); }
 async function renderAdmin(){
   if(!isAdmin()){ goHome(); return; }
@@ -967,15 +1011,54 @@ async function deleteBook(id){
 
 /* ---------------- HOME ---------------- */
 function renderHome(){
+  const recent = getRecent();
   app.innerHTML = shell(`
-    <div><h1 style="font-size:36px;font-weight:800">${t('subjects_title')}</h1><p class="sub" style="margin-top:8px">${t('subjects_sub')}</p></div>
-    <section class="grid subjects">
+    <div><h1 style="font-size:36px;font-weight:800">${t('home_title')}</h1><p class="sub" style="margin-top:8px">${t('home_sub')}</p></div>
+    ${recent.length ? `<section><h2 class="sec-h">${t('recent_title')}</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
+      ${recent.map((r,i)=>`<button type="button" class="card" onclick="playRecent(${i})">${gem(r.game,56)}<span><h3 style="font-size:18px">${t('g_'+r.game)}</h3><p>${esc(subjTitle(r.subject))}</p></span></button>`).join('')}
+    </div></section>` : ''}
+    <section><h2 class="sec-h">${t('subjects_h')}</h2>
+    <div class="grid subjects">
       ${CONTENT.subjects.map(s=>{ return `
         <button type="button" class="card" onclick="goSubject('${s.id}')">
           ${gem(s.id,64)}
           <span><h3>${subjTitle(s.id)}</h3></span>
         </button>`; }).join('')}
+    </div></section>`);
+}
+function renderGamesHub(){
+  app.innerHTML = shell(`
+    <div><h1 style="font-size:36px;font-weight:800">${t('hub_title')}</h1><p class="sub" style="margin-top:8px">${t('hub_sub')}</p></div>
+    <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+      ${CONTENT.games.map(g=>`<button type="button" class="card" onclick="hubPick('${g.id}')">${gem(g.id,72)}<span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span></button>`).join('')}
     </section>`);
+}
+function renderGameSubject(){
+  const gid = state.game;
+  app.innerHTML = shell(`
+    ${crumbs([`<button type="button" onclick="goGamesHub()">${t('nav_games')}</button>`, t('g_'+gid)])}
+    <div class="page-head"><h1>${t('hub_pick_subject')}</h1></div>
+    <section class="grid subjects">
+      ${CONTENT.subjects.map(s=>`<button type="button" class="card" onclick="hubPlay('${s.id}')">${gem(s.id,64)}<span><h3>${subjTitle(s.id)}</h3></span></button>`).join('')}
+    </section>`);
+}
+async function renderAllBooks(){
+  app.innerHTML = shell(`
+    <div><h1 style="font-size:36px;font-weight:800">${t('allbooks_title')}</h1><p class="sub" style="margin-top:8px">${t('allbooks_sub')}</p></div>
+    <div id="allbooks-body"><div class="loader">${t('loading')}</div></div>`);
+  const { data, error } = await sb.from('books').select('*').order('created_at', { ascending:false }).limit(300);
+  const box = document.getElementById('allbooks-body'); if(!box) return;
+  if(error){ box.innerHTML = `<div class="loader">${esc(t('error', error.message))}</div>`; return; }
+  ALLBOOKS = [];
+  CONTENT.subjects.forEach(s => (data||[]).filter(b=>b.subject===s.id).forEach(b => ALLBOOKS.push(b)));
+  (data||[]).filter(b=>!CONTENT.subjects.some(s=>s.id===b.subject)).forEach(b => ALLBOOKS.push(b));
+  if(!ALLBOOKS.length){ box.innerHTML = `<div class="empty"><h3>${t('allbooks_empty')}</h3><p>${t('allbooks_empty_sub')}</p></div>`; return; }
+  box.innerHTML = CONTENT.subjects.map(s=>{
+    const items = ALLBOOKS.map((b,i)=>({b,i})).filter(x=>x.b.subject===s.id);
+    if(!items.length) return '';
+    return `<section style="margin-bottom:28px"><h2 class="sec-h" style="display:flex;align-items:center;gap:12px">${gem(s.id,36)}${esc(subjTitle(s.id))} <span class="sec-n">${t('books_n', items.length)}</span></h2>
+      <div class="grid">${items.map(x=>`<div class="card book"><h3>${esc(x.b.title)}</h3><button type="button" class="btn" onclick="openAnyBook(${x.i})">${t('open_games')}</button></div>`).join('')}</div></section>`;
+  }).join('');
 }
 
 /* ---------------- BOOKS (Supabase) ---------------- */
@@ -1023,7 +1106,9 @@ async function addBook(e, subjectId){
 function renderGames(){
   const id = state.subject;
   app.innerHTML = shell(`
-    ${crumbs([`<button type="button" onclick="goHome()">${t('nav_subjects')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, esc(state.book ? state.book.title : '')])}
+    ${state.section==='books'
+      ? crumbs([`<button type="button" onclick="goAllBooks()">${t('nav_books')}</button>`, esc(state.book ? state.book.title : '')])
+      : crumbs([`<button type="button" onclick="goHome()">${t('nav_home')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, esc(state.book ? state.book.title : '')])}
     <div class="page-head"><h1>${t('pick_game')}</h1></div>
     <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
       ${CONTENT.games.map(g=>{ return `
@@ -1034,10 +1119,17 @@ function renderGames(){
     </section>`);
 }
 function renderGame(){
-  const id = state.subject, gid = state.game;
+  const id = state.subject, gid = state.game, sec = state.section || 'home';
+  const bk = state.book ? esc(state.book.title) : '';
+  const parts = sec==='games'
+    ? [`<button type="button" onclick="goGamesHub()">${t('nav_games')}</button>`, esc(subjTitle(id)), t('g_'+gid)]
+    : sec==='books'
+      ? [`<button type="button" onclick="goAllBooks()">${t('nav_books')}</button>`, `<button type="button" onclick="goBookGames()">${bk}</button>`, t('g_'+gid)]
+      : [`<button type="button" onclick="goHome()">${t('nav_home')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, ...(bk ? [`<button type="button" onclick="goBookGames()">${bk}</button>`] : []), t('g_'+gid)];
+  const back = sec==='games' ? 'goGamesHub()' : (state.book ? 'goBookGames()' : 'goHome()');
   app.innerHTML = shell(`
-    ${crumbs([`<button type="button" onclick="goHome()">${t('nav_subjects')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, `<button type="button" onclick="goBookGames()">${esc(state.book ? state.book.title : '')}</button>`, t('g_'+gid)])}
-    <div class="page-head"><h1>${t('g_'+gid)}</h1><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="togglePresent()">${document.body.classList.contains('present') ? t('exit_fullscreen') : t('fullscreen')}</button><button type="button" class="btn ghost" onclick="goBookGames()">${t('back_games')}</button></div></div>
+    ${crumbs(parts)}
+    <div class="page-head"><h1>${t('g_'+gid)}</h1><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="togglePresent()">${document.body.classList.contains('present') ? t('exit_fullscreen') : t('fullscreen')}</button><button type="button" class="btn ghost" onclick="${back}">${t('back_games')}</button></div></div>
     <div id="game-root"></div>`);
   const root = document.getElementById('game-root');
   if(gid==='quizbattle') return renderQuizBattle(root, id);
