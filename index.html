@@ -31,6 +31,10 @@
   body::before,body::after{content:'';position:fixed;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;animation:drift 22s ease-in-out infinite alternate;}
   body::before{width:460px;height:460px;left:48%;top:62%;background:#fd7d00;opacity:.3;}
   body::after{width:420px;height:420px;right:6%;top:30%;background:#3c82ff;opacity:.55;animation-duration:28s;animation-delay:-9s;}
+  .bg-mark{position:fixed;right:3vw;bottom:-4vh;width:min(34vw,480px);aspect-ratio:246/311;z-index:0;pointer-events:none;
+    -webkit-mask:url(assets/logo-mark.png) center/contain no-repeat;mask:url(assets/logo-mark.png) center/contain no-repeat;
+    background:linear-gradient(180deg,rgba(255,255,255,.34) 0%,rgba(255,255,255,.12) 58%,rgba(253,125,0,.5) 61%,rgba(253,125,0,.28) 100%);
+    -webkit-backdrop-filter:blur(10px) saturate(170%);backdrop-filter:blur(10px) saturate(170%);}
   @keyframes drift{from{transform:translate(0,0) scale(1);}to{transform:translate(-60px,40px) scale(1.12);}}
   .glass,.side,.panel,.card,.modal,.auth-card{background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:var(--shine),var(--shadow);}
 
@@ -173,10 +177,12 @@
   }
   @media (max-width:1100px){.grid.subjects{grid-template-columns:repeat(2,minmax(0,1fr));}}
   @media (max-width:560px){.grid.subjects{grid-template-columns:1fr;}}
+  @media (max-width:860px){.bg-mark{width:70vw;right:-10vw;opacity:.7;}}
   @media (prefers-reduced-motion:reduce){body::before,body::after{animation:none;}.wheel{transition:none;}.card,.btn,.cell{transition:none;}}
 </style>
 </head>
 <body>
+<div class="bg-mark" aria-hidden="true"></div>
 <div id="app"></div>
 
 <script>
