@@ -619,7 +619,6 @@ async function renderBooks(){
       <div class="editor-box" id="add-book-box">
         <h4>➕ Yangi kitob/mavzu qo'shish</h4>
         <div class="form-row"><label>Nomi</label><input id="book-title" placeholder="Masalan: Alpomish dostoni"></div>
-        <div class="form-row"><label>Matn/kontent (ixtiyoriy — slayd generatori uchun)</label><textarea id="book-content" rows="4" placeholder="Kitob yoki mavzu matnini shu yerga joylashtiring..."></textarea></div>
         <button class="btn btn-purple" onclick="addBook('${subj.id}')">Saqlash</button>
       </div>
     </main>
@@ -639,19 +638,17 @@ async function loadBooks(subjectId){
     <div class="card book-card" onclick='goBookGames(${JSON.stringify(b).replace(/'/g,"&#39;")})'>
       <span class="emoji">📘</span>
       <h3>${escapeHtml(b.title)}</h3>
-      <p>${escapeHtml((b.content||'').slice(0,80))}</p>
+      <p>O'yinlarni ochish uchun bosing</p>
     </div>
   `).join('');
 }
 
 async function addBook(subjectId){
   const title = document.getElementById('book-title').value.trim();
-  const content = document.getElementById('book-content').value.trim();
   if(!title){ alert("Iltimos, nomini kiriting"); return; }
-  const { error } = await sb.from('books').insert({ subject: subjectId, title, content, teacher_id: currentUser.id });
+  const { error } = await sb.from('books').insert({ subject: subjectId, title, teacher_id: currentUser.id });
   if(error){ alert("Xatolik: " + error.message); return; }
   document.getElementById('book-title').value = '';
-  document.getElementById('book-content').value = '';
   await loadBooks(subjectId);
 }
 
