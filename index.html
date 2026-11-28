@@ -307,6 +307,16 @@
   html[data-theme="light"] .bg-mark{background:linear-gradient(180deg,rgba(1,49,131,.14) 0%,rgba(1,49,131,.07) 58%,rgba(253,125,0,.4) 61%,rgba(253,125,0,.22) 100%);}
   html[data-theme="light"] .wheel{border-color:rgba(255,255,255,.95);box-shadow:0 0 0 8px rgba(1,49,131,.08),var(--shadow);}
   html[data-theme="light"] button:focus-visible,html[data-theme="light"] input:focus-visible,html[data-theme="light"] select:focus-visible,html[data-theme="light"] textarea:focus-visible,html[data-theme="light"] a:focus-visible{outline-color:#013183;}
+
+  /* ---------- Subject theme & question images ---------- */
+  body.subj{background:linear-gradient(90deg,rgba(3,23,77,.86) 0%,rgba(3,23,77,.6) 40%,rgba(3,23,77,.35) 100%),var(--subj-bg),url(assets/bg.webp) center/cover no-repeat,#03174d;background-attachment:fixed;}
+  html[data-theme="light"] body.subj{background:linear-gradient(90deg,rgba(241,245,255,.9) 0%,rgba(241,245,255,.72) 45%,rgba(241,245,255,.5) 100%),var(--subj-bg),#f1f5ff;background-attachment:fixed;}
+  body.subj .page-head h1::before{content:"";display:inline-block;width:.16em;height:.85em;border-radius:6px;background:var(--subj-c);margin-right:.35em;vertical-align:-.06em;}
+  .card.cover{min-height:130px;color:#fff;background:linear-gradient(90deg,rgba(3,23,77,.78),rgba(3,23,77,.15)),var(--cov),linear-gradient(135deg,var(--sc),rgba(3,23,77,.55));}
+  html[data-theme="light"] .card.cover{color:#fff;}
+  .q-img{display:block;width:100%;max-height:38vh;object-fit:contain;border-radius:20px;margin:0 auto 18px;}
+  .present .q-img{max-height:46vh;}
+  .mem-card .face img{display:block;width:100%;height:100%;object-fit:cover;border-radius:18px;}
 </style>
 </head>
 <body>
@@ -487,7 +497,7 @@ const CONTENT = {
   subjects: [
     { id:"math", title:"Matematika", emoji:"🔢", color:"#3b82f6" },
     { id:"adabiyot", title:"Adabiyot", emoji:"📖", color:"#ec4899" },
-    { id:"tarix", title:"Tarix", emoji:"🏺", color:"#f59e0b" },
+    { id:"tarix", title:"Tarix", emoji:"🏺", color:"#fd7d00" },
     { id:"ingliz", title:"Ingliz tili", emoji:"🇬🇧", color:"#10b981" },
     { id:"biologiya", title:"Biologiya", emoji:"🧬", color:"#8b5cf6" },
     { id:"geografiya", title:"Geografiya", emoji:"🌍", color:"#ef4444" }
@@ -619,6 +629,14 @@ function gem(id, size){
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
 const subjTitle = id => t('s_'+id);
+/* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
+const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+const subjCover = id => `url(assets/subjects/${id}.webp) center/cover no-repeat`;
+function applySubjectTheme(){
+  const b = document.body, s = CONTENT.subjects.find(x=>x.id===state.subject);
+  b.classList.toggle('subj', !!s);
+  if(s){ b.style.setProperty('--subj-bg', subjCover(s.id)); b.style.setProperty('--subj-c', s.color); }
+}
 
 /* =========================================================
    STATE va localStorage
@@ -677,7 +695,7 @@ function getGameData(subjectId, gameId){
    RENDER
    ========================================================= */
 const app = document.getElementById('app');
-function render(){ renderView(); animateSegs(); }
+function render(){ applySubjectTheme(); renderView(); animateSegs(); }
 const LAST_SEG = {};
 function animateSegs(){
   document.querySelectorAll('.seg[data-seg]').forEach(el=>{
@@ -1110,7 +1128,7 @@ function renderHome(){
     <section><h2 class="sec-h">${t('subjects_h')}</h2>
     <div class="grid subjects">
       ${CONTENT.subjects.map(s=>{ return `
-        <button type="button" class="card" onclick="goSubject('${s.id}')">
+        <button type="button" class="card cover" style="--cov:${subjCover(s.id)};--sc:${s.color}" onclick="goSubject('${s.id}')">
           ${gem(s.id,64)}
           <span><h3>${subjTitle(s.id)}</h3></span>
         </button>`; }).join('')}
@@ -1323,7 +1341,7 @@ function openCell(subjectId, key){
   const cell = getGameData(subjectId,'quizbattle').cells[key];
   if(!cell) return;
   const pts = key.slice(key.lastIndexOf('-')+1);
-  showModal(`<div class="points">${t('points_n', pts)}</div><div class="question">${esc(cell.q)}</div><div class="answer" id="ans-area">${esc(cell.a)}</div>
+  showModal(`<div class="points">${t('points_n', pts)}</div>${qImg(cell)}<div class="question">${esc(cell.q)}</div><div class="answer" id="ans-area">${esc(cell.a)}</div>
     <div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>
     <button type="button" class="btn ghost" data-key="${esc(key)}" onclick="markUsed('${subjectId}',this.dataset.key)">${t('close')}</button></div>`);
 }
@@ -1373,7 +1391,7 @@ function spinWheel(subjectId){
   setTimeout(()=>{
     wheelSpinning = false;
     const it = items[idx];
-    showModal(`<div class="points">${t('question')}</div><div class="question">${esc(it.q)}</div><div class="answer" id="ans-area">${esc(it.a)}</div>${modalActions()}`);
+    showModal(`<div class="points">${t('question')}</div>${qImg(it)}<div class="question">${esc(it.q)}</div><div class="answer" id="ans-area">${esc(it.a)}</div>${modalActions()}`);
   }, 4600);
 }
 function addWheelItem(subjectId){
@@ -1391,12 +1409,12 @@ function renderMemory(root, subjectId){
   const editor = editorBox(t('ed_memory'), field('mm-term', t('ed_term')) + field('mm-def', t('ed_def'), 'textarea'), `addMemoryPair('${subjectId}')`);
   if(!pairs || pairs.length===0){ root.innerHTML = emptyState() + editor; return; }
   let cards = [];
-  pairs.forEach((p,i)=>{ cards.push({key:`t${i}`, face:p.term, pairId:i}); cards.push({key:`d${i}`, face:p.def, pairId:i}); });
+  pairs.forEach((p,i)=>{ cards.push({key:`t${i}`, face:p.term, pairId:i}); cards.push({key:`d${i}`, face:p.def||p.term, img:p.img, pairId:i}); });
   cards.sort(()=>Math.random()-0.5);
   MEM = { cards, flipped:[], matched:new Set(), locked:false };
   root.innerHTML = `
     <div class="scoreboard">${t('found','<span id="mem-score">0</span>', pairs.length)}</div>
-    <div class="memory-grid">${cards.map(c=>`<button type="button" class="mem-card hidden-face" data-key="${c.key}" onclick="flipCard(this.dataset.key)"><span class="face">${esc(c.face)}</span></button>`).join('')}</div>` + editor;
+    <div class="memory-grid">${cards.map(c=>`<button type="button" class="mem-card hidden-face" data-key="${c.key}" onclick="flipCard(this.dataset.key)"><span class="face">${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.face)}" onerror="this.replaceWith(this.alt)">` : esc(c.face)}</span></button>`).join('')}</div>` + editor;
 }
 function flipCard(key){
   const st = MEM; if(!st || st.locked) return;
@@ -1462,7 +1480,7 @@ function showTFQuestion(subjectId){
   TF.busy = false;
   root.innerHTML = `
     <div class="scoreboard" style="text-align:center">${t('qn', TF.idx+1, TF.qs.length, TF.score)}</div>
-    <div class="tf-question">${esc(q.q)}</div>
+    ${qImg(q)}<div class="tf-question">${esc(q.q)}</div>
     <div class="tf-btns">
       <button type="button" class="tf-btn tf-true" onclick="answerTF('${subjectId}',true)">${t('t_true')}</button>
       <button type="button" class="tf-btn tf-false" onclick="answerTF('${subjectId}',false)">${t('t_false')}</button>
