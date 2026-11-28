@@ -541,10 +541,50 @@ const CONTENT = {
       tfrush: [{q:"Roman — bu qisqa hikoya", a:false}]
     },
     tarix: {
-      quizbattle: { categories:["Voqealar","Shaxslar","Sanalar"], points:[100,200,300], cells:{} },
-      wheel: [{q:"O'zbekiston mustaqilligi qachon e'lon qilindi?", a:"1991-yil 1-sentabr"}],
-      memory: [{term:"Imperiya", def:"Ko'plab xalqlarni birlashtirgan katta davlat"}],
-      tfrush: [{q:"Tarix — o'tmish haqidagi fan", a:true}]
+      quizbattle: {
+        categories: ["Amir Temur", "Mirzo Ulug'bek", "Bobur", "Mustaqillik"],
+        points: [100,200,300],
+        cells: {
+          "Amir Temur-100": {q:"Amir Temur qaysi yilda tug'ilgan?", a:"1336-yil"},
+          "Amir Temur-200": {q:"Amir Temur davlatining poytaxti qaysi shahar edi?", a:"Samarqand"},
+          "Amir Temur-300": {q:"Amir Temur 1402-yilda qaysi sultonni mag'lub etgan?", a:"Usmonli sultoni Boyazid I (Anqara jangi)"},
+          "Mirzo Ulug'bek-100": {q:"Mirzo Ulug'bek qaysi fan sohasida mashhur bo'lgan?", a:"Astronomiya (yulduzshunoslik)"},
+          "Mirzo Ulug'bek-200": {q:"Ulug'bek Samarqandda nimani qurdirgan (1424–1429)?", a:"Rasadxona (observatoriya)"},
+          "Mirzo Ulug'bek-300": {q:"Ulug'bek tuzgan yulduzlar jadvali qanday nomlanadi?", a:"«Ziji jadidi Ko'ragoniy»"},
+          "Bobur-100": {q:"Zahiriddin Muhammad Bobur qaysi shaharda tug'ilgan?", a:"Andijon"},
+          "Bobur-200": {q:"Boburning mashhur xotira asari qanday nomlanadi?", a:"«Boburnoma»"},
+          "Bobur-300": {q:"Bobur Hindistonda qaysi saltanatga asos solgan?", a:"Boburiylar (Buyuk Mug'allar) saltanati, 1526-yil"},
+          "Mustaqillik-100": {q:"O'zbekistonda Mustaqillik kuni qachon nishonlanadi?", a:"1-sentabr"},
+          "Mustaqillik-200": {q:"O'zbekiston Konstitutsiyasi qachon qabul qilingan?", a:"1992-yil 8-dekabr"},
+          "Mustaqillik-300": {q:"O'zbekistonning milliy valyutasi — so'm qaysi yili to'liq muomalaga kiritilgan?", a:"1994-yil"}
+        }
+      },
+      wheel: [
+        {q:"Buyuk ipak yo'li qaysi mintaqalarni bog'lagan?", a:"Sharq (Xitoy) va G'arb (Yevropa)"},
+        {q:"Al-Xorazmiy qaysi fanning asoschilaridan biri hisoblanadi?", a:"Algebra (algoritm atamasi uning nomidan kelib chiqqan)"},
+        {q:"Imom Buxoriy qaysi shaharda tug'ilgan?", a:"Buxoro"},
+        {q:"Abu Rayhon Beruniy qaysi hududda tug'ilgan?", a:"Xorazm (Kat shahri)"},
+        {q:"Ibn Sinoning mashhur tibbiy asari qanday nomlanadi?", a:"«Tib qonunlari»"},
+        {q:"Chingizxonning O'rta Osiyoga bosqini qachon boshlangan?", a:"1219-yil"}
+      ],
+      memory: [
+        {term:"Samarqand", def:"Amir Temur davlatining poytaxti"},
+        {term:"Rasadxona", def:"Yulduzlarni kuzatish uchun maxsus bino"},
+        {term:"Boburnoma", def:"Zahiriddin Muhammad Boburning xotira asari"},
+        {term:"Registon", def:"Samarqanddagi mashhur madrasalar maydoni"},
+        {term:"Konstitutsiya", def:"Davlatning asosiy qonuni"},
+        {term:"Ipak yo'li", def:"Sharq va G'arbni bog'lagan savdo yo'li"}
+      ],
+      tfrush: [
+        {q:"Amir Temur 1336-yilda tug'ilgan", a:true},
+        {q:"Ulug'bek rasadxonani Buxoroda qurdirgan", a:false},
+        {q:"Bobur Boburiylar saltanatiga asos solgan", a:true},
+        {q:"O'zbekistonning poytaxti Samarqand", a:false},
+        {q:"O'zbekiston Konstitutsiyasi 1992-yilda qabul qilingan", a:true},
+        {q:"«Boburnoma» asarini Ibn Sino yozgan", a:false},
+        {q:"Buyuk ipak yo'li faqat dengiz orqali o'tgan", a:false},
+        {q:"Al-Xorazmiy Xorazmda tug'ilgan", a:true}
+      ]
     },
     ingliz: {
       quizbattle: { categories:["Grammar","Vocabulary","Verbs"], points:[100,200,300], cells:{
