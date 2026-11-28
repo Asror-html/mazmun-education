@@ -362,6 +362,7 @@ const I18N = {
     nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", subjects_h:"Fanlar",
     hub_title:"Qaysi o'yinni o'ynaymiz?", hub_sub:"O'yinni tanlang, keyin fanni belgilang.", hub_pick_subject:"Fanni tanlang", allbooks_title:"Barcha kitoblar", allbooks_sub:"Fanlar bo'yicha guruhlangan kitob va mavzular.", allbooks_empty:"Hali kitob qo'shilmagan", allbooks_empty_sub:"Kitobni fan sahifasidan qo'shing: Bosh sahifa → fan.", books_n:"{0} ta",
     dlg_ok:"Tushunarli", dlg_yes:"Ha, o'chirish", dlg_no:"Bekor qilish", dlg_notice:"Diqqat",
+    pack_label:"Tayyor savollar to'plami", pack_none:"— Yo'q (umumiy savollar)", pack_badge:"Tayyor savollar",
     theme_dark:"Qorong'i mavzu", theme_light:"Yorug' mavzu", fullscreen:"Butun ekran", exit_fullscreen:"Oddiy ko'rinish",
     save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
   },
@@ -397,6 +398,7 @@ const I18N = {
     nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", subjects_h:"Предметы",
     hub_title:"Во что играем?", hub_sub:"Выберите игру, затем предмет.", hub_pick_subject:"Выберите предмет", allbooks_title:"Все книги", allbooks_sub:"Книги и темы, сгруппированные по предметам.", allbooks_empty:"Книги ещё не добавлены", allbooks_empty_sub:"Добавьте книгу на странице предмета: Главная → предмет.", books_n:"{0} шт.",
     dlg_ok:"Понятно", dlg_yes:"Да, удалить", dlg_no:"Отмена", dlg_notice:"Внимание",
+    pack_label:"Готовый набор вопросов", pack_none:"— Нет (общие вопросы)", pack_badge:"Готовые вопросы",
     theme_dark:"Тёмная тема", theme_light:"Светлая тема", fullscreen:"На весь экран", exit_fullscreen:"Обычный вид",
     save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
   },
@@ -432,6 +434,7 @@ const I18N = {
     nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", subjects_h:"Subjects",
     hub_title:"What shall we play?", hub_sub:"Choose a game, then a subject.", hub_pick_subject:"Choose a subject", allbooks_title:"All books", allbooks_sub:"Books and topics grouped by subject.", allbooks_empty:"No books added yet", allbooks_empty_sub:"Add a book on a subject page: Home → subject.", books_n:"{0}",
     dlg_ok:"Got it", dlg_yes:"Yes, delete", dlg_no:"Cancel", dlg_notice:"Notice",
+    pack_label:"Ready-made question set", pack_none:"— None (general questions)", pack_badge:"Ready questions",
     theme_dark:"Dark theme", theme_light:"Light theme", fullscreen:"Fullscreen", exit_fullscreen:"Exit fullscreen",
     save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
   }
@@ -627,7 +630,29 @@ let adminTab = 'teachers';
 const isAdmin = () => !!(currentProfile && currentProfile.role === 'admin');
 const isApproved = () => !currentProfile || currentProfile.role === 'admin' || currentProfile.approved !== false;
 
-function storageKey(subjectId, gameId){ return `otp_${subjectId}_${gameId}`; }
+/* ---------- Question packs (ready-made sets tied to a book) ---------- */
+const PACKS = [
+  { id:'tarix-5', subject:'tarix', title:"5-sinf · Tarixdan hikoyalar" },
+  { id:'tarix-6', subject:'tarix', title:"6-sinf · Qadimgi dunyo tarixi" },
+  { id:'tarix-7', subject:'tarix', title:"7-sinf · O'zbekiston tarixi (IV–XVI asrlar)" }
+];
+const PACK_CACHE = {};
+const normT = x => String(x||'').toLowerCase().replace(/\s+/g,' ').trim();
+function packIdOf(book){
+  if(!book) return null;
+  const m = String(book.content||'').match(/^pack:([\w-]+)/);
+  if(m && PACKS.some(p=>p.id===m[1])) return m[1];
+  const hit = PACKS.find(p => p.subject===book.subject && normT(p.title)===normT(book.title));
+  return hit ? hit.id : null;
+}
+function activePack(){ const id = packIdOf(state.book); return id ? (PACK_CACHE[id] || null) : null; }
+async function ensurePack(book){
+  const id = packIdOf(book); if(!id || PACK_CACHE[id]) return;
+  try{ const r = await fetch(`packs/${id}.json`, { cache:'no-cache' }); if(!r.ok) throw new Error(r.status); PACK_CACHE[id] = await r.json(); }
+  catch(e){ toast(t('error', 'packs/'+id+'.json'), 'err'); }
+}
+function scopeKey(subjectId){ return activePack() && state.book ? 'b'+state.book.id : subjectId; }
+function storageKey(subjectId, gameId){ return `otp_${scopeKey(subjectId)}_${gameId}`; }
 function getExtra(subjectId, gameId){
   try{ const raw = localStorage.getItem(storageKey(subjectId,gameId)); return raw ? JSON.parse(raw) : null; }catch(e){ return null; }
 }
@@ -635,7 +660,8 @@ function saveExtra(subjectId, gameId, data){
   try{ localStorage.setItem(storageKey(subjectId,gameId), JSON.stringify(data)); }catch(e){}
 }
 function getGameData(subjectId, gameId){
-  const base = (CONTENT.data[subjectId] && CONTENT.data[subjectId][gameId]) || (gameId==='quizbattle' ? {categories:[],points:[],cells:{}} : []);
+  const pk = activePack();
+  const base = (pk && pk[gameId]) || (CONTENT.data[subjectId] && CONTENT.data[subjectId][gameId]) || (gameId==='quizbattle' ? {categories:[],points:[],cells:{}} : []);
   const extra = getExtra(subjectId, gameId);
   if(!extra) return base;
   if(gameId==='quizbattle'){
@@ -720,7 +746,7 @@ document.addEventListener('fullscreenchange', ()=>{
 });
 function goHome(){ state = {view:'home', section:'home', subject:null, game:null, book:null}; render(); }
 function goSubject(id){ state = {view:'books', section:'home', subject:id, game:null, book:null}; render(); }
-function openBook(i){ state.book = BOOKS[i]; state.view='games'; render(); }
+async function openBook(i){ const b = BOOKS[i]; await ensurePack(b); state.book = b; state.view='games'; render(); }
 function goBookGames(){ state.view = state.book ? 'games' : 'home'; state.game=null; if(!state.book) state.section='home'; render(); }
 function pushRecent(subject, game){
   try{
@@ -736,7 +762,7 @@ function hubPick(gid){ state = {view:'gamesubject', section:'games', subject:nul
 function hubPlay(subjectId){ state.subject = subjectId; state.book = null; goGame(state.game); }
 function goAllBooks(){ state = {view:'allbooks', section:'books', subject:null, game:null, book:null}; render(); }
 let ALLBOOKS = [];
-function openAnyBook(i){ const b = ALLBOOKS[i]; state = {view:'games', section:'books', subject:b.subject, game:null, book:b}; render(); }
+async function openAnyBook(i){ const b = ALLBOOKS[i]; await ensurePack(b); state = {view:'games', section:'books', subject:b.subject, game:null, book:b}; render(); }
 
 /* ---------------- AUTH ---------------- */
 async function initAuth(){
@@ -1121,7 +1147,7 @@ async function renderAllBooks(){
     const items = ALLBOOKS.map((b,i)=>({b,i})).filter(x=>x.b.subject===s.id);
     if(!items.length) return '';
     return `<section style="margin-bottom:28px"><h2 class="sec-h" style="display:flex;align-items:center;gap:12px">${gem(s.id,36)}${esc(subjTitle(s.id))} <span class="sec-n">${t('books_n', items.length)}</span></h2>
-      <div class="grid">${items.map(x=>`<div class="card book"><h3>${esc(x.b.title)}</h3><button type="button" class="btn" onclick="openAnyBook(${x.i})">${t('open_games')}</button></div>`).join('')}</div></section>`;
+      <div class="grid">${items.map(x=>`<div class="card book"><h3>${esc(x.b.title)}</h3>${packIdOf(x.b) ? `<span class="chip ok" style="align-self:flex-start">${t('pack_badge')}</span>` : ''}<button type="button" class="btn" onclick="openAnyBook(${x.i})">${t('open_games')}</button></div>`).join('')}</div></section>`;
   }).join('');
 }
 
@@ -1135,6 +1161,7 @@ async function renderBooks(){
     <form class="panel" onsubmit="return addBook(event,'${id}')">
       <h4>${t('add_book')}</h4>
       <div class="form-row"><label for="book-title">${t('book_name')}</label><input id="book-title" placeholder="${esc(t('book_ph'))}"></div>
+      ${PACKS.some(p=>p.subject===id) ? `<div class="form-row"><label for="book-pack">${t('pack_label')}</label><select id="book-pack" onchange="packPicked(this)"><option value="">${t('pack_none')}</option>${PACKS.filter(p=>p.subject===id).map(p=>`<option value="${p.id}">${esc(p.title)}</option>`).join('')}</select></div>` : ''}
       <button class="btn" type="submit">${t('add')}</button>
     </form>`);
   await loadBooks(id);
@@ -1152,14 +1179,20 @@ async function loadBooks(subjectId){
   grid.innerHTML = BOOKS.map((b,i)=>`
     <div class="card book">
       <h3>${esc(b.title)}</h3>
+      ${packIdOf(b) ? `<span class="chip ok" style="align-self:flex-start">${t('pack_badge')}</span>` : ''}
       <button type="button" class="btn" onclick="openBook(${i})">${t('open_games')}</button>
     </div>`).join('');
 }
+function packPicked(sel){ const pk = PACKS.find(p=>p.id===sel.value), ti = document.getElementById('book-title'); if(pk && ti && !ti.value.trim()) ti.value = pk.title; }
 async function addBook(e, subjectId){
   e.preventDefault();
   const title = document.getElementById('book-title').value.trim();
   if(!title){ toast(t('err_title'),'err'); return false; }
-  const { error } = await sb.from('books').insert({ subject: subjectId, title, teacher_id: currentUser.id });
+  const packSel = document.getElementById('book-pack'), packId = packSel ? packSel.value : '';
+  const row = { subject: subjectId, title, teacher_id: currentUser.id };
+  if(packId) row.content = 'pack:' + packId;
+  let { error } = await sb.from('books').insert(row);
+  if(error && packId){ delete row.content; ({ error } = await sb.from('books').insert(row)); }
   if(error){ toast(t('error', error.message),'err'); return false; }
   document.getElementById('book-title').value = '';
   await loadBooks(subjectId);
@@ -1262,8 +1295,9 @@ function modalActions(){
 const QB_USED = {};
 function renderQuizBattle(root, subjectId){
   const data = getGameData(subjectId,'quizbattle');
-  QB_USED[subjectId] = QB_USED[subjectId] || new Set();
-  const used = QB_USED[subjectId];
+  const sk = scopeKey(subjectId);
+  QB_USED[sk] = QB_USED[sk] || new Set();
+  const used = QB_USED[sk];
   const editor = editorBox(t('ed_quiz'),
     field('qb-cat', t('ed_cat'), 'input', `placeholder="${esc(t('ed_cat_ph'))}"`) +
     `<div class="form-row"><label for="qb-pts">${t('ed_pts')}</label><select id="qb-pts"><option>100</option><option>200</option><option>300</option></select></div>` +
@@ -1294,7 +1328,7 @@ function openCell(subjectId, key){
     <button type="button" class="btn ghost" data-key="${esc(key)}" onclick="markUsed('${subjectId}',this.dataset.key)">${t('close')}</button></div>`);
 }
 function markUsed(subjectId, key){
-  QB_USED[subjectId].add(key); closeModal();
+  QB_USED[scopeKey(subjectId)].add(key); closeModal();
   renderQuizBattle(document.getElementById('game-root'), subjectId);
 }
 function addQuizCell(subjectId){

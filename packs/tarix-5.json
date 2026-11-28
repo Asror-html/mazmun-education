@@ -1,0 +1,178 @@
+{
+ "id": "tarix-5",
+ "subject": "tarix",
+ "title": "5-sinf · Tarixdan hikoyalar",
+ "quizbattle": {
+  "categories": [
+   "Tarix fani",
+   "Qadimgi dunyo",
+   "O'zbekiston shaharlari",
+   "Jahon urushlari"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Tarix fani-100": {
+    "q": "Hozir dunyoning ko'p davlatlarida, shu jumladan O'zbekistonda qanday kalendar ishlatiladi?",
+    "a": "Grigorian kalendari"
+   },
+   "Tarix fani-200": {
+    "q": "Dastlabki kalendar qayerda yaratilgan?",
+    "a": "Qadimgi Misrda (Nil toshishini kuzatish uchun)"
+   },
+   "Tarix fani-300": {
+    "q": "O'zbekiston tarixiga oid eng qadimgi yozma manba qaysi?",
+    "a": "«Avesto»"
+   },
+   "Qadimgi dunyo-100": {
+    "q": "Qadimgi dunyoning yetti mo'jizasidan bizgacha faqat qaysi biri yetib kelgan?",
+    "a": "Misr ehromlari (piramidalar)"
+   },
+   "Qadimgi dunyo-200": {
+    "q": "Eng ulkan ehromni qaysi fir'avn qurdirgan?",
+    "a": "Xufu (yunonlar uni Xeops deb atashgan)"
+   },
+   "Qadimgi dunyo-300": {
+    "q": "Xufu ehromini qurish uchun nechta tosh sarflangan?",
+    "a": "2 million 500 mingta"
+   },
+   "O'zbekiston shaharlari-100": {
+    "q": "Toshkent shahri necha yillik tarixga ega?",
+    "a": "2200 yillik"
+   },
+   "O'zbekiston shaharlari-200": {
+    "q": "Samarqand shahrining yoshi necha deb aniqlangan?",
+    "a": "2750 yosh"
+   },
+   "O'zbekiston shaharlari-300": {
+    "q": "Buxoro va Xiva shaharlari necha yoshda?",
+    "a": "2500 yosh"
+   },
+   "Jahon urushlari-100": {
+    "q": "Birinchi jahon urushi qachon boshlangan?",
+    "a": "1914-yil yozida"
+   },
+   "Jahon urushlari-200": {
+    "q": "Ikkinchi jahon urushi qachon boshlangan?",
+    "a": "1939-yil 1-sentabr (Germaniyaning Polshaga hujumi)"
+   },
+   "Jahon urushlari-300": {
+    "q": "Germaniya qachon taslim bo'lgan?",
+    "a": "1945-yil 8-may"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Buyuk Ipak yo'lining uzunligi qancha bo'lgan?",
+   "a": "12 000 km"
+  },
+  {
+   "q": "Buyuk Ipak yo'li qachon ochilgan?",
+   "a": "Miloddan avvalgi II asrda"
+  },
+  {
+   "q": "Xristofor Kolumb Atlantika okeani orqali qachon yo'lga chiqqan?",
+   "a": "1492-yil yozida"
+  },
+  {
+   "q": "Zardushtiylik dini qayerda vujudga kelgan?",
+   "a": "Qadimgi Xorazm diyorida (mil. avv. IX–VIII asrlar)"
+  },
+  {
+   "q": "Zardushtiylikning muqaddas kitobi nima deb ataladi?",
+   "a": "«Avesto»"
+  },
+  {
+   "q": "Toshkentning qadimgi joyi qanday nom bilan atalgan?",
+   "a": "«Ming o'rik» (Ming o'rik tepa)"
+  },
+  {
+   "q": "Qadimgi Misr fir'avnlari o'zlariga nima qurdirganlar?",
+   "a": "Ehromlar (piramidalar)"
+  },
+  {
+   "q": "Kirill alifbosini IX asrda kimlar yaratgan?",
+   "a": "Vizantiyalik aka-uka Kirill va Mefodiy"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Vatan",
+   "def": "Arabcha so'z, «ona yurt» ma'nosini anglatadi"
+  },
+  {
+   "term": "Avesto",
+   "def": "Zardushtiylik dinining muqaddas kitobi"
+  },
+  {
+   "term": "Zardusht",
+   "def": "Zardushtiylik dinining asoschisi"
+  },
+  {
+   "term": "Grigorian kalendari",
+   "def": "Hozir dunyoning ko'p davlatlarida ishlatiladigan kalendar"
+  },
+  {
+   "term": "Xufu",
+   "def": "Eng ulkan ehromni qurdirgan fir'avn"
+  },
+  {
+   "term": "BMT",
+   "def": "Yer yuzida tinchlikni saqlash uchun tuzilgan xalqaro tashkilot"
+  },
+  {
+   "term": "Buyuk Ipak yo'li",
+   "def": "Xitoydan Samarqand orqali o'tgan savdo yo'li"
+  },
+  {
+   "term": "Ming o'rik",
+   "def": "Qadimgi Toshkentning joyi nomi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "«Vatan» so'zi arabcha bo'lib, «ona yurt» ma'nosini anglatadi",
+   "a": true
+  },
+  {
+   "q": "Toshkent shahri 2500 yoshda",
+   "a": false
+  },
+  {
+   "q": "Samarqand shahri 2750 yoshda deb aniqlangan",
+   "a": true
+  },
+  {
+   "q": "Dastlabki kalendar Qadimgi Misrda yaratilgan",
+   "a": true
+  },
+  {
+   "q": "Eng ulkan ehromni fir'avn Xufu qurdirgan",
+   "a": true
+  },
+  {
+   "q": "Kolumb Hindistonga yetib keldim deb o'ylagan, aslida yangi yerga kelgan",
+   "a": true
+  },
+  {
+   "q": "Birinchi jahon urushi 1939-yilda boshlangan",
+   "a": false
+  },
+  {
+   "q": "Germaniya 1945-yil 8-mayda taslim bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Buyuk Ipak yo'li Sian shahridan boshlangan",
+   "a": true
+  },
+  {
+   "q": "Zardushtiylik Qadimgi Misrda vujudga kelgan",
+   "a": false
+  }
+ ]
+}

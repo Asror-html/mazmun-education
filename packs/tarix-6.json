@@ -1,0 +1,178 @@
+{
+ "id": "tarix-6",
+ "subject": "tarix",
+ "title": "6-sinf · Qadimgi dunyo tarixi",
+ "quizbattle": {
+  "categories": [
+   "Qadimgi Misr",
+   "Qadimgi Yunoniston",
+   "Qadimgi Rim",
+   "O'rta Osiyo"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Qadimgi Misr-100": {
+    "q": "Misr hukmdori qanday nom bilan atalgan?",
+    "a": "Fir'avn (ma'nosi — «ulug' xonadon»)"
+   },
+   "Qadimgi Misr-200": {
+    "q": "Qadimgi Misrda yozuv yozish uchun nimadan foydalanilgan?",
+    "a": "Papirus (qamish poyasining mag'zi)"
+   },
+   "Qadimgi Misr-300": {
+    "q": "Xeops (Xufu) piramidasi qachon qurilgan?",
+    "a": "Miloddan avvalgi 2600-yil"
+   },
+   "Qadimgi Yunoniston-100": {
+    "q": "«Polis» so'zi qanday ma'noni anglatadi?",
+    "a": "Shahar"
+   },
+   "Qadimgi Yunoniston-200": {
+    "q": "«Demokratiya» so'zi nimani anglatadi?",
+    "a": "«Xalq hokimiyati»"
+   },
+   "Qadimgi Yunoniston-300": {
+    "q": "Olimpiya o'yinlari birinchi marta qachon o'tkazilgan?",
+    "a": "Miloddan avvalgi 776-yil"
+   },
+   "Qadimgi Rim-100": {
+    "q": "Rim qachon tashkil topgan?",
+    "a": "Miloddan avvalgi 753-yil"
+   },
+   "Qadimgi Rim-200": {
+    "q": "Rimda Respublika qachon e'lon qilingan?",
+    "a": "Miloddan avvalgi 509-yil"
+   },
+   "Qadimgi Rim-300": {
+    "q": "G'arbiy Rim imperiyasi qachon qulagan?",
+    "a": "Milodiy 476-yil"
+   },
+   "O'rta Osiyo-100": {
+    "q": "Zardushtiylikning muqaddas kitobi qanday ataladi?",
+    "a": "«Avesto»"
+   },
+   "O'rta Osiyo-200": {
+    "q": "Makedoniyalik Aleksandr Sharqqa yurishini qachon boshlagan?",
+    "a": "Miloddan avvalgi 334-yil"
+   },
+   "O'rta Osiyo-300": {
+    "q": "O'rta Osiyoda yunon-makedon istilochilariga qarshi kurashgan qahramon kim?",
+    "a": "Spitamen (Spitaman)"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Arxeologiya nimani o'rganadi?",
+   "a": "Ashyoviy manbalar asosida tarixiy o'tmishni qayta tiklovchi fan (qadimshunoslik)"
+  },
+  {
+   "q": "Agora nima?",
+   "a": "Qadimgi Yunoniston shaharlarida xalq yig'ilish joyi, markaziy maydon"
+  },
+  {
+   "q": "Akveduk nima uchun qurilgan?",
+   "a": "Rimda shaharga suv keltirish uchun (ustida arig'i bor baland ko'prik)"
+  },
+  {
+   "q": "«Senat» so'zi nimani anglatadi?",
+   "a": "«Oqsoqollar kengashi»"
+  },
+  {
+   "q": "Spartak qo'zg'oloni qachon bo'lgan?",
+   "a": "Miloddan avvalgi 74-yil"
+  },
+  {
+   "q": "Marafon tekisligidagi jang qachon bo'lgan?",
+   "a": "Miloddan avvalgi 490-yil"
+  },
+  {
+   "q": "Buyuk Ipak yo'li qachon vujudga kelgan?",
+   "a": "Miloddan avvalgi II asrda"
+  },
+  {
+   "q": "Kushon podsholigi qachon gullagan?",
+   "a": "Milodiy I asrda"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Fir'avn",
+   "def": "Misr hukmdori («ulug' xonadon»)"
+  },
+  {
+   "term": "Piramida",
+   "def": "Mahobatli tosh inshoot, fir'avnlar maqbarasi"
+  },
+  {
+   "term": "Sfinks",
+   "def": "Gavdasi sherniki, boshi insonniki bo'lgan afsonaviy haykal"
+  },
+  {
+   "term": "Polis",
+   "def": "Yunoncha «shahar»"
+  },
+  {
+   "term": "Konsul",
+   "def": "Respublika davrida Rimdagi oliy siyosiy lavozim"
+  },
+  {
+   "term": "Forum",
+   "def": "Rimda yig'ilish va savdo-sotiq maydoni"
+  },
+  {
+   "term": "Falsafa",
+   "def": "Yunoncha «donishmandlikni sevish»"
+  },
+  {
+   "term": "Zikkurat",
+   "def": "Tepasida ibodatxonasi bo'lgan zinapoyali baland inshoot"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Papirus — qamish poyasining mag'zi, yozuv uchun ishlatilgan",
+   "a": true
+  },
+  {
+   "q": "«Demokratiya» yunoncha «xalq hokimiyati» degan ma'noni bildiradi",
+   "a": true
+  },
+  {
+   "q": "Olimpiya o'yinlari birinchi marta miloddan avvalgi 776-yilda o'tkazilgan",
+   "a": true
+  },
+  {
+   "q": "Rimning tashkil topishi miloddan avvalgi 509-yilga to'g'ri keladi",
+   "a": false
+  },
+  {
+   "q": "Aleksandr Makedonskiy Sharqqa yurishini miloddan avvalgi 334-yilda boshlagan",
+   "a": true
+  },
+  {
+   "q": "«Sinantrop» — «xitoy odami» ma'nosini bildiradi",
+   "a": true
+  },
+  {
+   "q": "Marafon jangi miloddan avvalgi 480-yilda bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Konsul Respublika davrida Rimda oliy siyosiy lavozim bo'lgan",
+   "a": true
+  },
+  {
+   "q": "G'arbiy Rim imperiyasi milodiy 395-yilda qulagan",
+   "a": false
+  },
+  {
+   "q": "Xitoyda qog'oz miloddan avvalgi I asrda kashf qilingan",
+   "a": true
+  }
+ ]
+}

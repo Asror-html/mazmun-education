@@ -1,0 +1,178 @@
+{
+ "id": "tarix-7",
+ "subject": "tarix",
+ "title": "7-sinf · O'zbekiston tarixi (IV–XVI asrlar)",
+ "quizbattle": {
+  "categories": [
+   "Arablar va Somoniylar",
+   "Jaloliddin Manguberdi",
+   "Amir Temur",
+   "Mirzo Ulug'bek"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Arablar va Somoniylar-100": {
+    "q": "Ismoil Somoniy butun Movarounnahrni qachon birlashtirgan?",
+    "a": "888-yilda"
+   },
+   "Arablar va Somoniylar-200": {
+    "q": "Qutayba ibn Muslim Buxoroni qachon egallagan?",
+    "a": "709-yilda"
+   },
+   "Arablar va Somoniylar-300": {
+    "q": "Somoniylar hukmronligi qachon barham topgan?",
+    "a": "999-yilda (Buxoroni qoraxoniylar zabt etgan)"
+   },
+   "Jaloliddin Manguberdi-100": {
+    "q": "Chingizxon Xorazmga qachon bostirib kirgan?",
+    "a": "1219-yil kuzida (O'tror qamalidan keyin)"
+   },
+   "Jaloliddin Manguberdi-200": {
+    "q": "Jaloliddin nega «Manguberdi» nomini olgan?",
+    "a": "Burnida xoli (mank) bo'lgani uchun «Mankburni», keyin «Manguberdi»"
+   },
+   "Jaloliddin Manguberdi-300": {
+    "q": "Jaloliddinning mo'g'ullarga qarshi 1221-yilgi mashhur jangi qanday nomlanadi?",
+    "a": "Parvon jangi"
+   },
+   "Amir Temur-100": {
+    "q": "Amir Temur qachon tug'ilgan?",
+    "a": "1336-yil 9-aprel"
+   },
+   "Amir Temur-200": {
+    "q": "Anqara jangi qachon bo'lgan?",
+    "a": "1402-yil 20-iyul"
+   },
+   "Amir Temur-300": {
+    "q": "Anqara jangida Amir Temur kimni asirga olgan?",
+    "a": "Usmonli sultoni Boyazidni"
+   },
+   "Mirzo Ulug'bek-100": {
+    "q": "Ulug'bek rasadxonasi qachon qurilgan?",
+    "a": "1424–1429-yillarda"
+   },
+   "Mirzo Ulug'bek-200": {
+    "q": "Ulug'bek rasadxonasining balandligi necha metr edi?",
+    "a": "31 metr"
+   },
+   "Mirzo Ulug'bek-300": {
+    "q": "Ulug'bekning shoh asari qanday nomlanadi?",
+    "a": "«Ziji jadidi Ko'ragoniy»"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Qutayba ibn Muslim Movarounnahrga harbiy yurishni qachon boshlagan?",
+   "a": "705-yilda (Balx atroflarini zabt etishdan)"
+  },
+  {
+   "q": "Eftallar davlatining dastlabki poytaxtlari qaysi shaharlar bo'lgan?",
+   "a": "Buxoro yaqinidagi Poykant va Varaxsha"
+  },
+  {
+   "q": "Mahmud G'aznaviy qaysi yillarda hukmronlik qilgan?",
+   "a": "997–1030-yillarda"
+  },
+  {
+   "q": "Amir Temur 1370-yil bahorida qaysi hukmdorga qarshi yurish qilgan?",
+   "a": "Balx hukmdori Amir Husaynga"
+  },
+  {
+   "q": "Ibn Sino necha yoshidayoq e'tiborli hakim va olim bo'lgan?",
+   "a": "O'n yetti yoshida"
+  },
+  {
+   "q": "Mirzo Ulug'bek qaysi yillarda yashagan?",
+   "a": "1394–1449-yillarda"
+  },
+  {
+   "q": "Jaloliddin Manguberdi qaysi yillarda yashagan?",
+   "a": "1198–1231-yillarda"
+  },
+  {
+   "q": "Amir Temur va Misr sultonlari o'rtasida elchilik aloqalari qaysi yillarda bo'lgan?",
+   "a": "1386–1405-yillar mobaynida"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Eftallar",
+   "def": "Ilk o'rta asrlarning qudratli davlati"
+  },
+  {
+   "term": "Muqanna",
+   "def": "Yuziga ko'k parda tutib yurgani uchun shunday atalgan qo'zg'olon yetakchisi"
+  },
+  {
+   "term": "Qutayba ibn Muslim",
+   "def": "Movarounnahrga arablar yurishiga boshchilik qilgan Xuroson noibi"
+  },
+  {
+   "term": "Ismoil Somoniy",
+   "def": "888-yilda Movarounnahrni birlashtirgan hukmdor"
+  },
+  {
+   "term": "Parvon jangi",
+   "def": "1221-yil, Jaloliddinning mo'g'ullarga qarshi janglaridan biri"
+  },
+  {
+   "term": "Anqara jangi",
+   "def": "1402-yilda Amir Temur va Boyazid qo'shinlari o'rtasidagi jang"
+  },
+  {
+   "term": "Ziji jadidi Ko'ragoniy",
+   "def": "Ulug'bekning yangi astronomik jadvali"
+  },
+  {
+   "term": "Obirahmat",
+   "def": "Ulug'bek rasadxonasi qurilgan anhor bo'yi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Ismoil Somoniy 888-yilda Movarounnahrni birlashtirgan",
+   "a": true
+  },
+  {
+   "q": "Qutayba Buxoroni 705-yilda egallagan",
+   "a": false
+  },
+  {
+   "q": "Mahmud G'aznaviy 997–1030-yillarda hukmronlik qilgan",
+   "a": true
+  },
+  {
+   "q": "Jaloliddin Manguberdi 1198–1231-yillarda yashagan",
+   "a": true
+  },
+  {
+   "q": "Amir Temur 1336-yilda tug'ilgan",
+   "a": true
+  },
+  {
+   "q": "Anqara jangida Amir Temur Usmonli sultoni Boyazidni asirga olgan",
+   "a": true
+  },
+  {
+   "q": "Ulug'bek rasadxonasi Buxoroda qurilgan",
+   "a": false
+  },
+  {
+   "q": "Ulug'bek rasadxonasining balandligi 31 metr edi",
+   "a": true
+  },
+  {
+   "q": "Somoniylar davlati 999-yilda qoraxoniylar tomonidan tugatilgan",
+   "a": true
+  },
+  {
+   "q": "Amir Temur 1402-yilda Anqara yaqinida Misr sultonini mag'lub etgan",
+   "a": false
+  }
+ ]
+}
