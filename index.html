@@ -139,6 +139,10 @@
   .feedback{font-size:20px;font-weight:800;min-height:34px;margin-top:16px;text-align:center;}
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
   .btn.sm{min-height:36px;padding:0 16px;font-size:13px;}
+  .creds{margin-top:18px;padding:18px 20px;border-radius:22px;background:rgba(45,212,191,.18);border:1px solid rgba(127,240,224,.5);display:flex;flex-direction:column;gap:10px;}
+  .creds-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
+  .creds-row span{min-width:120px;font-size:13px;opacity:.8;}
+  .creds code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;font-weight:700;background:rgba(0,0,0,.25);padding:4px 10px;border-radius:8px;overflow-wrap:anywhere;}
   .atable{display:flex;flex-direction:column;}
   .arow{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px;}
   .arow:last-child{border-bottom:0;}
@@ -182,6 +186,8 @@
 const SUPABASE_URL = "https://bcqpfxwtlgxmunzgfibq.supabase.co";
 const SUPABASE_KEY = "sb_publishable_Pr2l6QO9NuJFnAQMnisZAg_snri4wY2";
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+// Separate client that never stores a session: used by the admin to create teacher accounts without logging out.
+const sbTemp = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth:{ persistSession:false, autoRefreshToken:false, detectSessionInUrl:false, storageKey:'otp-temp' } });
 
 let currentUser = null;
 
@@ -215,6 +221,7 @@ const I18N = {
     nav_admin:"Admin", admin_title:"Admin panel", tab_teachers:"O'qituvchilar", tab_books:"Kitoblar", col_email:"Email", col_status:"Holat", col_date:"Sana", col_subject:"Fan", col_title:"Nomi",
     st_active:"Faol", st_pending:"Kutmoqda", st_admin:"Admin", approve:"Tasdiqlash", disable:"O'chirib qo'yish", del:"O'chirish", confirm_del:"Rostdan ham o'chirasizmi?", no_data:"Ma'lumot yo'q",
     pending_title:"Hisobingiz tasdiqlanmoqda", pending_text:"Administrator hisobingizni tasdiqlagach, platformadan foydalanishingiz mumkin. Keyinroq qayta kiring.", check_again:"Qayta tekshirish",
+    add_teacher:"Yangi o'qituvchi qo'shish", gen_pass:"Yaratish", create_teacher:"Hisob yaratish", creds_title:"Hisob yaratildi", creds_login:"Login (email)", creds_password:"Parol", copy:"Nusxalash", copied:"Nusxalandi", creds_note:"Bu ma'lumotlarni o'qituvchiga bering. Parol bir marta ko'rsatiladi.", err_exists:"Bu email allaqachon ro'yxatdan o'tgan", confirm_needed:"Eslatma: Supabase'da email tasdiqlash yoqilgan, o'qituvchi xatdagi havolani bosishi kerak.", creating:"Yaratilmoqda...",
     save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
   },
   ru: {
@@ -242,6 +249,7 @@ const I18N = {
     nav_admin:"Админ", admin_title:"Панель администратора", tab_teachers:"Учителя", tab_books:"Книги", col_email:"Email", col_status:"Статус", col_date:"Дата", col_subject:"Предмет", col_title:"Название",
     st_active:"Активен", st_pending:"Ожидает", st_admin:"Админ", approve:"Одобрить", disable:"Отключить", del:"Удалить", confirm_del:"Точно удалить?", no_data:"Нет данных",
     pending_title:"Ваш аккаунт ожидает одобрения", pending_text:"Когда администратор одобрит аккаунт, вы сможете пользоваться платформой. Зайдите позже.", check_again:"Проверить снова",
+    add_teacher:"Добавить учителя", gen_pass:"Сгенерировать", create_teacher:"Создать аккаунт", creds_title:"Аккаунт создан", creds_login:"Логин (email)", creds_password:"Пароль", copy:"Копировать", copied:"Скопировано", creds_note:"Передайте эти данные учителю. Пароль показывается один раз.", err_exists:"Этот email уже зарегистрирован", confirm_needed:"Внимание: в Supabase включено подтверждение email, учитель должен перейти по ссылке из письма.", creating:"Создание...",
     save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
   },
   en: {
@@ -269,6 +277,7 @@ const I18N = {
     nav_admin:"Admin", admin_title:"Admin panel", tab_teachers:"Teachers", tab_books:"Books", col_email:"Email", col_status:"Status", col_date:"Date", col_subject:"Subject", col_title:"Title",
     st_active:"Active", st_pending:"Pending", st_admin:"Admin", approve:"Approve", disable:"Disable", del:"Delete", confirm_del:"Delete this?", no_data:"No data",
     pending_title:"Your account is awaiting approval", pending_text:"Once the administrator approves your account you can use the platform. Please check back later.", check_again:"Check again",
+    add_teacher:"Add teacher", gen_pass:"Generate", create_teacher:"Create account", creds_title:"Account created", creds_login:"Login (email)", creds_password:"Password", copy:"Copy", copied:"Copied", creds_note:"Give these details to the teacher. The password is shown only once.", err_exists:"This email is already registered", confirm_needed:"Note: email confirmation is enabled in Supabase, so the teacher must click the link in the email.", creating:"Creating...",
     save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
   }
 };
@@ -555,8 +564,57 @@ async function renderAdmin(){
       <button type="button" class="${adminTab==='teachers'?'on':''}" onclick="setAdminTab('teachers')">${t('tab_teachers')}</button>
       <button type="button" class="${adminTab==='books'?'on':''}" onclick="setAdminTab('books')">${t('tab_books')}</button>
     </div>
+    ${adminTab==='teachers' ? addTeacherForm() : ''}
     <div class="panel" id="admin-body"><div class="loader">${t('loading')}</div></div>`);
   if(adminTab==='teachers') await loadAdminTeachers(); else await loadAdminBooks();
+}
+function addTeacherForm(){
+  return `<form class="panel" onsubmit="return createTeacher(event)">
+    <h4>${t('add_teacher')}</h4>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:end">
+      <div class="form-row" style="margin:0"><label for="nt-email">${t('creds_login')}</label><input id="nt-email" type="email" autocomplete="off" placeholder="teacher@school.uz"></div>
+      <div class="form-row" style="margin:0"><label for="nt-pass">${t('creds_password')}</label><input id="nt-pass" type="text" autocomplete="off" minlength="6"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="fillPassword()">${t('gen_pass')}</button><button class="btn" type="submit" id="nt-submit">${t('create_teacher')}</button></div>
+    </div>
+    <div id="new-creds"></div>
+    <div class="msg-err" id="nt-error" role="alert" style="margin-top:12px"></div>
+  </form>`;
+}
+function genPassword(){
+  const chars = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const a = new Uint32Array(10); crypto.getRandomValues(a);
+  return Array.from(a, n => chars[n % chars.length]).join('');
+}
+function fillPassword(){ const el = document.getElementById('nt-pass'); if(el) el.value = genPassword(); }
+let LAST_CREDS = '';
+async function createTeacher(e){
+  e.preventDefault();
+  const email = document.getElementById('nt-email').value.trim();
+  const password = document.getElementById('nt-pass').value;
+  const err = document.getElementById('nt-error'), out = document.getElementById('new-creds'), btn = document.getElementById('nt-submit');
+  err.textContent = ''; out.innerHTML = '';
+  if(!email || !password){ err.textContent = t('err_empty'); return false; }
+  if(password.length < 6){ err.textContent = t('err_short'); return false; }
+  btn.disabled = true; btn.textContent = t('creating');
+  const { data, error } = await sbTemp.auth.signUp({ email, password });
+  btn.disabled = false; btn.textContent = t('create_teacher');
+  if(error){ err.textContent = authError(error.message); return false; }
+  if(!data.user || (data.user.identities && data.user.identities.length === 0)){ err.textContent = t('err_exists'); return false; }
+  // approve the new profile right away (admin policy allows this)
+  const up = await sb.from('profiles').update({ approved: true }).eq('id', data.user.id);
+  if(up.error){ err.textContent = t('error', up.error.message); }
+  LAST_CREDS = `${t('creds_login')}: ${email}\n${t('creds_password')}: ${password}\n${location.origin}`;
+  out.innerHTML = `<div class="creds"><strong>${t('creds_title')}</strong>
+    <div class="creds-row"><span>${t('creds_login')}</span><code>${esc(email)}</code></div>
+    <div class="creds-row"><span>${t('creds_password')}</span><code>${esc(password)}</code></div>
+    <div style="font-size:13px;opacity:.85">${t('creds_note')}${data.session ? '' : '<br>' + t('confirm_needed')}</div>
+    <button type="button" class="btn sm" onclick="copyCreds(this)">${t('copy')}</button></div>`;
+  document.getElementById('nt-email').value = ''; document.getElementById('nt-pass').value = '';
+  loadAdminTeachers();
+  return false;
+}
+async function copyCreds(btn){
+  try{ await navigator.clipboard.writeText(LAST_CREDS); btn.textContent = t('copied'); }catch(e){ prompt('', LAST_CREDS); }
 }
 function fmtDate(d){ try{ return new Date(d).toLocaleDateString(lang==='uz'?'uz-UZ':lang==='ru'?'ru-RU':'en-GB'); }catch(e){ return ''; } }
 async function loadAdminTeachers(){
