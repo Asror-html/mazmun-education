@@ -174,5 +174,35 @@
    "q": "Amir Temur 1402-yilda Anqara yaqinida Misr sultonini mag'lub etgan",
    "a": false
   }
+ ],
+ "timeline": [
+  {
+   "year": 709,
+   "event": "Qutayba Buxoroni egalladi"
+  },
+  {
+   "year": 888,
+   "event": "Ismoil Somoniy Movarounnahrni birlashtirdi"
+  },
+  {
+   "year": 999,
+   "event": "Somoniylar davlati tugatildi"
+  },
+  {
+   "year": 1221,
+   "event": "Jaloliddin Manguberdining Sind daryosi bo'yidagi jangi"
+  },
+  {
+   "year": 1370,
+   "event": "Amir Temur hokimiyat tepasiga keldi"
+  },
+  {
+   "year": 1402,
+   "event": "Anqara jangi"
+  },
+  {
+   "year": 1424,
+   "event": "Ulug'bek rasadxonasi qurila boshlandi"
+  }
  ]
 }

@@ -318,6 +318,26 @@
   .q-img{display:block;width:100%;max-height:38vh;object-fit:contain;border-radius:20px;margin:0 auto 18px;}
   .present .q-img{max-height:46vh;}
   .mem-card .face img{display:block;width:100%;height:100%;object-fit:cover;border-radius:18px;}
+  /* ---------- Teams & timeline ---------- */
+  .teams{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700;}
+  .team{display:flex;align-items:center;gap:6px;padding:4px 8px 4px 6px;border-radius:999px;background:var(--glass);border:2px solid var(--glass-line);}
+  .team.turn{border-color:var(--orange);box-shadow:0 0 0 4px rgba(253,125,0,.3);}
+  .team button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+  .team-name{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;}
+  .team-name b{font-size:1.6em;font-variant-numeric:tabular-nums;}
+  .team-adj button{width:36px;height:36px;border-radius:50%;font-size:20px;}
+  .team-adj button:hover{background:rgba(127,150,220,.25);}
+  .present .teams{font-size:clamp(18px,2vw,34px);}
+  .tl-line{list-style:none;margin:20px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;}
+  .tl-line li{min-height:120px;border-radius:22px;border:2px dashed var(--glass-line);padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-weight:700;overflow-wrap:anywhere;}
+  .tl-line li.done{border-style:solid;border-color:var(--orange);background:var(--glass);}
+  .tl-line li b{font-size:24px;}
+  .tl-pool{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:8px 0 24px;}
+  .tl-pool .card{justify-content:center;text-align:center;flex-direction:column;font-weight:700;font-size:17px;}
+  .tl-line .q-img,.tl-pool .q-img{max-height:120px;margin:0;}
+  .present .tl-line li,.present .tl-pool .card{font-size:clamp(16px,1.8vw,30px);}
+  .present .tl-line li b{font-size:clamp(24px,3vw,52px);}
+  @media (max-width:760px){.tl-line{grid-template-columns:1fr;}.tl-line li{min-height:56px;}}
 </style>
 </head>
 <body>
@@ -357,6 +377,7 @@ const I18N = {
     g_wheel:"Omad g'ildiragi", g_wheel_d:"G'ildirakni aylantiring va savolga javob bering",
     g_memory:"Juftlikni top", g_memory_d:"Atama va ta'rifni mos qiling",
     g_tfrush:"To'g'ri yoki noto'g'ri", g_tfrush_d:"Tezkor viktorina",
+    g_timeline:"Vaqt lentasi", g_timeline_d:"Voqealarni tartib bilan joylashtiring", tl_hint:"Qolgan voqealardan eng avval bo'lganini tanlang", tl_wrong:"Bundan oldin boshqa voqea bo'lgan", tl_done:"Lenta tayyor! Xatolar: {0}", tl_event:"Voqea", tl_year:"Yil (miloddan avvalgi bo'lsa, minus bilan)", ed_timeline:"Yangi voqea qo'shish", bc:"mil. avv. {0}", teams:"Jamoaviy o'yin", team_n:"{0}-jamoa", team_off:"O'chirish", team_next:"Navbat o'tsin", team_reset:"Hisobni tozalash", team_right:"To'g'ri: +{0}", team_wrong:"Noto'g'ri",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
     found:"Topilgan juftliklar: {0} / {1}", qn:"Savol {0} / {1} — Ball: {2}", final:"Yakuniy natija", final_score:"{0} / {1} to'g'ri!", restart:"Qayta boshlash",
     t_true:"TO'G'RI", t_false:"NOTO'G'RI", ok:"To'g'ri!", bad:"Noto'g'ri. To'g'ri javob: {0}",
@@ -393,6 +414,7 @@ const I18N = {
     g_wheel:"Колесо удачи", g_wheel_d:"Крутите колесо и отвечайте на вопрос",
     g_memory:"Найди пару", g_memory_d:"Сопоставьте термин и определение",
     g_tfrush:"Верно или неверно", g_tfrush_d:"Быстрая викторина",
+    g_timeline:"Лента времени", g_timeline_d:"Расставьте события по порядку", tl_hint:"Выберите самое раннее из оставшихся событий", tl_wrong:"Раньше было другое событие", tl_done:"Лента собрана! Ошибок: {0}", tl_event:"Событие", tl_year:"Год (до н. э. со знаком минус)", ed_timeline:"Добавить событие", bc:"{0} до н. э.", teams:"Командная игра", team_n:"Команда {0}", team_off:"Выключить", team_next:"Передать ход", team_reset:"Сбросить счёт", team_right:"Верно: +{0}", team_wrong:"Неверно",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
     found:"Найдено пар: {0} / {1}", qn:"Вопрос {0} / {1} — Баллы: {2}", final:"Итоговый результат", final_score:"{0} из {1} верно!", restart:"Начать заново",
     t_true:"ВЕРНО", t_false:"НЕВЕРНО", ok:"Верно!", bad:"Неверно. Правильный ответ: {0}",
@@ -429,6 +451,7 @@ const I18N = {
     g_wheel:"Wheel of Fortune", g_wheel_d:"Spin the wheel and answer the question",
     g_memory:"Match the Pairs", g_memory_d:"Match each term with its definition",
     g_tfrush:"True or False", g_tfrush_d:"A fast quiz",
+    g_timeline:"Timeline", g_timeline_d:"Put the events in order", tl_hint:"Pick the earliest of the remaining events", tl_wrong:"Another event came before this one", tl_done:"Timeline complete! Mistakes: {0}", tl_event:"Event", tl_year:"Year (use a minus for BC)", ed_timeline:"Add an event", bc:"{0} BC", teams:"Team play", team_n:"Team {0}", team_off:"Turn off", team_next:"Next turn", team_reset:"Reset score", team_right:"Correct: +{0}", team_wrong:"Wrong",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
     found:"Pairs found: {0} / {1}", qn:"Question {0} / {1} — Score: {2}", final:"Final result", final_score:"{0} / {1} correct!", restart:"Play again",
     t_true:"TRUE", t_false:"FALSE", ok:"Correct!", bad:"Wrong. Correct answer: {0}",
@@ -508,7 +531,8 @@ const CONTENT = {
     { id:"quizbattle", title:"Bilimlar Jangi", emoji:"🏆", desc:"Toifa va ball tanlab savolga javob bering (Jeopardy uslubida)" },
     { id:"wheel", title:"Omad G'ildiragi", emoji:"🎡", desc:"G'ildirakni aylantiring — chiqqan savolga javob bering" },
     { id:"memory", title:"Juftlikni Top", emoji:"🧩", desc:"Atama va ta'rifni mos qiling" },
-    { id:"tfrush", title:"To'g'ri yoki Noto'g'ri", emoji:"⚡", desc:"Tezkor va qiziqarli viktorina" }
+    { id:"tfrush", title:"To'g'ri yoki Noto'g'ri", emoji:"⚡", desc:"Tezkor va qiziqarli viktorina" },
+    { id:"timeline", title:"Vaqt Lentasi", emoji:"⏳", desc:"Voqealarni tartib bilan joylashtiring", only:["tarix"] }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -598,6 +622,16 @@ const CONTENT = {
         {q:"«Boburnoma» asarini Ibn Sino yozgan", a:false},
         {q:"Buyuk ipak yo'li faqat dengiz orqali o'tgan", a:false},
         {q:"Al-Xorazmiy Xorazmda tug'ilgan", a:true}
+      ],
+      timeline: [
+        {year:1219, event:"Chingizxonning O'rta Osiyoga bosqini boshlandi"},
+        {year:1336, event:"Amir Temur tug'ildi"},
+        {year:1370, event:"Amir Temur hokimiyat tepasiga keldi"},
+        {year:1394, event:"Mirzo Ulug'bek tug'ildi"},
+        {year:1483, event:"Zahiriddin Muhammad Bobur tug'ildi"},
+        {year:1526, event:"Panipat jangi"},
+        {year:1991, event:"O'zbekiston mustaqilligi e'lon qilindi"},
+        {year:1992, event:"O'zbekiston Konstitutsiyasi qabul qilindi"}
       ]
     },
     ingliz: {
@@ -632,6 +666,7 @@ function gem(id, size){
 const subjTitle = id => t('s_'+id);
 /* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
 const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+const gamesFor = sid => CONTENT.games.filter(g=>!g.only || g.only.includes(sid));
 const subjCover = id => `url(assets/subjects/${id}.webp) center/cover no-repeat`;
 function applySubjectTheme(){
   const b = document.body, s = CONTENT.subjects.find(x=>x.id===state.subject);
@@ -1148,7 +1183,7 @@ function renderGameSubject(){
     ${crumbs([`<button type="button" onclick="goGamesHub()">${t('nav_games')}</button>`, t('g_'+gid)])}
     <div class="page-head"><h1>${t('hub_pick_subject')}</h1></div>
     <section class="grid subjects">
-      ${CONTENT.subjects.map(s=>`<button type="button" class="card" onclick="hubPlay('${s.id}')">${gem(s.id,64)}<span><h3>${subjTitle(s.id)}</h3></span></button>`).join('')}
+      ${CONTENT.subjects.filter(s=>gamesFor(s.id).some(g=>g.id===state.game)).map(s=>`<button type="button" class="card" onclick="hubPlay('${s.id}')">${gem(s.id,64)}<span><h3>${subjTitle(s.id)}</h3></span></button>`).join('')}
     </section>`);
 }
 async function renderAllBooks(){
@@ -1227,7 +1262,7 @@ function renderGames(){
       : crumbs([`<button type="button" onclick="goHome()">${t('nav_home')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, esc(state.book ? state.book.title : '')])}
     <div class="page-head"><h1>${t('pick_game')}</h1></div>
     <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
-      ${CONTENT.games.map(g=>{ return `
+      ${gamesFor(id).map(g=>{ return `
         <button type="button" class="card" onclick="goGame('${g.id}')">
           ${gem(g.id,72)}
           <span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span>
@@ -1246,12 +1281,14 @@ function renderGame(){
   app.innerHTML = shell(`
     ${crumbs(parts)}
     <div class="page-head"><h1>${t('g_'+gid)}</h1><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="togglePresent()">${document.body.classList.contains('present') ? t('exit_fullscreen') : t('fullscreen')}</button><button type="button" class="btn ghost" onclick="${back}">${t('back_games')}</button></div></div>
+    <div id="teams-bar">${teamsBar()}</div>
     <div id="game-root"></div>`);
   const root = document.getElementById('game-root');
   if(gid==='quizbattle') return renderQuizBattle(root, id);
   if(gid==='wheel') return renderWheel(root, id);
   if(gid==='memory') return renderMemory(root, id);
   if(gid==='tfrush') return renderTFRush(root, id);
+  if(gid==='timeline') return renderTimeline(root, id);
 }
 
 /* ---------------- editor helpers ---------------- */
@@ -1307,7 +1344,7 @@ const uiConfirm = (msg, yes) => uiDialog({ msg, icon:'warn', buttons:[{ label:t(
 
 function closeModal(){ const el = document.getElementById('modal-overlay'); if(el) el.remove(); }
 function modalActions(){
-  return `<div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button><button type="button" class="btn ghost" onclick="closeModal()">${t('close')}</button></div>`;
+  return `<div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>${TEAMS ? `<button type="button" class="btn ok" onclick="award(100);closeModal()">${t('team_right',100)}</button><button type="button" class="btn ghost" onclick="award(0);closeModal()">${t('team_wrong')}</button>` : ''}<button type="button" class="btn ghost" onclick="closeModal()">${t('close')}</button></div>`;
 }
 
 /* ================= QUIZ BATTLE ================= */
@@ -1344,6 +1381,7 @@ function openCell(subjectId, key){
   const pts = key.slice(key.lastIndexOf('-')+1);
   showModal(`<div class="points">${t('points_n', pts)}</div>${qImg(cell)}<div class="question">${esc(cell.q)}</div><div class="answer" id="ans-area">${esc(cell.a)}</div>
     <div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>
+    ${TEAMS ? `<button type="button" class="btn ok" data-key="${esc(key)}" onclick="award(${+pts});markUsed('${subjectId}',this.dataset.key)">${t('team_right',+pts)}</button><button type="button" class="btn ghost" data-key="${esc(key)}" onclick="award(0);markUsed('${subjectId}',this.dataset.key)">${t('team_wrong')}</button>` : ''}
     <button type="button" class="btn ghost" data-key="${esc(key)}" onclick="markUsed('${subjectId}',this.dataset.key)">${t('close')}</button></div>`);
 }
 function markUsed(subjectId, key){
@@ -1429,6 +1467,7 @@ function flipCard(key){
     const c1 = st.cards.find(c=>c.key===k1), c2 = st.cards.find(c=>c.key===k2);
     if(c1.pairId===c2.pairId){
       setTimeout(()=>{
+        award(100, true);
         [k1,k2].forEach(k=>document.querySelector(`.mem-card[data-key="${k}"]`).classList.add('matched'));
         st.matched.add(c1.pairId);
         const sc = document.getElementById('mem-score'); if(sc) sc.textContent = st.matched.size;
@@ -1436,6 +1475,7 @@ function flipCard(key){
       }, 500);
     } else {
       setTimeout(()=>{
+        award(0);
         [k1,k2].forEach(k=>{ const e = document.querySelector(`.mem-card[data-key="${k}"]`); if(e){ e.classList.remove('flipped'); e.classList.add('hidden-face'); } });
         st.flipped = []; st.locked = false;
       }, 900);
@@ -1493,6 +1533,7 @@ function answerTF(subjectId, choice){
   TF.busy = true;
   const q = TF.qs[TF.idx], correct = choice === q.a;
   if(correct) TF.score++;
+  award(correct ? 100 : 0);
   const fb = document.getElementById('tf-feedback');
   fb.textContent = correct ? t('ok') : t('bad', q.a ? t('t_true') : t('t_false'));
   fb.className = 'feedback ' + (correct?'ok':'bad');
@@ -1507,6 +1548,64 @@ function addTFItem(subjectId){
   saveExtra(subjectId,'tfrush',extra);
   document.getElementById('tf-q').value = '';
   toast(t('saved'),'ok');
+}
+
+/* ================= TEAMS ================= */
+let TEAMS = null;
+function teamsBar(){
+  if(!TEAMS) return `<div class="teams"><span>${t('teams')}</span><button type="button" class="btn ghost sm" onclick="setTeams(2)">2</button><button type="button" class="btn ghost sm" onclick="setTeams(3)">3</button></div>`;
+  return `<div class="teams">${TEAMS.list.map((x,i)=>`<div class="team ${i===TEAMS.turn?'turn':''}"><button type="button" class="team-name" aria-pressed="${i===TEAMS.turn}" onclick="setTurn(${i})"><span>${t('team_n',i+1)}</span><b>${x}</b></button>
+      <span class="team-adj"><button type="button" onclick="addScore(${i},-100)" aria-label="-100">−</button><button type="button" onclick="addScore(${i},100)" aria-label="+100">+</button></span></div>`).join('')}
+    <button type="button" class="btn ghost sm" onclick="award(0)">${t('team_next')}</button><button type="button" class="btn ghost sm" onclick="setTeams(TEAMS.list.length)">${t('team_reset')}</button><button type="button" class="btn ghost sm" onclick="setTeams(0)">${t('team_off')}</button></div>`;
+}
+function drawTeams(){ const el = document.getElementById('teams-bar'); if(el) el.innerHTML = teamsBar(); }
+function setTeams(n){ TEAMS = n ? { list:Array(n).fill(0), turn:0 } : null; drawTeams(); }
+function setTurn(i){ TEAMS.turn = i; drawTeams(); }
+function addScore(i, d){ TEAMS.list[i] += d; drawTeams(); }
+/* Joriy jamoaga ball beradi; keep=false bo'lsa navbat keyingisiga o'tadi */
+function award(pts, keep){
+  if(!TEAMS) return;
+  TEAMS.list[TEAMS.turn] += pts;
+  if(!keep) TEAMS.turn = (TEAMS.turn + 1) % TEAMS.list.length;
+  drawTeams();
+}
+
+/* ================= TIMELINE ================= */
+let TL = null;
+const fmtYear = y => y < 0 ? t('bc', -y) : String(y);
+function renderTimeline(root, subjectId){
+  const all = getGameData(subjectId,'timeline');
+  if(!all || all.length<2){ root.innerHTML = emptyState() + timelineEditor(subjectId); return; }
+  const items = all.slice().sort(()=>Math.random()-0.5).slice(0,5);
+  TL = { items, placed:[], mistakes:0 };
+  drawTimeline(subjectId);
+}
+function drawTimeline(subjectId, msg){
+  const root = document.getElementById('game-root'); if(!root) return;
+  const left = TL.items.map((it,i)=>({it,i})).filter(x=>!TL.placed.includes(x.i));
+  root.innerHTML = `
+    <div class="scoreboard" style="text-align:center">${left.length ? t('tl_hint') : t('tl_done', TL.mistakes)}</div>
+    <ol class="tl-line">${TL.items.map((_,k)=>{ const it = TL.items[TL.placed[k]]; return it
+      ? `<li class="done"><b>${esc(fmtYear(+it.year))}</b>${qImg(it)}<span>${esc(it.event)}</span></li>` : `<li><b>${k+1}</b></li>`; }).join('')}</ol>
+    <div class="feedback bad" aria-live="polite">${msg ? esc(msg) : ''}</div>
+    <div class="tl-pool">${left.map(x=>`<button type="button" class="card" onclick="pickEvent('${subjectId}',${x.i})">${qImg(x.it)}<span>${esc(x.it.event)}</span></button>`).join('')}</div>
+    ${left.length ? '' : `<div style="text-align:center"><button type="button" class="btn" onclick="renderTimeline(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`}` + timelineEditor(subjectId);
+}
+function pickEvent(subjectId, i){
+  if(!TL || TL.placed.includes(i)) return;
+  const min = Math.min(...TL.items.filter((_,k)=>!TL.placed.includes(k)).map(x=>+x.year));
+  if(+TL.items[i].year === min){ TL.placed.push(i); award(100); drawTimeline(subjectId); }
+  else { TL.mistakes++; award(0); drawTimeline(subjectId, t('tl_wrong')); }
+}
+function timelineEditor(subjectId){
+  return editorBox(t('ed_timeline'), field('tl-event', t('tl_event')) + field('tl-year', t('tl_year')), `addTimelineItem('${subjectId}')`);
+}
+function addTimelineItem(subjectId){
+  const event = document.getElementById('tl-event').value.trim(), raw = document.getElementById('tl-year').value.trim();
+  if(!event || !/^-?\d{1,4}$/.test(raw)){ toast(t('fill_all'),'err'); return; }
+  const extra = getExtra(subjectId,'timeline') || []; extra.push({ event, year:+raw });
+  saveExtra(subjectId,'timeline',extra);
+  renderTimeline(document.getElementById('game-root'), subjectId);
 }
 
 initAuth();

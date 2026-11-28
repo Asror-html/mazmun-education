@@ -174,5 +174,31 @@
    "q": "Zardushtiylik Qadimgi Misrda vujudga kelgan",
    "a": false
   }
+ ],
+ "timeline": [
+  {
+   "year": 1492,
+   "event": "Xristofor Kolumb Amerikaga yetib bordi"
+  },
+  {
+   "year": 1914,
+   "event": "Birinchi jahon urushi boshlandi"
+  },
+  {
+   "year": 1939,
+   "event": "Ikkinchi jahon urushi boshlandi"
+  },
+  {
+   "year": 1945,
+   "event": "Germaniya taslim bo'ldi"
+  },
+  {
+   "year": 1991,
+   "event": "O'zbekiston mustaqilligi e'lon qilindi"
+  },
+  {
+   "year": 1992,
+   "event": "O'zbekiston Konstitutsiyasi qabul qilindi"
+  }
  ]
 }

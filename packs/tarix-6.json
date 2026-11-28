@@ -174,5 +174,31 @@
    "q": "Xitoyda qog'oz miloddan avvalgi I asrda kashf qilingan",
    "a": true
   }
+ ],
+ "timeline": [
+  {
+   "year": -776,
+   "event": "Birinchi Olimpiya o'yinlari"
+  },
+  {
+   "year": -753,
+   "event": "Rim shahriga asos solindi"
+  },
+  {
+   "year": -509,
+   "event": "Rimda respublika o'rnatildi"
+  },
+  {
+   "year": -490,
+   "event": "Marafon jangi"
+  },
+  {
+   "year": -334,
+   "event": "Aleksandr Makedonskiyning Sharqqa yurishi boshlandi"
+  },
+  {
+   "year": 476,
+   "event": "G'arbiy Rim imperiyasi quladi"
+  }
  ]
 }
