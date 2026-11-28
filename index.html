@@ -127,6 +127,15 @@
   .tf-true{background:linear-gradient(180deg,#34e0cc,#0e9f95);} .tf-false{background:linear-gradient(180deg,#ff8a9a,#e0405a);}
   .feedback{font-size:20px;font-weight:800;min-height:34px;margin-top:16px;text-align:center;}
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
+  .btn.sm{min-height:36px;padding:0 16px;font-size:13px;}
+  .atable{display:flex;flex-direction:column;}
+  .arow{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px;}
+  .arow:last-child{border-bottom:0;}
+  .ahead{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.7;}
+  .amail{overflow-wrap:anywhere;font-weight:600;}
+  .aact{display:flex;justify-content:flex-end;}
+  .chip{font-style:normal;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.18);}
+  .chip.ok{background:rgba(45,212,191,.3);} .chip.wait{background:rgba(255,200,90,.35);}
   .loader{text-align:center;padding:40px;color:var(--muted);}
 
   @media (max-width:860px){
@@ -144,6 +153,8 @@
     .cell{min-height:72px;font-size:24px;border-radius:22px;}
     .memory-grid{grid-template-columns:repeat(3,1fr);}
     .tf-btn{padding:20px 32px;font-size:20px;}
+    .arow{grid-template-columns:1fr 1fr;}
+    .ahead{display:none;}
   }
   @media (prefers-reduced-motion:reduce){.wheel{transition:none;}.card,.btn,.cell{transition:none;}}
 </style>
@@ -188,6 +199,9 @@ const I18N = {
     empty_title:"Bu fan uchun hali savollar qo'shilmagan", empty_sub:"Quyidagi shakl orqali birinchi savolni qo'shing",
     ed_quiz:"Yangi savol qo'shish (Bilimlar Jangi)", ed_wheel:"Yangi savol qo'shish (G'ildirak)", ed_memory:"Yangi juftlik qo'shish", ed_tf:"Yangi savol qo'shish",
     ed_cat:"Toifa nomi", ed_cat_ph:"Masalan: Qahramonlar", ed_pts:"Ball", ed_q:"Savol", ed_a:"Javob", ed_term:"Atama", ed_def:"Ta'rif", ed_stmt:"Bayonot", ed_is_true:"Bu bayonot to'g'rimi?",
+    nav_admin:"Admin", admin_title:"Admin panel", tab_teachers:"O'qituvchilar", tab_books:"Kitoblar", col_email:"Email", col_status:"Holat", col_date:"Sana", col_subject:"Fan", col_title:"Nomi",
+    st_active:"Faol", st_pending:"Kutmoqda", st_admin:"Admin", approve:"Tasdiqlash", disable:"O'chirib qo'yish", del:"O'chirish", confirm_del:"Rostdan ham o'chirasizmi?", no_data:"Ma'lumot yo'q",
+    pending_title:"Hisobingiz tasdiqlanmoqda", pending_text:"Administrator hisobingizni tasdiqlagach, platformadan foydalanishingiz mumkin. Keyinroq qayta kiring.", check_again:"Qayta tekshirish",
     save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
   },
   ru: {
@@ -212,6 +226,9 @@ const I18N = {
     empty_title:"Для этого предмета ещё нет вопросов", empty_sub:"Добавьте первый вопрос с помощью формы ниже",
     ed_quiz:"Добавить вопрос («Битва знаний»)", ed_wheel:"Добавить вопрос («Колесо»)", ed_memory:"Добавить пару", ed_tf:"Добавить вопрос",
     ed_cat:"Название темы", ed_cat_ph:"Например: Герои", ed_pts:"Баллы", ed_q:"Вопрос", ed_a:"Ответ", ed_term:"Термин", ed_def:"Определение", ed_stmt:"Утверждение", ed_is_true:"Это утверждение верно?",
+    nav_admin:"Админ", admin_title:"Панель администратора", tab_teachers:"Учителя", tab_books:"Книги", col_email:"Email", col_status:"Статус", col_date:"Дата", col_subject:"Предмет", col_title:"Название",
+    st_active:"Активен", st_pending:"Ожидает", st_admin:"Админ", approve:"Одобрить", disable:"Отключить", del:"Удалить", confirm_del:"Точно удалить?", no_data:"Нет данных",
+    pending_title:"Ваш аккаунт ожидает одобрения", pending_text:"Когда администратор одобрит аккаунт, вы сможете пользоваться платформой. Зайдите позже.", check_again:"Проверить снова",
     save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
   },
   en: {
@@ -236,6 +253,9 @@ const I18N = {
     empty_title:"No questions for this subject yet", empty_sub:"Add the first question using the form below",
     ed_quiz:"Add a question (Quiz Battle)", ed_wheel:"Add a question (Wheel)", ed_memory:"Add a pair", ed_tf:"Add a question",
     ed_cat:"Category name", ed_cat_ph:"E.g. Heroes", ed_pts:"Points", ed_q:"Question", ed_a:"Answer", ed_term:"Term", ed_def:"Definition", ed_stmt:"Statement", ed_is_true:"Is this statement true?",
+    nav_admin:"Admin", admin_title:"Admin panel", tab_teachers:"Teachers", tab_books:"Books", col_email:"Email", col_status:"Status", col_date:"Date", col_subject:"Subject", col_title:"Title",
+    st_active:"Active", st_pending:"Pending", st_admin:"Admin", approve:"Approve", disable:"Disable", del:"Delete", confirm_del:"Delete this?", no_data:"No data",
+    pending_title:"Your account is awaiting approval", pending_text:"Once the administrator approves your account you can use the platform. Please check back later.", check_again:"Check again",
     save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
   }
 };
@@ -365,6 +385,10 @@ const subjTitle = id => t('s_'+id);
    ========================================================= */
 let state = { view:"loading", subject:null, game:null, book:null };
 let BOOKS = [];
+let currentProfile = null;
+let adminTab = 'teachers';
+const isAdmin = () => !!(currentProfile && currentProfile.role === 'admin');
+const isApproved = () => !currentProfile || currentProfile.role === 'admin' || currentProfile.approved !== false;
 
 function storageKey(subjectId, gameId){ return `otp_${subjectId}_${gameId}`; }
 function getExtra(subjectId, gameId){
@@ -394,6 +418,8 @@ function render(){
   document.title = t('app');
   if(state.view==='loading') return app.innerHTML = `<div class="loader">${t('loading')}</div>`;
   if(state.view==='login') return renderLogin();
+  if(state.view==='pending') return renderPending();
+  if(state.view==='admin') return renderAdmin();
   if(state.view==='home') return renderHome();
   if(state.view==='books') return renderBooks();
   if(state.view==='games') return renderGames();
@@ -404,7 +430,7 @@ function shell(inner){
   <div class="shell">
     <aside class="side">
       <div class="logo" onclick="goHome()"><div class="logo-badge">MXM</div><span class="t">${t('app')}</span></div>
-      <nav aria-label="${t('nav_subjects')}"><button type="button" class="on" onclick="goHome()">${t('nav_subjects')}</button></nav>
+      <nav aria-label="${t('nav_subjects')}"><button type="button" class="${state.view==='admin'?'':'on'}" onclick="goHome()">${t('nav_subjects')}</button>${isAdmin() ? `<button type="button" class="${state.view==='admin'?'on':''}" onclick="goAdmin()">${t('nav_admin')}</button>` : ''}</nav>
       <div class="side-bottom">
         <div class="user-mail">${currentUser ? esc(currentUser.email) : ''}</div>
         ${langSwitch(false)}
@@ -427,8 +453,7 @@ function goGame(id){ state.view='game'; state.game=id; render(); }
 async function initAuth(){
   document.documentElement.lang = lang;
   const { data } = await sb.auth.getSession();
-  if(data && data.session){ currentUser = data.session.user; state.view = 'home'; } else { state.view = 'login'; }
-  render();
+  if(data && data.session){ currentUser = data.session.user; await afterLogin(); } else { state.view = 'login'; render(); }
 }
 let authMode = 'login';
 function renderLogin(){
@@ -463,21 +488,101 @@ async function submitAuth(e){
   if(authMode==='login'){
     const { data, error } = await sb.auth.signInWithPassword({ email, password });
     if(error){ errEl.textContent = authError(error.message); return false; }
-    currentUser = data.user; goHome();
+    currentUser = data.user; await afterLogin();
   } else {
     if(password.length < 6){ errEl.textContent = t('err_short'); return false; }
     const { data, error } = await sb.auth.signUp({ email, password });
     if(error){ errEl.textContent = authError(error.message); return false; }
-    if(data.session){ currentUser = data.user; goHome(); }
+    if(data.session){ currentUser = data.user; await afterLogin(); }
     else { errEl.className = 'msg-err msg-ok'; errEl.textContent = t('signup_ok'); }
   }
   return false;
 }
 async function doLogout(){
   await sb.auth.signOut();
-  currentUser = null; authMode = 'login';
+  currentUser = null; currentProfile = null; authMode = 'login';
   state = {view:'login', subject:null, game:null, book:null};
   render();
+}
+
+/* ---------------- PROFILE / ADMIN ---------------- */
+async function loadProfile(){
+  currentProfile = null;
+  if(!currentUser) return;
+  let { data, error } = await sb.from('profiles').select('*').eq('id', currentUser.id).maybeSingle();
+  if(!error && !data){
+    const ins = await sb.from('profiles').insert({ id: currentUser.id, email: currentUser.email, role: 'teacher', approved: false }).select().maybeSingle();
+    data = ins.data;
+  }
+  currentProfile = data || null;
+}
+async function afterLogin(){
+  await loadProfile();
+  state = { view: isApproved() ? 'home' : 'pending', subject:null, game:null, book:null };
+  render();
+}
+function renderPending(){
+  app.innerHTML = `
+  <div class="auth">
+    <div class="auth-top">${langSwitch(true)}</div>
+    <div class="auth-card" style="text-align:center">
+      <div class="auth-head"><div class="logo-badge">MXM</div><h2>${t('pending_title')}</h2><span>${t('pending_text')}</span></div>
+      <button type="button" class="btn full" onclick="afterLogin()">${t('check_again')}</button>
+      <button type="button" class="btn ghost full" style="margin-top:10px" onclick="doLogout()">${t('logout')}</button>
+    </div>
+  </div>`;
+}
+function goAdmin(){ if(!isAdmin()) return; state = {view:'admin', subject:null, game:null, book:null}; render(); }
+function setAdminTab(tab){ adminTab = tab; renderAdmin(); }
+async function renderAdmin(){
+  if(!isAdmin()){ goHome(); return; }
+  app.innerHTML = shell(`
+    <div class="page-head"><h1>${t('admin_title')}</h1></div>
+    <div class="lang" style="max-width:360px" role="tablist">
+      <button type="button" class="${adminTab==='teachers'?'on':''}" onclick="setAdminTab('teachers')">${t('tab_teachers')}</button>
+      <button type="button" class="${adminTab==='books'?'on':''}" onclick="setAdminTab('books')">${t('tab_books')}</button>
+    </div>
+    <div class="panel" id="admin-body"><div class="loader">${t('loading')}</div></div>`);
+  if(adminTab==='teachers') await loadAdminTeachers(); else await loadAdminBooks();
+}
+function fmtDate(d){ try{ return new Date(d).toLocaleDateString(lang==='uz'?'uz-UZ':lang==='ru'?'ru-RU':'en-GB'); }catch(e){ return ''; } }
+async function loadAdminTeachers(){
+  const box = document.getElementById('admin-body');
+  const { data, error } = await sb.from('profiles').select('*').order('created_at', { ascending:false });
+  if(!box) return;
+  if(error){ box.innerHTML = `<div class="loader">${esc(t('error', error.message))}</div>`; return; }
+  if(!data || !data.length){ box.innerHTML = `<div class="empty">${t('no_data')}</div>`; return; }
+  box.innerHTML = `<div class="atable">
+    <div class="arow ahead"><span>${t('col_email')}</span><span>${t('col_status')}</span><span>${t('col_date')}</span><span></span></div>
+    ${data.map(p=>{
+      const admin = p.role==='admin', ok = admin || p.approved !== false;
+      const status = admin ? t('st_admin') : (ok ? t('st_active') : t('st_pending'));
+      const action = admin ? '' : (ok
+        ? `<button type="button" class="btn ghost sm" onclick="setApproved('${p.id}',false)">${t('disable')}</button>`
+        : `<button type="button" class="btn sm" onclick="setApproved('${p.id}',true)">${t('approve')}</button>`);
+      return `<div class="arow"><span class="amail">${esc(p.email)}</span><span><i class="chip ${ok?'ok':'wait'}">${status}</i></span><span>${fmtDate(p.created_at)}</span><span class="aact">${action}</span></div>`;
+    }).join('')}</div>`;
+}
+async function setApproved(id, val){
+  const { error } = await sb.from('profiles').update({ approved: val }).eq('id', id);
+  if(error){ alert(t('error', error.message)); return; }
+  loadAdminTeachers();
+}
+async function loadAdminBooks(){
+  const box = document.getElementById('admin-body');
+  const { data, error } = await sb.from('books').select('*').order('created_at', { ascending:false }).limit(300);
+  if(!box) return;
+  if(error){ box.innerHTML = `<div class="loader">${esc(t('error', error.message))}</div>`; return; }
+  if(!data || !data.length){ box.innerHTML = `<div class="empty">${t('no_data')}</div>`; return; }
+  box.innerHTML = `<div class="atable">
+    <div class="arow ahead"><span>${t('col_title')}</span><span>${t('col_subject')}</span><span>${t('col_date')}</span><span></span></div>
+    ${data.map(b=>`<div class="arow"><span class="amail">${esc(b.title)}</span><span>${CONTENT.subjects.some(s=>s.id===b.subject) ? esc(subjTitle(b.subject)) : esc(b.subject||'')}</span><span>${fmtDate(b.created_at)}</span><span class="aact"><button type="button" class="btn ghost sm" onclick="deleteBook('${b.id}')">${t('del')}</button></span></div>`).join('')}</div>`;
+}
+async function deleteBook(id){
+  if(!confirm(t('confirm_del'))) return;
+  const { error } = await sb.from('books').delete().eq('id', id);
+  if(error){ alert(t('error', error.message)); return; }
+  loadAdminBooks();
 }
 
 /* ---------------- HOME ---------------- */
