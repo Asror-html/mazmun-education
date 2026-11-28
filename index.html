@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <style>
   :root{
     --glass:rgba(255,255,255,.17); --glass-soft:rgba(255,255,255,.13); --glass-line:rgba(255,255,255,.28);
@@ -161,6 +162,21 @@
   .ios-switch.on:active i{transform:translateX(14px);}
   html[data-theme="light"] .ios-switch{background:rgba(120,120,128,.3);}
   html[data-theme="light"] .ios-switch.on{background:#34c759;}
+  .st-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;}
+  .st-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;}
+  .chipb{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:var(--glass-soft);color:#fff;font-weight:700;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);}
+  .chipb i{font-style:normal;font-size:12px;opacity:.75;}
+  .chipb.on{background:#fff;color:#0a2a7a;}
+  .stbl{display:flex;flex-direction:column;}
+  .strow{display:grid;grid-template-columns:40px minmax(0,3fr) minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1fr) 52px;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px;}
+  .strow.shead{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;opacity:.7;}
+  .st-add{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);}
+  .st-add h4{margin-bottom:14px;}
+  .st-add-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;}
+  .btn:disabled{opacity:.5;cursor:default;}
+  html[data-theme="light"] .chipb{color:var(--text);border-color:rgba(1,49,131,.2);background:rgba(255,255,255,.65);box-shadow:inset 0 1px 0 #fff;}
+  html[data-theme="light"] .chipb.on{background:#013183;color:#fff;}
+  html[data-theme="light"] .strow,html[data-theme="light"] .st-add{border-color:rgba(1,49,131,.12);}
   .atable{display:flex;flex-direction:column;}
   .arow{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px;}
   .arow:last-child{border-bottom:0;}
@@ -206,6 +222,8 @@
     .memory-grid{grid-template-columns:repeat(3,1fr);}
     .tf-btn{padding:20px 32px;font-size:20px;}
     .arow{grid-template-columns:1fr 1fr;}
+    .strow{grid-template-columns:1fr 1fr;}
+    .strow.shead{display:none;}
     .ahead{display:none;}
   }
   @media (max-width:1100px){.grid.subjects{grid-template-columns:repeat(2,minmax(0,1fr));}}
@@ -308,6 +326,9 @@ const I18N = {
     st_active:"Faol", st_pending:"Kutmoqda", st_admin:"Admin", approve:"Tasdiqlash", disable:"O'chirib qo'yish", del:"O'chirish", confirm_del:"Rostdan ham o'chirasizmi?", no_data:"Ma'lumot yo'q",
     pending_title:"Hisobingiz tasdiqlanmoqda", pending_text:"Administrator hisobingizni tasdiqlagach, platformadan foydalanishingiz mumkin. Keyinroq qayta kiring.", check_again:"Qayta tekshirish",
     add_teacher:"Yangi o'qituvchi qo'shish", gen_pass:"Yaratish", create_teacher:"Hisob yaratish", creds_title:"Hisob yaratildi", creds_login:"Login (email)", creds_password:"Parol", copy:"Nusxalash", copied:"Nusxalandi", creds_note:"Bu ma'lumotlarni o'qituvchiga bering. Parol bir marta ko'rsatiladi.", err_exists:"Bu email allaqachon ro'yxatdan o'tgan", confirm_needed:"Eslatma: Supabase'da email tasdiqlash yoqilgan, o'qituvchi xatdagi havolani bosishi kerak.", creating:"Yaratilmoqda...",
+    tab_students:"O'quvchilar", st_all:"Hammasi", st_search:"Ism bo'yicha qidirish", st_import:"Excel'dan yuklash", st_export:"Excel'ga yuklab olish", st_export_class:"Sinfni yuklab olish", st_count:"{0} ta o'quvchi", st_none:"O'quvchilar hali yuklanmagan. Excel faylini yuklang.",
+    st_name:"F.I.SH.", st_class:"Sinf", st_birth:"Tug'ilgan sana", st_gender:"Jins", st_m:"Erkak", st_f:"Ayol", st_add:"O'quvchi qo'shish", st_del_confirm:"O'quvchini o'chirasizmi?",
+    imp_title:"Yuklashni tasdiqlang", imp_found:"Topildi: {0} ta o'quvchi, {1} ta sinf", imp_errors:"Xato qatorlar: {0}", imp_confirm:"Yuklash", imp_cancel:"Bekor qilish", imp_done:"Qo'shildi: {0}, takrorlanganlar o'tkazib yuborildi: {1}", imp_bad_file:"Faylni o'qib bo'lmadi yoki ustunlar topilmadi (F.I.SH., Sinf)", imp_working:"Yuklanmoqda...",
     theme_dark:"Qorong'i mavzu", theme_light:"Yorug' mavzu", fullscreen:"Butun ekran", exit_fullscreen:"Oddiy ko'rinish",
     save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
   },
@@ -337,6 +358,9 @@ const I18N = {
     st_active:"Активен", st_pending:"Ожидает", st_admin:"Админ", approve:"Одобрить", disable:"Отключить", del:"Удалить", confirm_del:"Точно удалить?", no_data:"Нет данных",
     pending_title:"Ваш аккаунт ожидает одобрения", pending_text:"Когда администратор одобрит аккаунт, вы сможете пользоваться платформой. Зайдите позже.", check_again:"Проверить снова",
     add_teacher:"Добавить учителя", gen_pass:"Сгенерировать", create_teacher:"Создать аккаунт", creds_title:"Аккаунт создан", creds_login:"Логин (email)", creds_password:"Пароль", copy:"Копировать", copied:"Скопировано", creds_note:"Передайте эти данные учителю. Пароль показывается один раз.", err_exists:"Этот email уже зарегистрирован", confirm_needed:"Внимание: в Supabase включено подтверждение email, учитель должен перейти по ссылке из письма.", creating:"Создание...",
+    tab_students:"Ученики", st_all:"Все", st_search:"Поиск по ФИО", st_import:"Загрузить из Excel", st_export:"Скачать в Excel", st_export_class:"Скачать класс", st_count:"Учеников: {0}", st_none:"Ученики ещё не загружены. Загрузите файл Excel.",
+    st_name:"ФИО", st_class:"Класс", st_birth:"Дата рождения", st_gender:"Пол", st_m:"Мужской", st_f:"Женский", st_add:"Добавить ученика", st_del_confirm:"Удалить ученика?",
+    imp_title:"Подтвердите загрузку", imp_found:"Найдено: {0} учеников, {1} классов", imp_errors:"Строк с ошибками: {0}", imp_confirm:"Загрузить", imp_cancel:"Отмена", imp_done:"Добавлено: {0}, дубликатов пропущено: {1}", imp_bad_file:"Не удалось прочитать файл или не найдены колонки (ФИО, Класс)", imp_working:"Загрузка...",
     theme_dark:"Тёмная тема", theme_light:"Светлая тема", fullscreen:"На весь экран", exit_fullscreen:"Обычный вид",
     save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
   },
@@ -366,6 +390,9 @@ const I18N = {
     st_active:"Active", st_pending:"Pending", st_admin:"Admin", approve:"Approve", disable:"Disable", del:"Delete", confirm_del:"Delete this?", no_data:"No data",
     pending_title:"Your account is awaiting approval", pending_text:"Once the administrator approves your account you can use the platform. Please check back later.", check_again:"Check again",
     add_teacher:"Add teacher", gen_pass:"Generate", create_teacher:"Create account", creds_title:"Account created", creds_login:"Login (email)", creds_password:"Password", copy:"Copy", copied:"Copied", creds_note:"Give these details to the teacher. The password is shown only once.", err_exists:"This email is already registered", confirm_needed:"Note: email confirmation is enabled in Supabase, so the teacher must click the link in the email.", creating:"Creating...",
+    tab_students:"Students", st_all:"All", st_search:"Search by name", st_import:"Import from Excel", st_export:"Download as Excel", st_export_class:"Download class", st_count:"{0} students", st_none:"No students yet. Import an Excel file.",
+    st_name:"Full name", st_class:"Class", st_birth:"Date of birth", st_gender:"Gender", st_m:"Male", st_f:"Female", st_add:"Add student", st_del_confirm:"Delete this student?",
+    imp_title:"Confirm import", imp_found:"Found: {0} students, {1} classes", imp_errors:"Rows with errors: {0}", imp_confirm:"Import", imp_cancel:"Cancel", imp_done:"Added: {0}, duplicates skipped: {1}", imp_bad_file:"Could not read the file or find the columns (Full name, Class)", imp_working:"Importing...",
     theme_dark:"Dark theme", theme_light:"Light theme", fullscreen:"Fullscreen", exit_fullscreen:"Exit fullscreen",
     save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
   }
@@ -692,13 +719,14 @@ async function renderAdmin(){
   if(!isAdmin()){ goHome(); return; }
   app.innerHTML = shell(`
     <div class="page-head"><h1>${t('admin_title')}</h1></div>
-    <div class="lang seg" data-seg="admintab" style="--n:2;--i:${adminTab==='teachers'?0:1};max-width:360px" role="tablist">
+    <div class="lang seg" data-seg="admintab" style="--n:3;--i:${['teachers','books','students'].indexOf(adminTab)};max-width:520px" role="tablist">
       <button type="button" class="${adminTab==='teachers'?'on':''}" onclick="setAdminTab('teachers')">${t('tab_teachers')}</button>
       <button type="button" class="${adminTab==='books'?'on':''}" onclick="setAdminTab('books')">${t('tab_books')}</button>
+      <button type="button" class="${adminTab==='students'?'on':''}" onclick="setAdminTab('students')">${t('tab_students')}</button>
     </div>
     ${adminTab==='teachers' ? addTeacherForm() : ''}
     <div class="panel" id="admin-body"><div class="loader">${t('loading')}</div></div>`);
-  if(adminTab==='teachers') await loadAdminTeachers(); else await loadAdminBooks();
+  if(adminTab==='teachers') await loadAdminTeachers(); else if(adminTab==='books') await loadAdminBooks(); else await loadAdminStudents();
 }
 function addTeacherForm(){
   return `<form class="panel" onsubmit="return createTeacher(event)">
@@ -748,6 +776,157 @@ async function createTeacher(e){
 async function copyCreds(btn){
   try{ await navigator.clipboard.writeText(LAST_CREDS); btn.textContent = t('copied'); }catch(e){ prompt('', LAST_CREDS); }
 }
+
+/* ---------------- STUDENTS (admin) ---------------- */
+let STUDENTS = [], stClass = 'all', stQuery = '', NEW_GENDER = 'M', IMPORT_ROWS = [];
+const classKey = c => { const m = String(c).match(/^(\d+)\D*(.*)$/); return m ? [parseInt(m[1],10), m[2]] : [999, String(c)]; };
+const classCmp = (a,b) => { const x = classKey(a), y = classKey(b); return x[0]-y[0] || x[1].localeCompare(y[1]); };
+const fmtIso = d => d ? String(d).split('-').reverse().join('.') : '';
+async function loadAdminStudents(){
+  const box = document.getElementById('admin-body');
+  const { data, error } = await sb.from('students').select('*').limit(5000);
+  if(!box) return;
+  if(error){ box.innerHTML = `<div class="loader">${esc(t('error', error.message))}</div>`; return; }
+  STUDENTS = data || [];
+  renderStudents();
+}
+function renderStudents(){
+  const box = document.getElementById('admin-body'); if(!box) return;
+  const classes = [...new Set(STUDENTS.map(s=>s.class_name))].sort(classCmp);
+  if(stClass !== 'all' && !classes.includes(stClass)) stClass = 'all';
+  const q = stQuery.trim().toLowerCase();
+  const list = STUDENTS.filter(s => (stClass==='all' || s.class_name===stClass) && (!q || s.full_name.toLowerCase().includes(q)))
+    .sort((a,b)=> classCmp(a.class_name,b.class_name) || a.full_name.localeCompare(b.full_name));
+  const counts = {}; STUDENTS.forEach(s=>counts[s.class_name]=(counts[s.class_name]||0)+1);
+  box.innerHTML = `
+    <div class="st-bar">
+      <strong>${esc(t('st_count', STUDENTS.length))}</strong>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <label class="btn sm" style="cursor:pointer">${t('st_import')}<input type="file" accept=".xlsx,.xls" hidden onchange="handleImportFile(this)"></label>
+        <button type="button" class="btn ghost sm" onclick="exportStudents(false)" ${STUDENTS.length?'':'disabled'}>${t('st_export')}</button>
+        ${stClass!=='all' ? `<button type="button" class="btn ghost sm" onclick="exportStudents(true)">${t('st_export_class')} ${esc(stClass)}</button>` : ''}
+      </div>
+    </div>
+    ${STUDENTS.length ? `
+    <div class="st-chips">
+      <button type="button" class="chipb ${stClass==='all'?'on':''}" onclick="setStClass('all')">${t('st_all')} <i>${STUDENTS.length}</i></button>
+      ${classes.map(c=>`<button type="button" class="chipb ${stClass===c?'on':''}" data-c="${esc(c)}" onclick="setStClass(this.dataset.c)">${esc(c)} <i>${counts[c]}</i></button>`).join('')}
+    </div>
+    <div class="form-row" style="margin:0 0 14px"><input id="st-q" type="search" placeholder="${esc(t('st_search'))}" value="${esc(stQuery)}" oninput="stSearch(this.value)"></div>
+    <div class="stbl">
+      <div class="strow shead"><span>#</span><span>${t('st_name')}</span><span>${t('st_class')}</span><span>${t('st_birth')}</span><span>${t('st_gender')}</span><span></span></div>
+      ${list.map((s,i)=>`<div class="strow"><span>${i+1}</span><span class="amail">${esc(s.full_name)}</span><span>${esc(s.class_name)}</span><span>${fmtIso(s.birth_date)}</span><span>${s.gender==='M'?t('st_m'):s.gender==='F'?t('st_f'):''}</span><span class="aact"><button type="button" class="btn ghost sm" data-id="${s.id}" onclick="deleteStudent(this.dataset.id)" aria-label="${t('del')}">×</button></span></div>`).join('')}
+    </div>` : `<div class="empty">${t('st_none')}</div>`}
+    <form class="st-add" onsubmit="return addStudent(event)">
+      <h4>${t('st_add')}</h4>
+      <div class="st-add-grid">
+        <div class="form-row"><label for="sa-class">${t('st_class')}</label><input id="sa-class" placeholder="5-A"></div>
+        <div class="form-row"><label for="sa-name">${t('st_name')}</label><input id="sa-name"></div>
+        <div class="form-row"><label for="sa-birth">${t('st_birth')}</label><input id="sa-birth" type="date"></div>
+        <div class="form-row"><label>${t('st_gender')}</label><div class="lang seg" data-seg="sagender" style="--n:2;--i:0"><button type="button" class="on" onclick="pickGender(this,'M')">${t('st_m')}</button><button type="button" onclick="pickGender(this,'F')">${t('st_f')}</button></div></div>
+      </div>
+      <button class="btn" type="submit">${t('add')}</button>
+    </form>`;
+  NEW_GENDER = 'M';
+}
+function setStClass(c){ stClass = c; renderStudents(); }
+function stSearch(v){ stQuery = v; renderStudents(); const el = document.getElementById('st-q'); if(el){ el.focus(); el.setSelectionRange(v.length, v.length); } }
+function pickGender(btn, v){ NEW_GENDER = v; const seg = btn.parentElement; [...seg.children].forEach((b,k)=>{ b.classList.toggle('on', b===btn); if(b===btn) seg.style.setProperty('--i', k); }); }
+async function addStudent(e){
+  e.preventDefault();
+  const cls = normClass(document.getElementById('sa-class').value), name = normName(document.getElementById('sa-name').value), birth = document.getElementById('sa-birth').value || null;
+  if(!cls || !name){ alert(t('fill_all')); return false; }
+  const { error } = await sb.from('students').insert({ class_name: cls, full_name: name, birth_date: birth, gender: NEW_GENDER });
+  if(error){ alert(t('error', error.message)); return false; }
+  await loadAdminStudents(); return false;
+}
+async function deleteStudent(id){
+  if(!confirm(t('st_del_confirm'))) return;
+  const { error } = await sb.from('students').delete().eq('id', id);
+  if(error){ alert(t('error', error.message)); return; }
+  loadAdminStudents();
+}
+/* ----- import / export (SheetJS) ----- */
+const normName = v => String(v == null ? '' : v).replace(/\s+/g,' ').trim();
+const normClass = v => String(v == null ? '' : v).trim().replace(/[‐-―−]/g,'-').replace(/\s+/g,'').replace(/А/g,'A').replace(/В/g,'B').toUpperCase();
+function toIso(v){
+  if(v == null || v === '') return null;
+  if(typeof v === 'number'){ const d = new Date(Date.UTC(1899,11,30) + Math.round(v) * 86400000); return d.toISOString().slice(0,10); }
+  if(v instanceof Date){ const d = new Date(v.getTime() + 12*3600*1000); return d.toISOString().slice(0,10); }
+  const x = String(v).trim(); let m;
+  if((m = x.match(/^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})$/))) return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;
+  if((m = x.match(/^(\d{4})-(\d{2})-(\d{2})/))) return `${m[1]}-${m[2]}-${m[3]}`;
+  return null;
+}
+const normGender = v => { const x = String(v||'').trim().toLowerCase(); if(/^(м|m|муж|male|erkak)/.test(x)) return 'M'; if(/^(ж|f|жен|female|ayol)/.test(x)) return 'F'; return null; };
+function parseStudentsWorkbook(wb){
+  const ws = wb.Sheets[wb.SheetNames[0]];
+  const grid = XLSX.utils.sheet_to_json(ws, { header:1, raw:true, defval:null });
+  const find = (row, re) => row.findIndex(c => c != null && re.test(String(c).toLowerCase()));
+  let h = -1, col = {};
+  for(let i=0;i<Math.min(grid.length,20);i++){
+    const r = grid[i], nm = find(r, /фио|ф\.и\.о|full\s*name|f\.?i\.?sh|ism|ученик/), cl = find(r, /класс|class|sinf/);
+    if(nm >= 0 && cl >= 0){
+      h = i; col = { name:nm, cls:cl, year:find(r,/учебн|year|o'quv/), birth:find(r,/рожд|birth|tug/), gender:find(r,/^пол|gender|jins/), start:find(r,/начал|start/), leave:find(r,/тип|отчисл|leave/), end:find(r,/конец|end/) };
+      break;
+    }
+  }
+  if(h < 0) return null;
+  const rows = [], errors = [];
+  for(let i=h+1;i<grid.length;i++){
+    const r = grid[i]; if(!r || r.every(c => c == null || c === '')) continue;
+    const name = normName(r[col.name]), cls = normClass(r[col.cls]);
+    if(!name || !cls){ errors.push(i+1); continue; }
+    rows.push({ school_year: normName(col.year>=0 ? r[col.year] : '') || '2026/2027', class_name: cls, full_name: name,
+      birth_date: col.birth>=0 ? toIso(r[col.birth]) : null, gender: col.gender>=0 ? normGender(r[col.gender]) : null,
+      start_date: col.start>=0 ? toIso(r[col.start]) : null, leave_type: col.leave>=0 ? (normName(r[col.leave]) || null) : null, end_date: col.end>=0 ? toIso(r[col.end]) : null });
+  }
+  return { rows, errors };
+}
+async function handleImportFile(input){
+  const file = input.files && input.files[0]; input.value = '';
+  if(!file) return;
+  try{
+    const wb = XLSX.read(await file.arrayBuffer(), { type:'array' });
+    const res = parseStudentsWorkbook(wb);
+    if(!res || !res.rows.length){ alert(t('imp_bad_file')); return; }
+    IMPORT_ROWS = res.rows;
+    const per = {}; res.rows.forEach(r=>per[r.class_name]=(per[r.class_name]||0)+1);
+    const classes = Object.keys(per).sort(classCmp);
+    showModal(`<div class="points">${t('imp_title')}</div>
+      <div class="question" style="font-size:26px">${esc(t('imp_found', res.rows.length, classes.length))}</div>
+      <div class="st-chips" style="justify-content:center">${classes.map(c=>`<span class="chipb on" style="cursor:default">${esc(c)} <i>${per[c]}</i></span>`).join('')}</div>
+      ${res.errors.length ? `<div class="msg-err">${esc(t('imp_errors', res.errors.length))}</div>` : ''}
+      <div class="modal-actions"><button type="button" class="btn" id="imp-go" onclick="confirmImport()">${t('imp_confirm')}</button><button type="button" class="btn ghost" onclick="closeModal()">${t('imp_cancel')}</button></div>`);
+  }catch(e){ alert(t('imp_bad_file')); }
+}
+async function confirmImport(){
+  const btn = document.getElementById('imp-go'); if(btn){ btn.disabled = true; btn.textContent = t('imp_working'); }
+  let added = 0;
+  for(let i=0;i<IMPORT_ROWS.length;i+=200){
+    const { data, error } = await sb.from('students').upsert(IMPORT_ROWS.slice(i,i+200), { onConflict:'school_year,class_name,full_name,birth_date', ignoreDuplicates:true }).select('id');
+    if(error){ closeModal(); alert(t('error', error.message)); return; }
+    added += (data || []).length;
+  }
+  const total = IMPORT_ROWS.length; IMPORT_ROWS = [];
+  closeModal(); alert(t('imp_done', added, total - added));
+  loadAdminStudents();
+}
+function exportStudents(onlyClass){
+  const head = ['Учебный год','Классы школы','ФИО ученика','Дата рождения','Пол','Дата начало','Тип отчисления ученика','Дата конец'];
+  const rowOf = s => [s.school_year, s.class_name, s.full_name, fmtIso(s.birth_date), s.gender==='M'?'Мужской':s.gender==='F'?'Женский':'', fmtIso(s.start_date), s.leave_type||'', fmtIso(s.end_date)];
+  const sorted = STUDENTS.slice().sort((a,b)=> classCmp(a.class_name,b.class_name) || a.full_name.localeCompare(b.full_name));
+  const wb = XLSX.utils.book_new();
+  const sheet = (rows) => { const ws = XLSX.utils.aoa_to_sheet([head, ...rows.map(rowOf)]); ws['!cols'] = [12,12,44,14,10,12,22,12].map(w=>({wch:w})); return ws; };
+  if(onlyClass){
+    XLSX.utils.book_append_sheet(wb, sheet(sorted.filter(s=>s.class_name===stClass)), stClass.slice(0,31).replace(/[\\\/?*\[\]:]/g,'_'));
+  } else {
+    XLSX.utils.book_append_sheet(wb, sheet(sorted), 'Все');
+    [...new Set(sorted.map(s=>s.class_name))].forEach(c => XLSX.utils.book_append_sheet(wb, sheet(sorted.filter(s=>s.class_name===c)), c.slice(0,31).replace(/[\\\/?*\[\]:]/g,'_')));
+  }
+  XLSX.writeFile(wb, onlyClass ? `oquvchilar_${stClass}.xlsx` : 'oquvchilar.xlsx');
+}
+
 function fmtDate(d){ try{ return new Date(d).toLocaleDateString(lang==='uz'?'uz-UZ':lang==='ru'?'ru-RU':'en-GB'); }catch(e){ return ''; } }
 async function loadAdminTeachers(){
   const box = document.getElementById('admin-body');
