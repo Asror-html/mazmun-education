@@ -65,6 +65,7 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:border-color .15s,transform .15s;}
   .card:hover{border-color:var(--navy);transform:translateY(-2px);}
   .mono{width:64px;height:64px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;flex:none;}
+  .ico{flex:none;display:block;border-radius:50%;}
   .card h3{font-size:20px;font-weight:800;}
   .card p{margin:2px 0 0;font-size:14px;color:var(--muted);}
   .card.book{flex-direction:column;align-items:stretch;gap:24px;cursor:default;}
@@ -165,7 +166,6 @@ const I18N = {
     err_registered:"Bu email allaqachon ro'yxatdan o'tgan", err_confirm:"Avval emailingizni tasdiqlang", signup_ok:"Ro'yxatdan o'tish muvaffaqiyatli! Emailingizni tasdiqlang va kiring.",
     nav_subjects:"Fanlar", subjects_title:"Qaysi fanni o'rganamiz?", subjects_sub:"Fanni tanlang, kitobni oching va o'yin orqali mavzuni mustahkamlang.",
     s_math:"Matematika", s_adabiyot:"Adabiyot", s_tarix:"Tarix", s_ingliz:"Ingliz tili", s_biologiya:"Biologiya", s_geografiya:"Geografiya",
-    s_abbr_math:"Ma", s_abbr_adabiyot:"Ad", s_abbr_tarix:"Ta", s_abbr_ingliz:"En", s_abbr_biologiya:"Bi", s_abbr_geografiya:"Ge",
     books_of:"{0}: kitoblar", add_book:"Yangi kitob yoki mavzu", book_name:"Nomi", book_ph:"Masalan: Alpomish dostoni", add:"Qo'shish",
     no_books:"Hali kitob qo'shilmagan", no_books_sub:"Quyidagi shakl orqali birinchi kitobni qo'shing", open_games:"O'yinlarni ochish", err_title:"Nomini kiriting",
     pick_game:"O'yinni tanlang", back_games:"O'yinlarga qaytish", back_books:"Kitoblarga qaytish",
@@ -190,7 +190,6 @@ const I18N = {
     err_registered:"Этот email уже зарегистрирован", err_confirm:"Сначала подтвердите email", signup_ok:"Регистрация прошла успешно! Подтвердите email и войдите.",
     nav_subjects:"Предметы", subjects_title:"Какой предмет изучаем?", subjects_sub:"Выберите предмет, откройте книгу и закрепите тему в игре.",
     s_math:"Математика", s_adabiyot:"Литература", s_tarix:"История", s_ingliz:"Английский язык", s_biologiya:"Биология", s_geografiya:"География",
-    s_abbr_math:"Ма", s_abbr_adabiyot:"Ли", s_abbr_tarix:"Ис", s_abbr_ingliz:"Ан", s_abbr_biologiya:"Би", s_abbr_geografiya:"Ге",
     books_of:"{0}: книги", add_book:"Новая книга или тема", book_name:"Название", book_ph:"Например: Алпомиш", add:"Добавить",
     no_books:"Книги ещё не добавлены", no_books_sub:"Добавьте первую книгу с помощью формы ниже", open_games:"Открыть игры", err_title:"Введите название",
     pick_game:"Выберите игру", back_games:"К играм", back_books:"К книгам",
@@ -215,7 +214,6 @@ const I18N = {
     err_registered:"This email is already registered", err_confirm:"Please confirm your email first", signup_ok:"Signed up successfully! Confirm your email, then sign in.",
     nav_subjects:"Subjects", subjects_title:"Which subject shall we study?", subjects_sub:"Pick a subject, open a book and reinforce the topic with a game.",
     s_math:"Mathematics", s_adabiyot:"Literature", s_tarix:"History", s_ingliz:"English", s_biologiya:"Biology", s_geografiya:"Geography",
-    s_abbr_math:"Ma", s_abbr_adabiyot:"Li", s_abbr_tarix:"Hi", s_abbr_ingliz:"En", s_abbr_biologiya:"Bi", s_abbr_geografiya:"Ge",
     books_of:"{0}: books", add_book:"New book or topic", book_name:"Title", book_ph:"E.g. Alpomish", add:"Add",
     no_books:"No books added yet", no_books_sub:"Add the first book using the form below", open_games:"Open games", err_title:"Enter a title",
     pick_game:"Choose a game", back_games:"Back to games", back_books:"Back to books",
@@ -348,11 +346,6 @@ const CONTENT = {
 };
 
 
-const SUBJECT_STYLE = {
-  math:["#d6e6ff","#0b3a8a"], adabiyot:["#ffdcea","#8a1445"], tarix:["#ffeec2","#7a4b00"],
-  ingliz:["#ccf5ee","#065a50"], biologiya:["#e6defe","#3b1f95"], geografiya:["#ffdde2","#8a1226"]
-};
-const GAME_STYLE = { quizbattle:["#d6e6ff","#0b3a8a","BJ"], wheel:["#ffeec2","#7a4b00","OG"], memory:["#ccf5ee","#065a50","JT"], tfrush:["#ffdcea","#8a1445","TF"] };
 const subjTitle = id => t('s_'+id);
 
 /* =========================================================
@@ -487,9 +480,9 @@ function renderHome(){
   app.innerHTML = shell(`
     <div><h1 style="font-size:36px;font-weight:800">${t('subjects_title')}</h1><p class="sub" style="margin-top:8px">${t('subjects_sub')}</p></div>
     <section class="grid">
-      ${CONTENT.subjects.map(s=>{ const st = SUBJECT_STYLE[s.id]||["#d6e6ff","#0b3a8a"]; return `
+      ${CONTENT.subjects.map(s=>{ return `
         <button type="button" class="card" onclick="goSubject('${s.id}')">
-          <span class="mono" style="background:${st[0]};color:${st[1]}">${t('s_abbr_'+s.id)}</span>
+          <img class="ico" src="icons/${s.id}.png" alt="" width="64" height="64">
           <span><h3>${subjTitle(s.id)}</h3></span>
         </button>`; }).join('')}
     </section>`);
@@ -543,9 +536,9 @@ function renderGames(){
     ${crumbs([`<button type="button" onclick="goHome()">${t('nav_subjects')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, esc(state.book ? state.book.title : '')])}
     <div class="page-head"><h1>${t('pick_game')}</h1></div>
     <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
-      ${CONTENT.games.map(g=>{ const st = GAME_STYLE[g.id]||["#d6e6ff","#0b3a8a","G"]; return `
+      ${CONTENT.games.map(g=>{ return `
         <button type="button" class="card" onclick="goGame('${g.id}')">
-          <span class="mono" style="background:${st[0]};color:${st[1]};width:72px;height:72px">${st[2]}</span>
+          <img class="ico" src="icons/${g.id}.png" alt="" width="72" height="72">
           <span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span>
         </button>`; }).join('')}
     </section>`);
