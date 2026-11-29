@@ -355,6 +355,14 @@
   }
   .side nav button:active,.btn-out:active{transform:scale(.97);}
   @media (prefers-reduced-motion:reduce){.side nav button,.side nav button svg,.logo-tile,.btn-out{transition:none;transform:none !important;}}
+  /* ---------- Question editor ---------- */
+  .q-form,.q-list{margin-top:28px;}
+  .q-btns{display:flex;gap:10px;flex-wrap:wrap;}
+  .q-btns [hidden]{display:none;}
+  .q-note{margin:12px 0 0;font-size:13px;color:var(--muted);}
+  .q-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--glass-line);}
+  .q-row span{flex:1;min-width:0;overflow-wrap:anywhere;}
+  @media (max-width:560px){.q-row{flex-wrap:wrap;}.q-row span{flex-basis:100%;}}
 </style>
 </head>
 <body>
@@ -394,6 +402,7 @@ const I18N = {
     g_wheel:"Omad g'ildiragi", g_wheel_d:"G'ildirakni aylantiring va savolga javob bering",
     g_memory:"Juftlikni top", g_memory_d:"Atama va ta'rifni mos qiling",
     g_tfrush:"To'g'ri yoki noto'g'ri", g_tfrush_d:"Tezkor viktorina",
+    my_q:"Mening savollarim: {0}", edit:"Tahrirlash", ed_change:"Savolni tahrirlash", cancel:"Bekor qilish", replace_cell:"Bu katakda savolingiz bor. Almashtirilsinmi?", local_only:"Savollar hozircha faqat shu brauzerda saqlanmoqda.", not_saved:"Saqlanmadi. Sahifani yangilab, qayta urinib ko'ring.", import_q:"Bu kompyuterda avval qo'shilgan savollar bor: {0} ta. Ular hisobingizga ko'chirilsinmi?", import_yes:"Ko'chirish", imported:"Ko'chirildi: {0} ta",
     g_timeline:"Vaqt lentasi", g_timeline_d:"Voqealarni tartib bilan joylashtiring", tl_hint:"Qolgan voqealardan eng avval bo'lganini tanlang", tl_wrong:"Bundan oldin boshqa voqea bo'lgan", tl_done:"Lenta tayyor! Xatolar: {0}", tl_event:"Voqea", tl_year:"Yil (miloddan avvalgi bo'lsa, minus bilan)", ed_timeline:"Yangi voqea qo'shish", bc:"mil. avv. {0}", teams:"Jamoaviy o'yin", team_n:"{0}-jamoa", team_off:"O'chirish", team_next:"Navbat o'tsin", team_reset:"Hisobni tozalash", team_right:"To'g'ri: +{0}", team_wrong:"Noto'g'ri",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
     found:"Topilgan juftliklar: {0} / {1}", qn:"Savol {0} / {1} — Ball: {2}", final:"Yakuniy natija", final_score:"{0} / {1} to'g'ri!", restart:"Qayta boshlash",
@@ -431,6 +440,7 @@ const I18N = {
     g_wheel:"Колесо удачи", g_wheel_d:"Крутите колесо и отвечайте на вопрос",
     g_memory:"Найди пару", g_memory_d:"Сопоставьте термин и определение",
     g_tfrush:"Верно или неверно", g_tfrush_d:"Быстрая викторина",
+    my_q:"Мои вопросы: {0}", edit:"Изменить", ed_change:"Изменить вопрос", cancel:"Отмена", replace_cell:"В этой клетке уже есть ваш вопрос. Заменить его?", local_only:"Пока вопросы сохраняются только в этом браузере.", not_saved:"Не сохранилось. Обновите страницу и попробуйте ещё раз.", import_q:"На этом компьютере есть добавленные ранее вопросы: {0}. Перенести их в ваш аккаунт?", import_yes:"Перенести", imported:"Перенесено: {0}",
     g_timeline:"Лента времени", g_timeline_d:"Расставьте события по порядку", tl_hint:"Выберите самое раннее из оставшихся событий", tl_wrong:"Раньше было другое событие", tl_done:"Лента собрана! Ошибок: {0}", tl_event:"Событие", tl_year:"Год (до н. э. со знаком минус)", ed_timeline:"Добавить событие", bc:"{0} до н. э.", teams:"Командная игра", team_n:"Команда {0}", team_off:"Выключить", team_next:"Передать ход", team_reset:"Сбросить счёт", team_right:"Верно: +{0}", team_wrong:"Неверно",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
     found:"Найдено пар: {0} / {1}", qn:"Вопрос {0} / {1} — Баллы: {2}", final:"Итоговый результат", final_score:"{0} из {1} верно!", restart:"Начать заново",
@@ -468,6 +478,7 @@ const I18N = {
     g_wheel:"Wheel of Fortune", g_wheel_d:"Spin the wheel and answer the question",
     g_memory:"Match the Pairs", g_memory_d:"Match each term with its definition",
     g_tfrush:"True or False", g_tfrush_d:"A fast quiz",
+    my_q:"My questions: {0}", edit:"Edit", ed_change:"Edit question", cancel:"Cancel", replace_cell:"You already have a question in this cell. Replace it?", local_only:"Questions are currently saved in this browser only.", not_saved:"Not saved. Reload the page and try again.", import_q:"This computer has questions added earlier: {0}. Move them to your account?", import_yes:"Move", imported:"Moved: {0}",
     g_timeline:"Timeline", g_timeline_d:"Put the events in order", tl_hint:"Pick the earliest of the remaining events", tl_wrong:"Another event came before this one", tl_done:"Timeline complete! Mistakes: {0}", tl_event:"Event", tl_year:"Year (use a minus for BC)", ed_timeline:"Add an event", bc:"{0} BC", teams:"Team play", team_n:"Team {0}", team_off:"Turn off", team_next:"Next turn", team_reset:"Reset score", team_right:"Correct: +{0}", team_wrong:"Wrong",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
     found:"Pairs found: {0} / {1}", qn:"Question {0} / {1} — Score: {2}", final:"Final result", final_score:"{0} / {1} correct!", restart:"Play again",
@@ -722,13 +733,116 @@ async function ensurePack(book){
   try{ const r = await fetch(`packs/${id}.json`, { cache:'no-cache' }); if(!r.ok) throw new Error(r.status); PACK_CACHE[id] = await r.json(); }
   catch(e){ toast(t('error', 'packs/'+id+'.json'), 'err'); }
 }
-function scopeKey(subjectId){ return activePack() && state.book ? 'b'+state.book.id : subjectId; }
+/* ---------- O'qituvchining o'z savollari: Supabase "questions" jadvali.
+   Jadval hali yaratilmagan yoki aloqa yo'q bo'lsa — eski usul, localStorage. ---------- */
+let CLOUD = false, ROWS = [], ROWS_REQ = 0;
+const ROW_COLS = 'id,subject,book_id,game,data';
+const bookScope = () => activePack() && state.book ? String(state.book.id) : null;
+function scopeKey(subjectId){ const b = bookScope(); return b ? 'b'+b : subjectId; }
 function storageKey(subjectId, gameId){ return `otp_${scopeKey(subjectId)}_${gameId}`; }
-function getExtra(subjectId, gameId){
-  try{ const raw = localStorage.getItem(storageKey(subjectId,gameId)); return raw ? JSON.parse(raw) : null; }catch(e){ return null; }
+function readLocal(key){ try{ const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : null; }catch(e){ return null; } }
+function writeLocal(key, data){ try{ localStorage.setItem(key, JSON.stringify(data)); return true; }catch(e){ toast(t('not_saved'),'err'); return false; } }
+/* localStorage formati: massiv, quizbattle uchun {categories, points, cells} */
+function localItems(gameId, raw){
+  if(!raw) return [];
+  if(gameId!=='quizbattle') return Array.isArray(raw) ? raw : [];
+  const cats = raw.categories || [];
+  return Object.entries(raw.cells || {}).map(([k,v])=>{ const i = k.lastIndexOf('-'); return { ...v, cat:k.slice(0,i), pts:+k.slice(i+1) }; })
+    .sort((a,b)=>cats.indexOf(a.cat)-cats.indexOf(b.cat));
 }
-function saveExtra(subjectId, gameId, data){
-  try{ localStorage.setItem(storageKey(subjectId,gameId), JSON.stringify(data)); }catch(e){}
+function quizShape(items){
+  const out = { categories:[], points:[100,200,300], cells:{} };
+  items.forEach(({cat, pts, ...v})=>{ if(!out.categories.includes(cat)) out.categories.push(cat); out.cells[`${cat}-${pts}`] = v; });
+  return out;
+}
+function ownList(subjectId, gameId){
+  if(CLOUD){ const b = bookScope(); return ROWS.filter(r=>r.subject===subjectId && r.game===gameId && (r.book_id||null)===b).map(r=>({ id:r.id, data:r.data })); }
+  return localItems(gameId, readLocal(storageKey(subjectId,gameId))).map((data,i)=>({ id:String(i), data }));
+}
+function getExtra(subjectId, gameId){
+  const items = ownList(subjectId, gameId).map(r=>r.data);
+  if(!items.length) return null;
+  return gameId==='quizbattle' ? quizShape(items) : items;
+}
+async function loadQuestions(){
+  if(!currentUser) return false;
+  const req = ++ROWS_REQ, uid = currentUser.id, all = [];
+  for(let from=0;; from+=1000){
+    const { data, error } = await sb.from('questions').select(ROW_COLS).eq('teacher_id', uid).order('created_at').order('id').range(from, from+999);
+    if(req!==ROWS_REQ) return false;
+    if(error){
+      if(/PGRST205|42P01/.test(error.code||'')) CLOUD = false; else toast(t('error', error.message),'err');
+      return false;
+    }
+    all.push(...data);
+    if(data.length<1000) break;
+  }
+  const changed = !CLOUD || JSON.stringify(all)!==JSON.stringify(ROWS);
+  ROWS = all; CLOUD = true;
+  return changed;
+}
+/* id=null — yangi savol; replaceId — shu savol saqlangach o'chiriladi */
+async function saveOwn(subjectId, gameId, data, id, replaceId){
+  if(!CLOUD){
+    let items = ownList(subjectId, gameId).map(r=>r.data);
+    if(id===null) items.push(data); else items[+id] = data;
+    if(replaceId!==null) items = items.filter((_,i)=>i!==+replaceId);
+    return writeLocal(storageKey(subjectId,gameId), gameId==='quizbattle' ? quizShape(items) : items);
+  }
+  const table = sb.from('questions');
+  const q = id===null ? table.insert({ teacher_id:currentUser.id, subject:subjectId, book_id:bookScope(), game:gameId, data }) : table.update({ data }).eq('id', id);
+  const { data:res, error } = await q.select(ROW_COLS);
+  if(error || !res || !res.length){ toast(error ? t('error', error.message) : t('not_saved'),'err'); return false; }
+  ROWS_REQ++; /* eskiroq yuklash javobi yangi o'zgarishni bosib ketmasin */
+  ROWS = id===null ? ROWS.concat(res[0]) : ROWS.map(r=>r.id===id ? res[0] : r);
+  if(replaceId!==null) await deleteOwn(subjectId, gameId, replaceId);
+  return true;
+}
+async function deleteOwn(subjectId, gameId, id){
+  if(!CLOUD){
+    const items = ownList(subjectId, gameId).map(r=>r.data).filter((_,i)=>i!==+id);
+    return writeLocal(storageKey(subjectId,gameId), gameId==='quizbattle' ? quizShape(items) : items);
+  }
+  const { data, error } = await sb.from('questions').delete().eq('id', id).select('id');
+  if(error || !data || !data.length){ toast(error ? t('error', error.message) : t('not_saved'),'err'); return false; }
+  ROWS_REQ++;
+  ROWS = ROWS.filter(r=>r.id!==id);
+  return true;
+}
+/* Shu kompyuterda avval saqlangan savollarni hisobga ko'chirish (o'qituvchi roziligi bilan) */
+async function offerImport(){
+  if(!CLOUD || !currentUser || !isApproved()) return;
+  const uid = currentUser.id, found = [];
+  try{
+    for(let i=0;i<localStorage.length;i++){
+      const key = localStorage.key(i), m = key.match(/^otp_(.+)_(quizbattle|wheel|memory|tfrush|timeline)$/);
+      if(!m) continue;
+      const items = localItems(m[2], readLocal(key));
+      if(items.length) found.push({ key, scope:m[1], game:m[2], items });
+    }
+  }catch(e){ return; }
+  if(!found.length) return;
+  const isSubject = x => CONTENT.subjects.some(s=>s.id===x), bookSubject = {};
+  if(found.some(x=>!isSubject(x.scope))){
+    const { data, error } = await sb.from('books').select('id,subject');
+    if(error) return;
+    data.forEach(b=>{ bookSubject['b'+b.id] = b.subject; });
+  }
+  const rows = [], keys = [], start = Date.now();
+  found.forEach(x=>{
+    const subject = isSubject(x.scope) ? x.scope : bookSubject[x.scope];
+    if(!subject) return;
+    keys.push(x.key);
+    x.items.forEach(data=>rows.push({ teacher_id:uid, subject, book_id:isSubject(x.scope) ? null : x.scope.slice(1), game:x.game, data, created_at:new Date(start+rows.length).toISOString() }));
+  });
+  if(!rows.length || !(await uiConfirm(t('import_q', rows.length), t('import_yes')))) return;
+  if(!currentUser || currentUser.id!==uid) return;
+  const { error } = await sb.from('questions').insert(rows);
+  if(error){ toast(t('error', error.message),'err'); return; }
+  keys.forEach(k=>{ try{ const raw = localStorage.getItem(k); localStorage.removeItem(k); localStorage.setItem('bak:'+k, raw); }catch(e){} });
+  await loadQuestions();
+  toast(t('imported', rows.length),'ok');
+  if(state.view==='game') refreshGame();
 }
 function getGameData(subjectId, gameId){
   const pk = activePack();
@@ -826,8 +940,10 @@ function pushRecent(subject, game){
   }catch(e){}
 }
 function getRecent(){ try{ return JSON.parse(localStorage.getItem('otp_recent') || '[]').filter(x=>CONTENT.subjects.some(s=>s.id===x.subject) && CONTENT.games.some(g=>g.id===x.game)); }catch(e){ return []; } }
-function goGame(id){ state.view='game'; state.game=id; if(state.subject) pushRecent(state.subject, id); render(); }
-function playRecent(i){ const r = getRecent()[i]; if(!r) return; state = {view:'game', section:'home', subject:r.subject, game:r.game, book:null}; pushRecent(r.subject, r.game); render(); }
+function goGame(id){ state.view='game'; state.game=id; if(state.subject) pushRecent(state.subject, id); render(); syncQuestions(); }
+/* Boshqa kompyuterda qo'shilgan savollar ham chiqishi uchun */
+async function syncQuestions(){ const g = state.game; if(await loadQuestions() && state.view==='game' && state.game===g) refreshGame(); }
+function playRecent(i){ const r = getRecent()[i]; if(!r) return; state = {view:'game', section:'home', subject:r.subject, game:r.game, book:null}; pushRecent(r.subject, r.game); render(); syncQuestions(); }
 function goGamesHub(){ state = {view:'gameshub', section:'games', subject:null, game:null, book:null}; render(); }
 function hubPick(gid){ state = {view:'gamesubject', section:'games', subject:null, game:gid, book:null}; render(); }
 function hubPlay(subjectId){ state.subject = subjectId; state.book = null; goGame(state.game); }
@@ -887,6 +1003,7 @@ async function submitAuth(e){
 async function doLogout(){
   await sb.auth.signOut();
   currentUser = null; currentProfile = null; authMode = 'login';
+  CLOUD = false; ROWS = []; ROWS_REQ++;
   state = {view:'login', subject:null, game:null, book:null};
   render();
 }
@@ -904,8 +1021,10 @@ async function loadProfile(){
 }
 async function afterLogin(){
   await loadProfile();
+  if(isApproved()) await loadQuestions();
   state = { view: isApproved() ? 'home' : 'pending', section:'home', subject:null, game:null, book:null };
   render();
+  offerImport();
 }
 function renderPending(){
   app.innerHTML = `
@@ -1299,19 +1418,18 @@ function renderGame(){
     ${crumbs(parts)}
     <div class="page-head"><h1>${t('g_'+gid)}</h1><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="togglePresent()">${document.body.classList.contains('present') ? t('exit_fullscreen') : t('fullscreen')}</button><button type="button" class="btn ghost" onclick="${back}">${t('back_games')}</button></div></div>
     <div id="teams-bar">${teamsBar()}</div>
-    <div id="game-root"></div>`);
-  const root = document.getElementById('game-root');
-  if(gid==='quizbattle') return renderQuizBattle(root, id);
-  if(gid==='wheel') return renderWheel(root, id);
-  if(gid==='memory') return renderMemory(root, id);
-  if(gid==='tfrush') return renderTFRush(root, id);
-  if(gid==='timeline') return renderTimeline(root, id);
+    <div id="game-root"></div>
+    <div id="editor-root"></div>`);
+  refreshGame();
+}
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline };
+function refreshGame(){
+  const root = document.getElementById('game-root'); if(!root) return;
+  GAME_RENDER[state.game](root, state.subject);
+  drawEditor();
 }
 
 /* ---------------- editor helpers ---------------- */
-function editorBox(title, fields, onsubmit){
-  return `<form class="panel" style="margin-top:28px" onsubmit="${onsubmit};return false"><h4>${title}</h4>${fields}<button class="btn" type="submit">${t('save')}</button></form>`;
-}
 const field = (id,label,kind='input',extra='') => `<div class="form-row"><label for="${id}">${label}</label>${kind==='textarea'?`<textarea id="${id}" rows="2"></textarea>`:`<input id="${id}" ${extra}>`}</div>`;
 function emptyState(){ return `<div class="empty"><h3>${t('empty_title')}</h3><p>${t('empty_sub')}</p></div>`; }
 function showModal(inner){
@@ -1371,12 +1489,7 @@ function renderQuizBattle(root, subjectId){
   const sk = scopeKey(subjectId);
   QB_USED[sk] = QB_USED[sk] || new Set();
   const used = QB_USED[sk];
-  const editor = editorBox(t('ed_quiz'),
-    field('qb-cat', t('ed_cat'), 'input', `placeholder="${esc(t('ed_cat_ph'))}"`) +
-    `<div class="form-row"><label for="qb-pts">${t('ed_pts')}</label><select id="qb-pts"><option>100</option><option>200</option><option>300</option></select></div>` +
-    field('qb-q', t('ed_q'), 'textarea') + field('qb-a', t('ed_a')),
-    `addQuizCell('${subjectId}')`);
-  if(!data.categories || data.categories.length===0){ root.innerHTML = emptyState() + editor; return; }
+  if(!data.categories || data.categories.length===0){ root.innerHTML = emptyState(); return; }
   const cols = data.categories.length;
   root.innerHTML = `
     <div class="board">
@@ -1390,7 +1503,7 @@ function renderQuizBattle(root, subjectId){
               : `<button type="button" class="cell" data-key="${esc(key)}" onclick="openCell('${subjectId}',this.dataset.key)">${p}</button>`;
           }).join('')}
         </div>`).join('')}
-    </div>` + editor;
+    </div>`;
 }
 function openCell(subjectId, key){
   const cell = getGameData(subjectId,'quizbattle').cells[key];
@@ -1405,26 +1518,12 @@ function markUsed(subjectId, key){
   QB_USED[scopeKey(subjectId)].add(key); closeModal();
   renderQuizBattle(document.getElementById('game-root'), subjectId);
 }
-function addQuizCell(subjectId){
-  const cat = document.getElementById('qb-cat').value.trim();
-  const pts = document.getElementById('qb-pts').value;
-  const q = document.getElementById('qb-q').value.trim();
-  const a = document.getElementById('qb-a').value.trim();
-  if(!cat||!q||!a){ toast(t('fill_all'),'err'); return; }
-  const extra = getExtra(subjectId,'quizbattle') || {categories:[],points:[100,200,300],cells:{}};
-  if(!extra.categories.includes(cat)) extra.categories.push(cat);
-  extra.cells[`${cat}-${pts}`] = {q,a};
-  saveExtra(subjectId,'quizbattle',extra);
-  renderQuizBattle(document.getElementById('game-root'), subjectId);
-}
-
 /* ================= WHEEL ================= */
 const WHEEL_COLORS = ['#013183','#fd7d00','#1f5fe0','#ffa24d','#0a2a7a','#e66a00','#4c8dff','#b85300'];
 let wheelSpinning = false;
 function renderWheel(root, subjectId){
   const items = getGameData(subjectId,'wheel');
-  const editor = editorBox(t('ed_wheel'), field('wh-q', t('ed_q'), 'textarea') + field('wh-a', t('ed_a')), `addWheelItem('${subjectId}')`);
-  if(!items || items.length===0){ root.innerHTML = emptyState() + editor; return; }
+  if(!items || items.length===0){ root.innerHTML = emptyState(); return; }
   const n = items.length, seg = 360/n;
   const stops = items.map((_,k)=>`${WHEEL_COLORS[k%WHEEL_COLORS.length]} ${k*seg}deg ${(k+1)*seg}deg`).join(',');
   const maxLen = n > 8 ? 8 : n > 5 ? 12 : 17, fs = n > 10 ? 11 : n > 6 ? 13 : 15;
@@ -1435,7 +1534,7 @@ function renderWheel(root, subjectId){
     <div class="wheel-wrap">
       <div class="wheel-outer"><div class="wheel-pointer"></div><div class="wheel" id="wheel-el" style="background:conic-gradient(${stops})">${segs}</div></div>
       <button type="button" class="btn gold" style="font-size:20px;min-height:56px;padding:0 44px" onclick="spinWheel('${subjectId}')">${t('spin')}</button>
-    </div>` + editor;
+    </div>`;
 }
 function spinWheel(subjectId){
   if(wheelSpinning) return;
@@ -1450,27 +1549,18 @@ function spinWheel(subjectId){
     showModal(`<div class="points">${t('question')}</div>${qImg(it)}<div class="question">${esc(it.q)}</div><div class="answer" id="ans-area">${esc(it.a)}</div>${modalActions()}`);
   }, 4600);
 }
-function addWheelItem(subjectId){
-  const q = document.getElementById('wh-q').value.trim(), a = document.getElementById('wh-a').value.trim();
-  if(!q||!a){ toast(t('fill_all'),'err'); return; }
-  const extra = getExtra(subjectId,'wheel') || []; extra.push({q,a});
-  saveExtra(subjectId,'wheel',extra);
-  renderWheel(document.getElementById('game-root'), subjectId);
-}
-
 /* ================= MEMORY ================= */
 let MEM = null;
 function renderMemory(root, subjectId){
   const pairs = getGameData(subjectId,'memory');
-  const editor = editorBox(t('ed_memory'), field('mm-term', t('ed_term')) + field('mm-def', t('ed_def'), 'textarea'), `addMemoryPair('${subjectId}')`);
-  if(!pairs || pairs.length===0){ root.innerHTML = emptyState() + editor; return; }
+  if(!pairs || pairs.length===0){ root.innerHTML = emptyState(); return; }
   let cards = [];
   pairs.forEach((p,i)=>{ cards.push({key:`t${i}`, face:p.term, pairId:i}); cards.push({key:`d${i}`, face:p.def||p.term, img:p.img, pairId:i}); });
   cards.sort(()=>Math.random()-0.5);
   MEM = { cards, flipped:[], matched:new Set(), locked:false };
   root.innerHTML = `
     <div class="scoreboard">${t('found','<span id="mem-score">0</span>', pairs.length)}</div>
-    <div class="memory-grid">${cards.map(c=>`<button type="button" class="mem-card hidden-face" data-key="${c.key}" onclick="flipCard(this.dataset.key)"><span class="face">${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.face)}" onerror="this.replaceWith(this.alt)">` : esc(c.face)}</span></button>`).join('')}</div>` + editor;
+    <div class="memory-grid">${cards.map(c=>`<button type="button" class="mem-card hidden-face" data-key="${c.key}" onclick="flipCard(this.dataset.key)"><span class="face">${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.face)}" onerror="this.replaceWith(this.alt)">` : esc(c.face)}</span></button>`).join('')}</div>`;
 }
 function flipCard(key){
   const st = MEM; if(!st || st.locked) return;
@@ -1499,39 +1589,20 @@ function flipCard(key){
     }
   }
 }
-function addMemoryPair(subjectId){
-  const term = document.getElementById('mm-term').value.trim(), def = document.getElementById('mm-def').value.trim();
-  if(!term||!def){ toast(t('fill_all'),'err'); return; }
-  const extra = getExtra(subjectId,'memory') || []; extra.push({term,def});
-  saveExtra(subjectId,'memory',extra);
-  renderMemory(document.getElementById('game-root'), subjectId);
-}
-
 /* ================= TRUE / FALSE ================= */
 let TF = null, tfTimer = null;
 function renderTFRush(root, subjectId){
   const qs = getGameData(subjectId,'tfrush');
-  if(!qs || qs.length===0){ root.innerHTML = emptyState() + tfEditor(subjectId); return; }
   clearTimeout(tfTimer);
+  if(!qs || qs.length===0){ TF = null; root.innerHTML = emptyState(); return; }
   TF = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, score:0, busy:false };
   showTFQuestion(subjectId);
 }
-let TF_NEW = true;
-function pickTF(btn, val){
-  TF_NEW = val; const seg = btn.parentElement;
-  [...seg.children].forEach((b,k)=>{ b.classList.toggle('on', b===btn); if(b===btn) seg.style.setProperty('--i', k); });
-}
-function tfEditor(subjectId){
-  TF_NEW = true;
-  return editorBox(t('ed_tf'), field('tf-q', t('ed_stmt'), 'textarea') +
-    `<div class="form-row"><label>${t('ed_is_true')}</label><div class="lang seg" data-seg="tfans" style="--n:2;--i:0;max-width:320px" role="group"><button type="button" class="on" onclick="pickTF(this,true)">${t('t_true')}</button><button type="button" onclick="pickTF(this,false)">${t('t_false')}</button></div></div>`,
-    `addTFItem('${subjectId}')`);
-}
 function showTFQuestion(subjectId){
-  const root = document.getElementById('game-root'); if(!root) return;
+  const root = document.getElementById('game-root'); if(!root || !TF) return;
   if(TF.idx >= TF.qs.length){
     root.innerHTML = `<div style="text-align:center"><div class="scoreboard">${t('final')}</div><div class="tf-question">${t('final_score', TF.score, TF.qs.length)}</div>
-      <button type="button" class="btn" onclick="renderTFRush(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>` + tfEditor(subjectId);
+      <button type="button" class="btn" onclick="renderTFRush(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
     return;
   }
   const q = TF.qs[TF.idx];
@@ -1543,7 +1614,7 @@ function showTFQuestion(subjectId){
       <button type="button" class="tf-btn tf-true" onclick="answerTF('${subjectId}',true)">${t('t_true')}</button>
       <button type="button" class="tf-btn tf-false" onclick="answerTF('${subjectId}',false)">${t('t_false')}</button>
     </div>
-    <div class="feedback" id="tf-feedback" aria-live="polite"></div>` + tfEditor(subjectId);
+    <div class="feedback" id="tf-feedback" aria-live="polite"></div>`;
 }
 function answerTF(subjectId, choice){
   if(!TF || TF.busy) return;
@@ -1557,16 +1628,6 @@ function answerTF(subjectId, choice){
   TF.idx++;
   tfTimer = setTimeout(()=>showTFQuestion(subjectId), 1200);
 }
-function addTFItem(subjectId){
-  const q = document.getElementById('tf-q').value.trim();
-  const a = TF_NEW;
-  if(!q){ toast(t('fill_all'),'err'); return; }
-  const extra = getExtra(subjectId,'tfrush') || []; extra.push({q,a});
-  saveExtra(subjectId,'tfrush',extra);
-  document.getElementById('tf-q').value = '';
-  toast(t('saved'),'ok');
-}
-
 /* ================= TEAMS ================= */
 let TEAMS = null;
 function teamsBar(){
@@ -1592,7 +1653,7 @@ let TL = null;
 const fmtYear = y => y < 0 ? t('bc', -y) : String(y);
 function renderTimeline(root, subjectId){
   const all = getGameData(subjectId,'timeline');
-  if(!all || all.length<2){ root.innerHTML = emptyState() + timelineEditor(subjectId); return; }
+  if(!all || all.length<2){ root.innerHTML = emptyState(); return; }
   const items = all.slice().sort(()=>Math.random()-0.5).slice(0,5);
   TL = { items, placed:[], mistakes:0 };
   drawTimeline(subjectId);
@@ -1606,7 +1667,7 @@ function drawTimeline(subjectId, msg){
       ? `<li class="done"><b>${esc(fmtYear(+it.year))}</b>${qImg(it)}<span>${esc(it.event)}</span></li>` : `<li><b>${k+1}</b></li>`; }).join('')}</ol>
     <div class="feedback bad" aria-live="polite">${msg ? esc(msg) : ''}</div>
     <div class="tl-pool">${left.map(x=>`<button type="button" class="card" onclick="pickEvent('${subjectId}',${x.i})">${qImg(x.it)}<span>${esc(x.it.event)}</span></button>`).join('')}</div>
-    ${left.length ? '' : `<div style="text-align:center"><button type="button" class="btn" onclick="renderTimeline(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`}` + timelineEditor(subjectId);
+    ${left.length ? '' : `<div style="text-align:center"><button type="button" class="btn" onclick="renderTimeline(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`}`;
 }
 function pickEvent(subjectId, i){
   if(!TL || TL.placed.includes(i)) return;
@@ -1614,15 +1675,92 @@ function pickEvent(subjectId, i){
   if(+TL.items[i].year === min){ TL.placed.push(i); award(100); drawTimeline(subjectId); }
   else { TL.mistakes++; award(0); drawTimeline(subjectId, t('tl_wrong')); }
 }
-function timelineEditor(subjectId){
-  return editorBox(t('ed_timeline'), field('tl-event', t('tl_event')) + field('tl-year', t('tl_year')), `addTimelineItem('${subjectId}')`);
+/* ================= SAVOL MUHARRIRI ================= */
+const val = id => document.getElementById(id).value.trim();
+const put = (id, v) => { document.getElementById(id).value = v == null ? '' : v; };
+const FORMS = {
+  quizbattle:{ title:'ed_quiz',
+    html:()=> field('qb-cat', t('ed_cat'), 'input', `placeholder="${esc(t('ed_cat_ph'))}"`) +
+      `<div class="form-row"><label for="qb-pts">${t('ed_pts')}</label><select id="qb-pts"><option>100</option><option>200</option><option>300</option></select></div>` +
+      field('qb-q', t('ed_q'), 'textarea') + field('qb-a', t('ed_a')),
+    read:()=>{ const d = { cat:val('qb-cat'), pts:+val('qb-pts'), q:val('qb-q'), a:val('qb-a') }; return d.cat && d.q && d.a ? d : null; },
+    fill:d=>{ put('qb-cat',d.cat); put('qb-pts',d.pts); put('qb-q',d.q); put('qb-a',d.a); },
+    label:d=>`${d.cat} · ${d.pts}: ${d.q}` },
+  wheel:{ title:'ed_wheel',
+    html:()=> field('wh-q', t('ed_q'), 'textarea') + field('wh-a', t('ed_a')),
+    read:()=>{ const d = { q:val('wh-q'), a:val('wh-a') }; return d.q && d.a ? d : null; },
+    fill:d=>{ put('wh-q',d.q); put('wh-a',d.a); },
+    label:d=>d.q },
+  memory:{ title:'ed_memory',
+    html:()=> field('mm-term', t('ed_term')) + field('mm-def', t('ed_def'), 'textarea'),
+    read:()=>{ const d = { term:val('mm-term'), def:val('mm-def') }; return d.term && d.def ? d : null; },
+    fill:d=>{ put('mm-term',d.term); put('mm-def',d.def); },
+    label:d=>d.def ? `${d.term} — ${d.def}` : d.term },
+  tfrush:{ title:'ed_tf',
+    html:()=> field('tf-q', t('ed_stmt'), 'textarea') +
+      `<div class="form-row"><label>${t('ed_is_true')}</label><div class="lang seg" id="tf-seg" data-seg="tfans" style="--n:2;--i:0;max-width:320px" role="group"><button type="button" class="on" onclick="pickTF(this,true)">${t('t_true')}</button><button type="button" onclick="pickTF(this,false)">${t('t_false')}</button></div></div>`,
+    read:()=>{ const q = val('tf-q'); return q ? { q, a:TF_NEW } : null; },
+    fill:d=>{ put('tf-q',d.q); pickTF(document.getElementById('tf-seg').children[d.a ? 0 : 1], !!d.a); },
+    label:d=>`${d.q} (${d.a ? t('t_true') : t('t_false')})` },
+  timeline:{ title:'ed_timeline',
+    html:()=> field('tl-event', t('tl_event')) + field('tl-year', t('tl_year')),
+    read:()=>{ const event = val('tl-event'), year = val('tl-year'); return event && /^-?\d{1,4}$/.test(year) ? { event, year:+year } : null; },
+    fill:d=>{ put('tl-event',d.event); put('tl-year',d.year); },
+    label:d=>`${fmtYear(+d.year)}: ${d.event}` }
+};
+let TF_NEW = true, ED_LIST = [], ED_CUR = null, ED_BUSY = false;
+function pickTF(btn, v){
+  TF_NEW = v; const seg = btn.parentElement;
+  [...seg.children].forEach((b,k)=>{ b.classList.toggle('on', b===btn); if(b===btn) seg.style.setProperty('--i', k); });
 }
-function addTimelineItem(subjectId){
-  const event = document.getElementById('tl-event').value.trim(), raw = document.getElementById('tl-year').value.trim();
-  if(!event || !/^-?\d{1,4}$/.test(raw)){ toast(t('fill_all'),'err'); return; }
-  const extra = getExtra(subjectId,'timeline') || []; extra.push({ event, year:+raw });
-  saveExtra(subjectId,'timeline',extra);
-  renderTimeline(document.getElementById('game-root'), subjectId);
+function drawEditor(){
+  const box = document.getElementById('editor-root'); if(!box) return;
+  const f = FORMS[state.game];
+  TF_NEW = true; ED_CUR = null; ED_LIST = ownList(state.subject, state.game);
+  box.innerHTML = `<form class="panel q-form" id="q-form" onsubmit="submitQuestion();return false"><h4 id="q-title">${t(f.title)}</h4>${f.html()}
+      <div class="q-btns"><button class="btn" type="submit">${t('save')}</button><button type="button" class="btn ghost" id="q-cancel" onclick="drawEditor()" hidden>${t('cancel')}</button></div>
+      ${CLOUD ? '' : `<p class="q-note">${t('local_only')}</p>`}</form>
+    ${ED_LIST.length ? `<div class="panel q-list"><h4>${t('my_q', ED_LIST.length)}</h4>${ED_LIST.map((r,i)=>`<div class="q-row"><span>${esc(f.label(r.data))}</span>
+      <button type="button" class="btn ghost sm" onclick="editQuestion(${i})">${t('edit')}</button><button type="button" class="btn ghost sm" onclick="removeQuestion(${i})">${t('del')}</button></div>`).join('')}</div>` : ''}`;
+}
+function editQuestion(i){
+  ED_CUR = ED_LIST[i]; if(!ED_CUR) return;
+  FORMS[state.game].fill(ED_CUR.data);
+  document.getElementById('q-title').textContent = t('ed_change');
+  document.getElementById('q-cancel').hidden = false;
+  const form = document.getElementById('q-form');
+  form.scrollIntoView({ behavior:'smooth', block:'start' });
+  const first = form.querySelector('input,textarea'); if(first) first.focus({ preventScroll:true });
+}
+async function submitQuestion(){
+  if(ED_BUSY) return;
+  const subjectId = state.subject, gameId = state.game, input = FORMS[gameId].read();
+  if(!input){ toast(t('fill_all'),'err'); return; }
+  let id = ED_CUR ? ED_CUR.id : null, replaceId = null;
+  const data = { ...(ED_CUR ? ED_CUR.data : {}), ...input };
+  ED_BUSY = true;
+  try{
+    if(gameId==='quizbattle'){
+      const same = ownList(subjectId, gameId).find(r=>r.id!==id && r.data.cat===data.cat && +r.data.pts===data.pts);
+      if(same){
+        if(!(await uiConfirm(t('replace_cell')))) return;
+        if(id===null) id = same.id; else replaceId = same.id;
+      }
+    }
+    if(!(await saveOwn(subjectId, gameId, data, id, replaceId))) return;
+    if(gameId==='quizbattle' && QB_USED[scopeKey(subjectId)]) QB_USED[scopeKey(subjectId)].delete(`${data.cat}-${data.pts}`);
+    toast(t('saved'),'ok');
+    if(state.view==='game' && state.game===gameId) refreshGame();
+  } finally { ED_BUSY = false; }
+}
+async function removeQuestion(i){
+  const row = ED_LIST[i], subjectId = state.subject, gameId = state.game;
+  if(!row || ED_BUSY) return;
+  ED_BUSY = true;
+  try{
+    if(!(await uiConfirm(t('confirm_del')))) return;
+    if(await deleteOwn(subjectId, gameId, row.id) && state.view==='game' && state.game===gameId) refreshGame();
+  } finally { ED_BUSY = false; }
 }
 
 initAuth();
