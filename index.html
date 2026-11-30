@@ -173,6 +173,26 @@
   .race-road::after{content:"🏁";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:18px;}
   .race-runner{position:absolute;top:50%;transform:translate(-4px,-50%);font-size:24px;transition:left .5s cubic-bezier(.3,1.4,.4,1);}
   html[data-theme="light"] .race-road{background:rgba(1,49,131,.08);border-color:rgba(1,49,131,.15);}
+
+  /* ---------- GAME FEEL: timer, pop/shake, confetti, win screen ---------- */
+  .gtimer{width:100%;max-width:420px;height:8px;border-radius:999px;background:rgba(255,255,255,.12);margin:0 auto 18px;overflow:hidden;}
+  html[data-theme="light"] .gtimer{background:rgba(1,49,131,.1);}
+  .gtimer-fill{height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,#34e0cc,#0e9f95);}
+  .gtimer-fill.warn{background:linear-gradient(90deg,#ffa24d,#fd7d00);}
+  .gtimer-fill.danger{background:linear-gradient(90deg,#ff6b6b,#c0263d);}
+  @keyframes popCorrect{0%{transform:scale(1);}35%{transform:scale(1.14);}100%{transform:scale(1);}}
+  @keyframes shakeWrong{0%,100%{transform:translateX(0);}20%{transform:translateX(-8px);}40%{transform:translateX(7px);}60%{transform:translateX(-5px);}80%{transform:translateX(4px);}}
+  .pop-correct{animation:popCorrect .38s cubic-bezier(.3,1.6,.4,1);}
+  .shake-wrong{animation:shakeWrong .38s ease;}
+  .confetti-layer{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden;}
+  .confetti-piece{position:absolute;top:-24px;width:9px;height:14px;border-radius:2px;opacity:.95;animation:confettiFall linear forwards;}
+  @keyframes confettiFall{to{transform:translateY(110vh) translateX(var(--dx,0)) rotate(var(--rot,360deg));opacity:.15;}}
+  .win-screen{text-align:center;padding:18px 0 6px;}
+  .win-trophy{font-size:64px;display:inline-block;animation:trophyPop .55s cubic-bezier(.3,1.6,.4,1);}
+  @keyframes trophyPop{0%{transform:scale(0) rotate(-20deg);opacity:0;}60%{transform:scale(1.18) rotate(6deg);opacity:1;}100%{transform:scale(1) rotate(0);}}
+  .win-title{font-size:26px;font-weight:800;margin:10px 0 4px;}
+  .win-sub{font-size:16px;opacity:.8;margin-bottom:18px;}
+  @media (prefers-reduced-motion:reduce){.pop-correct,.shake-wrong,.win-trophy,.confetti-piece{animation:none !important;}}
   .sec-n{font-size:14px;font-weight:600;opacity:.65;}
   .btn.sm{min-height:36px;padding:0 16px;font-size:13px;}
   .creds{margin-top:18px;padding:18px 20px;border-radius:22px;background:rgba(45,212,191,.18);border:1px solid rgba(127,240,224,.5);display:flex;flex-direction:column;gap:10px;}
@@ -488,6 +508,7 @@ const I18N = {
     g_hangman:"So'zni top", g_hangman_d:"Atamani harflab toping", hm_lost:"Afsuski! So'z: {0}", next_word:"Keyingi so'z",
     g_race:"Bilim poygasi", g_race_d:"Savolga to'g'ri javob bering — poygada oldinga siljing", race_need_teams:"Avval jamoalarni yoqing", race_need_teams_sub:"Bu o'yin kamida 2 jamoa bilan o'ynaladi", race_turn:"{0}-jamoa navbati", race_win:"{0}-jamoa g'alaba qozondi! 🏆",
     editor_reuses:"Bu o'yin 'Juftlikni top' va 'To'g'ri/Noto'g'ri' uchun kiritilgan savollardan avtomatik foydalanadi.",
+    qb_cleared:"Barcha savollar tugadi!", qb_cleared_sub:"Doska tozalandi — zo'r o'ynadingiz!", mem_done:"Barcha juftliklar topildi!", restart_hint:"Yana bir bor urinib ko'ring",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
     found:"Topilgan juftliklar: {0} / {1}", qn:"Savol {0} / {1} — Ball: {2}", final:"Yakuniy natija", final_score:"{0} / {1} to'g'ri!", restart:"Qayta boshlash",
     t_true:"TO'G'RI", t_false:"NOTO'G'RI", ok:"To'g'ri!", bad:"Noto'g'ri. To'g'ri javob: {0}",
@@ -530,6 +551,7 @@ const I18N = {
     g_hangman:"Угадай слово", g_hangman_d:"Отгадайте термин по буквам", hm_lost:"Увы! Слово: {0}", next_word:"Следующее слово",
     g_race:"Гонка знаний", g_race_d:"Отвечайте верно — и продвигайтесь в гонке", race_need_teams:"Сначала включите команды", race_need_teams_sub:"Эта игра требует минимум 2 команды", race_turn:"Ход команды {0}", race_win:"Команда {0} победила! 🏆",
     editor_reuses:"Эта игра автоматически использует вопросы, добавленные для игр «Найди пару» и «Верно/Неверно».",
+    qb_cleared:"Все вопросы разобраны!", qb_cleared_sub:"Доска очищена — отличная игра!", mem_done:"Все пары найдены!", restart_hint:"Попробуйте ещё раз",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
     found:"Найдено пар: {0} / {1}", qn:"Вопрос {0} / {1} — Баллы: {2}", final:"Итоговый результат", final_score:"{0} из {1} верно!", restart:"Начать заново",
     t_true:"ВЕРНО", t_false:"НЕВЕРНО", ok:"Верно!", bad:"Неверно. Правильный ответ: {0}",
@@ -572,6 +594,7 @@ const I18N = {
     g_hangman:"Guess the Word", g_hangman_d:"Spell out the term letter by letter", hm_lost:"Out of guesses! Word: {0}", next_word:"Next word",
     g_race:"Knowledge Race", g_race_d:"Answer correctly to move ahead in the race", race_need_teams:"Turn on teams first", race_need_teams_sub:"This game needs at least 2 teams", race_turn:"Team {0}'s turn", race_win:"Team {0} wins! 🏆",
     editor_reuses:"This game automatically reuses the questions added for 'Match Pairs' and 'True or False'.",
+    qb_cleared:"All questions done!", qb_cleared_sub:"The board is cleared — great game!", mem_done:"All pairs found!", restart_hint:"Give it another try",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
     found:"Pairs found: {0} / {1}", qn:"Question {0} / {1} — Score: {2}", final:"Final result", final_score:"{0} / {1} correct!", restart:"Play again",
     t_true:"TRUE", t_false:"FALSE", ok:"Correct!", bad:"Wrong. Correct answer: {0}",
@@ -1651,10 +1674,77 @@ function uiDialog({ msg, icon='info', buttons }){
 const uiAlert = (msg, icon='info') => uiDialog({ msg, icon, buttons:[{ label:t('dlg_ok'), value:true }] });
 const uiConfirm = (msg, yes) => uiDialog({ msg, icon:'warn', buttons:[{ label:t('dlg_no'), value:false, style:'ghost', cancel:true }, { label: yes || t('dlg_yes'), value:true }] });
 
-function closeModal(){ const el = document.getElementById('modal-overlay'); if(el) el.remove(); }
+function closeModal(){ const el = document.getElementById('modal-overlay'); if(el) stopTimerBar('modal-timer'); if(el) el.remove(); }
 function modalActions(){
-  return `<div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>${TEAMS ? `<button type="button" class="btn ok" onclick="award(100);closeModal()">${t('team_right',100)}</button><button type="button" class="btn ghost" onclick="award(0);closeModal()">${t('team_wrong')}</button>` : ''}<button type="button" class="btn ghost" onclick="closeModal()">${t('close')}</button></div>`;
+  return `<div class="modal-actions"><button type="button" class="btn ok" onclick="stopTimerBar('modal-timer');document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>${TEAMS ? `<button type="button" class="btn ok" onclick="sfxCorrect();award(100);closeModal()">${t('team_right',100)}</button><button type="button" class="btn ghost" onclick="sfxWrong();award(0);closeModal()">${t('team_wrong')}</button>` : ''}<button type="button" class="btn ghost" onclick="closeModal()">${t('close')}</button></div>`;
 }
+
+/* =========================================================
+   GAME FEEL — ovozlar (Web Audio API), konfetti, taymer-bar, g'alaba ekrani.
+   Hech qanday tashqi fayl kerak emas; barcha 7 o'yinda qayta ishlatiladi.
+   ========================================================= */
+let SFX_CTX = null;
+function sfxCtx(){
+  if(!SFX_CTX){ try{ SFX_CTX = new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} }
+  if(SFX_CTX && SFX_CTX.state==='suspended'){ try{ SFX_CTX.resume(); }catch(e){} }
+  return SFX_CTX;
+}
+function sfxTone(freq, dur, type, vol, delay){
+  const ctx = sfxCtx(); if(!ctx) return;
+  const t0 = ctx.currentTime + (delay||0);
+  const osc = ctx.createOscillator(), g = ctx.createGain();
+  osc.type = type || 'sine'; osc.frequency.setValueAtTime(freq, t0);
+  g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(vol||.16, t0+.015); g.gain.exponentialRampToValueAtTime(.0001, t0+dur);
+  osc.connect(g); g.connect(ctx.destination);
+  osc.start(t0); osc.stop(t0+dur+.03);
+}
+const sfxClick = () => sfxTone(620,.07,'square',.08);
+const sfxCorrect = () => { sfxTone(523.25,.12,'sine',.16); sfxTone(783.99,.16,'sine',.16,.09); };
+const sfxWrong = () => { sfxTone(220,.22,'sawtooth',.13); sfxTone(164.81,.26,'sawtooth',.11,.07); };
+const sfxWin = () => [523.25,659.25,783.99,1046.5].forEach((f,i)=>sfxTone(f,.24,'triangle',.17,i*.11));
+/* ---------- Konfetti ---------- */
+function confettiBurst(n){
+  n = n || 46;
+  const colors = ['#fd7d00','#ffa24d','#2f62ff','#34e0cc','#ffd166','#ff5d8f'];
+  let layer = document.getElementById('confetti-layer');
+  if(!layer){ layer = document.createElement('div'); layer.id = 'confetti-layer'; layer.className = 'confetti-layer'; document.body.appendChild(layer); }
+  for(let i=0;i<n;i++){
+    const s = document.createElement('span');
+    s.className = 'confetti-piece';
+    s.style.left = (50 + (Math.random()*76-38)) + '%';
+    s.style.background = colors[i%colors.length];
+    s.style.setProperty('--dx', Math.round(Math.random()*180-90)+'px');
+    s.style.setProperty('--rot', Math.round(Math.random()*720-360)+'deg');
+    s.style.animationDelay = (Math.random()*.2)+'s';
+    s.style.animationDuration = (1.1+Math.random()*.9)+'s';
+    layer.appendChild(s);
+    setTimeout(()=>s.remove(), 2300);
+  }
+  setTimeout(()=>{ if(layer && !layer.children.length) layer.remove(); }, 2500);
+}
+function winScreen(title, sub){
+  confettiBurst();
+  sfxWin();
+  return `<div class="win-screen"><span class="win-trophy">🏆</span><div class="win-title">${esc(title)}</div>${sub?`<div class="win-sub">${esc(sub)}</div>`:''}</div>`;
+}
+function popFx(el){ if(!el) return; el.classList.remove('pop-correct'); void el.offsetWidth; el.classList.add('pop-correct'); }
+function shakeFx(el){ if(!el) return; el.classList.remove('shake-wrong'); void el.offsetWidth; el.classList.add('shake-wrong'); }
+/* ---------- Taymer-bar: savolga bosim qo'shadi ---------- */
+let GTIMERS = {};
+function timerBarHTML(id, seconds){ return `<div class="gtimer"><div class="gtimer-fill" id="${id}" style="transition-duration:${seconds}s"></div></div>`; }
+function startTimerBar(id, seconds, onExpire){
+  clearTimeout(GTIMERS[id]);
+  const el = document.getElementById(id); if(!el) return;
+  el.classList.remove('warn','danger');
+  el.style.transition = 'none'; el.style.width = '100%';
+  void el.offsetWidth;
+  requestAnimationFrame(()=>{ el.style.transition = `width ${seconds}s linear`; el.style.width = '0%'; });
+  clearTimeout(GTIMERS[id+'-warn']); clearTimeout(GTIMERS[id+'-danger']);
+  GTIMERS[id+'-warn'] = setTimeout(()=>el.classList.add('warn'), seconds*600);
+  GTIMERS[id+'-danger'] = setTimeout(()=>el.classList.add('danger'), seconds*850);
+  GTIMERS[id] = setTimeout(()=>{ if(document.getElementById(id)) onExpire(); }, seconds*1000+60);
+}
+function stopTimerBar(id){ clearTimeout(GTIMERS[id]); clearTimeout(GTIMERS[id+'-warn']); clearTimeout(GTIMERS[id+'-danger']); }
 
 /* ================= QUIZ BATTLE ================= */
 const QB_USED = {};
@@ -1665,6 +1755,13 @@ function renderQuizBattle(root, subjectId){
   const used = QB_USED[sk];
   if(!data.categories || data.categories.length===0){ root.innerHTML = emptyState(); return; }
   const cols = data.categories.length;
+  let total = 0, done = 0;
+  data.categories.forEach(c=>data.points.forEach(p=>{ const key = `${c}-${p}`; if(data.cells[key]){ total++; if(used.has(key)) done++; } }));
+  if(total>0 && done===total){
+    root.innerHTML = winScreen(t('qb_cleared'), t('qb_cleared_sub')) +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="QB_USED['${sk}']=new Set();renderQuizBattle(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
   root.innerHTML = `
     <div class="board">
       <div class="board-row" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${data.categories.map(c=>`<div class="cell head">${esc(c)}</div>`).join('')}</div>
@@ -1674,7 +1771,7 @@ function renderQuizBattle(root, subjectId){
             const key = `${c}-${p}`, isUsed = used.has(key), exists = data.cells[key];
             return (isUsed || !exists)
               ? `<div class="cell used" aria-hidden="true"></div>`
-              : `<button type="button" class="cell" data-key="${esc(key)}" onclick="openCell('${subjectId}',this.dataset.key)">${p}</button>`;
+              : `<button type="button" class="cell" data-key="${esc(key)}" onclick="sfxClick();openCell('${subjectId}',this.dataset.key)">${p}</button>`;
           }).join('')}
         </div>`).join('')}
     </div>`;
@@ -1683,12 +1780,14 @@ function openCell(subjectId, key){
   const cell = getGameData(subjectId,'quizbattle').cells[key];
   if(!cell) return;
   const pts = key.slice(key.lastIndexOf('-')+1);
-  showModal(`<div class="points">${t('points_n', pts)}</div>${qImg(cell)}<div class="question">${esc(cell.q)}</div><div class="answer" id="ans-area">${esc(cell.a)}</div>
-    <div class="modal-actions"><button type="button" class="btn ok" onclick="document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>
-    ${TEAMS ? `<button type="button" class="btn ok" data-key="${esc(key)}" onclick="award(${+pts});markUsed('${subjectId}',this.dataset.key)">${t('team_right',+pts)}</button><button type="button" class="btn ghost" data-key="${esc(key)}" onclick="award(0);markUsed('${subjectId}',this.dataset.key)">${t('team_wrong')}</button>` : ''}
+  showModal(`<div class="points">${t('points_n', pts)}</div>${timerBarHTML('modal-timer',20)}${qImg(cell)}<div class="question">${esc(cell.q)}</div><div class="answer" id="ans-area">${esc(cell.a)}</div>
+    <div class="modal-actions"><button type="button" class="btn ok" onclick="stopTimerBar('modal-timer');document.getElementById('ans-area').classList.add('show')">${t('show_answer')}</button>
+    ${TEAMS ? `<button type="button" class="btn ok" data-key="${esc(key)}" onclick="sfxCorrect();award(${+pts});markUsed('${subjectId}',this.dataset.key)">${t('team_right',+pts)}</button><button type="button" class="btn ghost" data-key="${esc(key)}" onclick="sfxWrong();award(0);markUsed('${subjectId}',this.dataset.key)">${t('team_wrong')}</button>` : ''}
     <button type="button" class="btn ghost" data-key="${esc(key)}" onclick="markUsed('${subjectId}',this.dataset.key)">${t('close')}</button></div>`);
+  startTimerBar('modal-timer', 20, ()=>{ const a = document.getElementById('ans-area'); if(a) a.classList.add('show'); });
 }
 function markUsed(subjectId, key){
+  stopTimerBar('modal-timer');
   QB_USED[scopeKey(subjectId)].add(key); closeModal();
   renderQuizBattle(document.getElementById('game-root'), subjectId);
 }
@@ -1712,15 +1811,21 @@ function renderWheel(root, subjectId){
 }
 function spinWheel(subjectId){
   if(wheelSpinning) return;
+  sfxClick();
   const items = getGameData(subjectId,'wheel'), n = items.length;
   const idx = Math.floor(Math.random()*n), seg = 360/n;
   wheelSpinning = true;
   const el = document.getElementById('wheel-el');
   el.style.transform = `rotate(${360*5 + (360 - (idx*seg + seg/2))}deg)`;
+  let ticks = 0;
+  const tickTimer = setInterval(()=>{ ticks++; sfxTone(880,.05,'square',.05); if(ticks>16) clearInterval(tickTimer); }, 260);
   setTimeout(()=>{
+    clearInterval(tickTimer);
     wheelSpinning = false;
+    sfxCorrect();
     const it = items[idx];
-    showModal(`<div class="points">${t('question')}</div>${qImg(it)}<div class="question">${esc(it.q)}</div><div class="answer" id="ans-area">${esc(it.a)}</div>${modalActions()}`);
+    showModal(`<div class="points">${t('question')}</div>${timerBarHTML('modal-timer',20)}${qImg(it)}<div class="question">${esc(it.q)}</div><div class="answer" id="ans-area">${esc(it.a)}</div>${modalActions()}`);
+    startTimerBar('modal-timer', 20, ()=>{ const a = document.getElementById('ans-area'); if(a) a.classList.add('show'); });
   }, 4600);
 }
 /* ================= MEMORY ================= */
@@ -1740,6 +1845,7 @@ function flipCard(key){
   const st = MEM; if(!st || st.locked) return;
   const el = document.querySelector(`.mem-card[data-key="${key}"]`);
   if(!el || el.classList.contains('matched') || el.classList.contains('flipped')) return;
+  sfxClick();
   el.classList.remove('hidden-face'); el.classList.add('flipped');
   st.flipped.push(key);
   if(st.flipped.length===2){
@@ -1748,16 +1854,21 @@ function flipCard(key){
     const c1 = st.cards.find(c=>c.key===k1), c2 = st.cards.find(c=>c.key===k2);
     if(c1.pairId===c2.pairId){
       setTimeout(()=>{
-        award(100, true);
-        [k1,k2].forEach(k=>document.querySelector(`.mem-card[data-key="${k}"]`).classList.add('matched'));
+        sfxCorrect(); award(100, true);
+        [k1,k2].forEach(k=>{ const e = document.querySelector(`.mem-card[data-key="${k}"]`); if(e){ e.classList.add('matched'); popFx(e); } });
         st.matched.add(c1.pairId);
         const sc = document.getElementById('mem-score'); if(sc) sc.textContent = st.matched.size;
         st.flipped = []; st.locked = false;
+        if(st.matched.size === st.cards.length/2){
+          const sid = state.subject;
+          setTimeout(()=>{ const root = document.getElementById('game-root'); if(root) root.innerHTML = winScreen(t('mem_done'), t('restart_hint')) +
+            `<div style="text-align:center"><button type="button" class="btn" onclick="renderMemory(document.getElementById('game-root'),'${sid}')">${t('restart')}</button></div>`; }, 350);
+        }
       }, 500);
     } else {
       setTimeout(()=>{
-        award(0);
-        [k1,k2].forEach(k=>{ const e = document.querySelector(`.mem-card[data-key="${k}"]`); if(e){ e.classList.remove('flipped'); e.classList.add('hidden-face'); } });
+        sfxWrong(); award(0);
+        [k1,k2].forEach(k=>{ const e = document.querySelector(`.mem-card[data-key="${k}"]`); if(e){ shakeFx(e); e.classList.remove('flipped'); e.classList.add('hidden-face'); } });
         st.flipped = []; st.locked = false;
       }, 900);
     }
@@ -1767,7 +1878,7 @@ function flipCard(key){
 let TF = null, tfTimer = null;
 function renderTFRush(root, subjectId){
   const qs = getGameData(subjectId,'tfrush');
-  clearTimeout(tfTimer);
+  clearTimeout(tfTimer); stopTimerBar('tf-timer');
   if(!qs || qs.length===0){ TF = null; root.innerHTML = emptyState(); return; }
   TF = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, score:0, busy:false };
   showTFQuestion(subjectId);
@@ -1775,30 +1886,36 @@ function renderTFRush(root, subjectId){
 function showTFQuestion(subjectId){
   const root = document.getElementById('game-root'); if(!root || !TF) return;
   if(TF.idx >= TF.qs.length){
-    root.innerHTML = `<div style="text-align:center"><div class="scoreboard">${t('final')}</div><div class="tf-question">${t('final_score', TF.score, TF.qs.length)}</div>
-      <button type="button" class="btn" onclick="renderTFRush(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    const good = TF.score >= TF.qs.length*0.6;
+    root.innerHTML = (good ? winScreen(t('final'), t('final_score', TF.score, TF.qs.length)) : `<div style="text-align:center"><div class="scoreboard">${t('final')}</div><div class="tf-question">${t('final_score', TF.score, TF.qs.length)}</div></div>`) +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderTFRush(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
     return;
   }
   const q = TF.qs[TF.idx];
   TF.busy = false;
   root.innerHTML = `
     <div class="scoreboard" style="text-align:center">${t('qn', TF.idx+1, TF.qs.length, TF.score)}</div>
-    ${qImg(q)}<div class="tf-question">${esc(q.q)}</div>
+    ${timerBarHTML('tf-timer',10)}
+    ${qImg(q)}<div class="tf-question" id="tf-q">${esc(q.q)}</div>
     <div class="tf-btns">
       <button type="button" class="tf-btn tf-true" onclick="answerTF('${subjectId}',true)">${t('t_true')}</button>
       <button type="button" class="tf-btn tf-false" onclick="answerTF('${subjectId}',false)">${t('t_false')}</button>
     </div>
     <div class="feedback" id="tf-feedback" aria-live="polite"></div>`;
+  startTimerBar('tf-timer', 10, ()=>answerTF(subjectId, !q.a));
 }
 function answerTF(subjectId, choice){
   if(!TF || TF.busy) return;
   TF.busy = true;
+  stopTimerBar('tf-timer');
   const q = TF.qs[TF.idx], correct = choice === q.a;
   if(correct) TF.score++;
+  (correct ? sfxCorrect : sfxWrong)();
   award(correct ? 100 : 0);
-  const fb = document.getElementById('tf-feedback');
+  const fb = document.getElementById('tf-feedback'), qEl = document.getElementById('tf-q');
   fb.textContent = correct ? t('ok') : t('bad', q.a ? t('t_true') : t('t_false'));
   fb.className = 'feedback ' + (correct?'ok':'bad');
+  if(correct) popFx(qEl); else shakeFx(qEl);
   TF.idx++;
   tfTimer = setTimeout(()=>showTFQuestion(subjectId), 1200);
 }
@@ -1835,19 +1952,25 @@ function renderTimeline(root, subjectId){
 function drawTimeline(subjectId, msg){
   const root = document.getElementById('game-root'); if(!root) return;
   const left = TL.items.map((it,i)=>({it,i})).filter(x=>!TL.placed.includes(x.i));
+  if(!left.length){
+    root.innerHTML = winScreen(t('tl_done', TL.mistakes), '') +
+      `<ol class="tl-line">${TL.items.map((_,k)=>{ const it = TL.items[TL.placed[k]]; return `<li class="done"><b>${esc(fmtYear(+it.year))}</b>${qImg(it)}<span>${esc(it.event)}</span></li>`; }).join('')}</ol>
+      <div style="text-align:center"><button type="button" class="btn" onclick="renderTimeline(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
   root.innerHTML = `
-    <div class="scoreboard" style="text-align:center">${left.length ? t('tl_hint') : t('tl_done', TL.mistakes)}</div>
+    <div class="scoreboard" style="text-align:center">${t('tl_hint')}</div>
     <ol class="tl-line">${TL.items.map((_,k)=>{ const it = TL.items[TL.placed[k]]; return it
       ? `<li class="done"><b>${esc(fmtYear(+it.year))}</b>${qImg(it)}<span>${esc(it.event)}</span></li>` : `<li><b>${k+1}</b></li>`; }).join('')}</ol>
-    <div class="feedback bad" aria-live="polite">${msg ? esc(msg) : ''}</div>
-    <div class="tl-pool">${left.map(x=>`<button type="button" class="card" onclick="pickEvent('${subjectId}',${x.i})">${qImg(x.it)}<span>${esc(x.it.event)}</span></button>`).join('')}</div>
-    ${left.length ? '' : `<div style="text-align:center"><button type="button" class="btn" onclick="renderTimeline(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`}`;
+    <div class="feedback bad" id="tl-fb" aria-live="polite">${msg ? esc(msg) : ''}</div>
+    <div class="tl-pool">${left.map(x=>`<button type="button" class="card" onclick="pickEvent('${subjectId}',${x.i})">${qImg(x.it)}<span>${esc(x.it.event)}</span></button>`).join('')}</div>`;
+  if(msg) shakeFx(document.getElementById('tl-fb'));
 }
 function pickEvent(subjectId, i){
   if(!TL || TL.placed.includes(i)) return;
   const min = Math.min(...TL.items.filter((_,k)=>!TL.placed.includes(k)).map(x=>+x.year));
-  if(+TL.items[i].year === min){ TL.placed.push(i); award(100); drawTimeline(subjectId); }
-  else { TL.mistakes++; award(0); drawTimeline(subjectId, t('tl_wrong')); }
+  if(+TL.items[i].year === min){ sfxCorrect(); TL.placed.push(i); award(100); drawTimeline(subjectId); }
+  else { sfxWrong(); TL.mistakes++; award(0); drawTimeline(subjectId, t('tl_wrong')); }
 }
 /* ================= HANGMAN (So'zni top) — "Juftlikni top" ma'lumotlaridan foydalanadi ================= */
 let HM = null;
@@ -1882,7 +2005,8 @@ function drawHangman(subjectId){
   const lost = HM.wrong >= HM_MAX_WRONG;
   const won = !lost && letterChars.every(ch=>HM.guessed.has(ch));
   HM.state = lost ? 'lost' : won ? 'won' : 'play';
-  if(HM.state!=='play' && !HM.awarded){ HM.awarded = true; award(HM.state==='won' ? 100 : 0); }
+  const justEnded = HM.state!=='play' && !HM.awarded;
+  if(justEnded){ HM.awarded = true; award(HM.state==='won' ? 100 : 0); }
   const boxes = [...word].map(ch=>{
     if(ch===' ') return `<span class="hm-sp"></span>`;
     const show = HM.state!=='play' || HM.guessed.has(ch);
@@ -1890,23 +2014,28 @@ function drawHangman(subjectId){
   }).join('');
   root.innerHTML = `
     <div class="hangman-wrap">
-      ${hmFig(HM.wrong)}
+      ${HM.state==='won' ? '' : hmFig(HM.wrong)}
       <div class="hm-hint">${esc(pair.def||'')}</div>
-      <div class="hm-word">${boxes}</div>
+      <div class="hm-word" id="hm-word">${boxes}</div>
       ${HM.state==='play'
         ? `<div class="hm-kb">${HM_ALPHA.map(ch=>`<button type="button" class="hm-key${HM.guessed.has(ch)?' used':''}" data-ch="${ch}" ${HM.guessed.has(ch)?'disabled':''} onclick="hmGuess('${subjectId}',this.dataset.ch)">${ch}</button>`).join('')}</div>`
+        : HM.state==='won'
+        ? winScreen(t('ok'), pair.term) + `<div style="text-align:center"><button type="button" class="btn" onclick="hmNext('${subjectId}')">${t('next_word')}</button></div>`
         : `<div style="text-align:center">
-            <div class="feedback ${HM.state==='won'?'ok':'bad'}">${HM.state==='won' ? t('ok') : t('hm_lost', word)}</div>
+            <div class="feedback bad">${t('hm_lost', word)}</div>
             <button type="button" class="btn" style="margin-top:14px" onclick="hmNext('${subjectId}')">${t('next_word')}</button>
           </div>`}
     </div>`;
+  if(justEnded && HM.state==='lost') sfxWrong();
 }
 function hmGuess(subjectId, ch){
   if(!HM || HM.state!=='play' || HM.guessed.has(ch)) return;
   HM.guessed.add(ch);
   const pair = HM.pool[HM.idx % HM.pool.length];
-  if(!hmClean(pair.term).includes(ch)) HM.wrong++;
+  const hit = hmClean(pair.term).includes(ch);
+  if(hit) sfxCorrect(); else { sfxWrong(); HM.wrong++; }
   drawHangman(subjectId);
+  const wordEl = document.getElementById('hm-word'); if(wordEl) (hit?popFx:shakeFx)(wordEl);
 }
 function hmNext(subjectId){
   if(!HM) return;
@@ -1918,7 +2047,7 @@ let RACE = null;
 const RACE_LEN = 8;
 let raceTimer = null;
 function renderRace(root, subjectId){
-  clearTimeout(raceTimer);
+  clearTimeout(raceTimer); stopTimerBar('race-timer');
   if(!TEAMS || TEAMS.list.length<2){
     root.innerHTML = `<div class="empty"><h3>${t('race_need_teams')}</h3><p>${t('race_need_teams_sub')}</p>
       <div style="display:flex;gap:10px;justify-content:center;margin-top:14px">
@@ -1942,8 +2071,8 @@ function raceTrack(){
 function drawRace(subjectId){
   const root = document.getElementById('game-root'); if(!root || !RACE) return;
   if(RACE.winner!=null){
-    root.innerHTML = `${raceTrack()}<div style="text-align:center;margin-top:18px"><div class="scoreboard">${t('race_win', RACE.winner+1)}</div>
-      <button type="button" class="btn" onclick="renderRace(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    root.innerHTML = `${raceTrack()}` + winScreen(t('race_win', RACE.winner+1), '') +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderRace(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
     return;
   }
   if(RACE.idx >= RACE.qs.length) RACE.idx = 0;
@@ -1951,22 +2080,27 @@ function drawRace(subjectId){
   RACE.busy = false;
   root.innerHTML = `${raceTrack()}
     <div class="scoreboard" style="text-align:center;margin-top:12px">${t('race_turn', TEAMS.turn+1)}</div>
-    ${qImg(q)}<div class="tf-question">${esc(q.q)}</div>
+    ${timerBarHTML('race-timer',8)}
+    ${qImg(q)}<div class="tf-question" id="race-q">${esc(q.q)}</div>
     <div class="tf-btns">
       <button type="button" class="tf-btn tf-true" onclick="answerRace('${subjectId}',true)">${t('t_true')}</button>
       <button type="button" class="tf-btn tf-false" onclick="answerRace('${subjectId}',false)">${t('t_false')}</button>
     </div>
     <div class="feedback" id="race-feedback" aria-live="polite"></div>`;
+  startTimerBar('race-timer', 8, ()=>answerRace(subjectId, !q.a));
 }
 function answerRace(subjectId, choice){
   if(!RACE || RACE.busy || !TEAMS) return;
   RACE.busy = true;
+  stopTimerBar('race-timer');
   const q = RACE.qs[RACE.idx], correct = choice===q.a, turn = TEAMS.turn;
-  const fb = document.getElementById('race-feedback');
+  const fb = document.getElementById('race-feedback'), qEl = document.getElementById('race-q');
   if(fb){
     fb.textContent = correct ? t('ok') : t('bad', q.a ? t('t_true') : t('t_false'));
     fb.className = 'feedback ' + (correct?'ok':'bad');
   }
+  (correct ? sfxCorrect : sfxWrong)();
+  if(correct) popFx(qEl); else shakeFx(qEl);
   if(correct){ RACE.positions[turn]++; if(RACE.positions[turn] >= RACE_LEN) RACE.winner = turn; }
   award(correct ? 100 : 0);
   RACE.idx++;
