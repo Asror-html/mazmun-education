@@ -150,6 +150,29 @@
   .feedback{font-size:20px;font-weight:800;min-height:34px;margin-top:16px;text-align:center;}
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
   .sec-h{font-size:20px;font-weight:800;margin-bottom:14px;}
+
+  /* ---------- HANGMAN (So'zni top) ---------- */
+  .hangman-wrap{display:flex;flex-direction:column;align-items:center;gap:18px;padding:10px 0 4px;}
+  .hm-fig{width:150px;height:140px;stroke:currentColor;stroke-width:4;stroke-linecap:round;fill:none;opacity:.92;}
+  .hm-hint{font-size:16px;opacity:.78;text-align:center;max-width:520px;}
+  .hm-word{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;max-width:620px;}
+  .hm-box{min-width:26px;height:38px;border-bottom:3px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;}
+  .hm-sp{width:18px;}
+  .hm-kb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:620px;}
+  .hm-key{min-width:38px;height:40px;padding:0 4px;border-radius:10px;border:0;font-weight:800;font-size:15px;cursor:pointer;background:var(--glass-soft);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3);transition:transform .15s,filter .15s;}
+  .hm-key:hover:not(:disabled){filter:brightness(1.15);transform:translateY(-2px);}
+  .hm-key:disabled{opacity:.35;cursor:default;}
+  html[data-theme="light"] .hm-key{color:var(--text);background:rgba(1,49,131,.08);}
+
+  /* ---------- RACE (Bilim Poygasi) ---------- */
+  .race-track{display:flex;flex-direction:column;gap:14px;width:100%;max-width:640px;margin:0 auto;}
+  .race-lane{display:flex;align-items:center;gap:10px;}
+  .race-label{min-width:88px;font-weight:800;font-size:14px;opacity:.7;}
+  .race-label.on{opacity:1;color:#ffb347;}
+  .race-road{flex:1;height:34px;border-radius:999px;background:rgba(255,255,255,.08);position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.12);}
+  .race-road::after{content:"🏁";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:18px;}
+  .race-runner{position:absolute;top:50%;transform:translate(-4px,-50%);font-size:24px;transition:left .5s cubic-bezier(.3,1.4,.4,1);}
+  html[data-theme="light"] .race-road{background:rgba(1,49,131,.08);border-color:rgba(1,49,131,.15);}
   .sec-n{font-size:14px;font-weight:600;opacity:.65;}
   .btn.sm{min-height:36px;padding:0 16px;font-size:13px;}
   .creds{margin-top:18px;padding:18px 20px;border-radius:22px;background:rgba(45,212,191,.18);border:1px solid rgba(127,240,224,.5);display:flex;flex-direction:column;gap:10px;}
@@ -462,6 +485,9 @@ const I18N = {
     g_tfrush:"To'g'ri yoki noto'g'ri", g_tfrush_d:"Tezkor viktorina",
     my_q:"Mening savollarim: {0}", edit:"Tahrirlash", ed_change:"Savolni tahrirlash", cancel:"Bekor qilish", replace_cell:"Bu katakda savolingiz bor. Almashtirilsinmi?", local_only:"Savollar hozircha faqat shu brauzerda saqlanmoqda.", not_saved:"Saqlanmadi. Sahifani yangilab, qayta urinib ko'ring.", import_q:"Bu kompyuterda avval qo'shilgan savollar bor: {0} ta. Ular hisobingizga ko'chirilsinmi?", import_yes:"Ko'chirish", imported:"Ko'chirildi: {0} ta",
     g_timeline:"Vaqt lentasi", g_timeline_d:"Voqealarni tartib bilan joylashtiring", tl_hint:"Qolgan voqealardan eng avval bo'lganini tanlang", tl_wrong:"Bundan oldin boshqa voqea bo'lgan", tl_done:"Lenta tayyor! Xatolar: {0}", tl_event:"Voqea", tl_year:"Yil (miloddan avvalgi bo'lsa, minus bilan)", ed_timeline:"Yangi voqea qo'shish", bc:"mil. avv. {0}", teams:"Jamoaviy o'yin", team_n:"{0}-jamoa", team_off:"O'chirish", team_next:"Navbat o'tsin", team_reset:"Hisobni tozalash", team_right:"To'g'ri: +{0}", team_wrong:"Noto'g'ri",
+    g_hangman:"So'zni top", g_hangman_d:"Atamani harflab toping", hm_lost:"Afsuski! So'z: {0}", next_word:"Keyingi so'z",
+    g_race:"Bilim poygasi", g_race_d:"Savolga to'g'ri javob bering — poygada oldinga siljing", race_need_teams:"Avval jamoalarni yoqing", race_need_teams_sub:"Bu o'yin kamida 2 jamoa bilan o'ynaladi", race_turn:"{0}-jamoa navbati", race_win:"{0}-jamoa g'alaba qozondi! 🏆",
+    editor_reuses:"Bu o'yin 'Juftlikni top' va 'To'g'ri/Noto'g'ri' uchun kiritilgan savollardan avtomatik foydalanadi.",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
     found:"Topilgan juftliklar: {0} / {1}", qn:"Savol {0} / {1} — Ball: {2}", final:"Yakuniy natija", final_score:"{0} / {1} to'g'ri!", restart:"Qayta boshlash",
     t_true:"TO'G'RI", t_false:"NOTO'G'RI", ok:"To'g'ri!", bad:"Noto'g'ri. To'g'ri javob: {0}",
@@ -501,6 +527,9 @@ const I18N = {
     g_tfrush:"Верно или неверно", g_tfrush_d:"Быстрая викторина",
     my_q:"Мои вопросы: {0}", edit:"Изменить", ed_change:"Изменить вопрос", cancel:"Отмена", replace_cell:"В этой клетке уже есть ваш вопрос. Заменить его?", local_only:"Пока вопросы сохраняются только в этом браузере.", not_saved:"Не сохранилось. Обновите страницу и попробуйте ещё раз.", import_q:"На этом компьютере есть добавленные ранее вопросы: {0}. Перенести их в ваш аккаунт?", import_yes:"Перенести", imported:"Перенесено: {0}",
     g_timeline:"Лента времени", g_timeline_d:"Расставьте события по порядку", tl_hint:"Выберите самое раннее из оставшихся событий", tl_wrong:"Раньше было другое событие", tl_done:"Лента собрана! Ошибок: {0}", tl_event:"Событие", tl_year:"Год (до н. э. со знаком минус)", ed_timeline:"Добавить событие", bc:"{0} до н. э.", teams:"Командная игра", team_n:"Команда {0}", team_off:"Выключить", team_next:"Передать ход", team_reset:"Сбросить счёт", team_right:"Верно: +{0}", team_wrong:"Неверно",
+    g_hangman:"Угадай слово", g_hangman_d:"Отгадайте термин по буквам", hm_lost:"Увы! Слово: {0}", next_word:"Следующее слово",
+    g_race:"Гонка знаний", g_race_d:"Отвечайте верно — и продвигайтесь в гонке", race_need_teams:"Сначала включите команды", race_need_teams_sub:"Эта игра требует минимум 2 команды", race_turn:"Ход команды {0}", race_win:"Команда {0} победила! 🏆",
+    editor_reuses:"Эта игра автоматически использует вопросы, добавленные для игр «Найди пару» и «Верно/Неверно».",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
     found:"Найдено пар: {0} / {1}", qn:"Вопрос {0} / {1} — Баллы: {2}", final:"Итоговый результат", final_score:"{0} из {1} верно!", restart:"Начать заново",
     t_true:"ВЕРНО", t_false:"НЕВЕРНО", ok:"Верно!", bad:"Неверно. Правильный ответ: {0}",
@@ -540,6 +569,9 @@ const I18N = {
     g_tfrush:"True or False", g_tfrush_d:"A fast quiz",
     my_q:"My questions: {0}", edit:"Edit", ed_change:"Edit question", cancel:"Cancel", replace_cell:"You already have a question in this cell. Replace it?", local_only:"Questions are currently saved in this browser only.", not_saved:"Not saved. Reload the page and try again.", import_q:"This computer has questions added earlier: {0}. Move them to your account?", import_yes:"Move", imported:"Moved: {0}",
     g_timeline:"Timeline", g_timeline_d:"Put the events in order", tl_hint:"Pick the earliest of the remaining events", tl_wrong:"Another event came before this one", tl_done:"Timeline complete! Mistakes: {0}", tl_event:"Event", tl_year:"Year (use a minus for BC)", ed_timeline:"Add an event", bc:"{0} BC", teams:"Team play", team_n:"Team {0}", team_off:"Turn off", team_next:"Next turn", team_reset:"Reset score", team_right:"Correct: +{0}", team_wrong:"Wrong",
+    g_hangman:"Guess the Word", g_hangman_d:"Spell out the term letter by letter", hm_lost:"Out of guesses! Word: {0}", next_word:"Next word",
+    g_race:"Knowledge Race", g_race_d:"Answer correctly to move ahead in the race", race_need_teams:"Turn on teams first", race_need_teams_sub:"This game needs at least 2 teams", race_turn:"Team {0}'s turn", race_win:"Team {0} wins! 🏆",
+    editor_reuses:"This game automatically reuses the questions added for 'Match Pairs' and 'True or False'.",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
     found:"Pairs found: {0} / {1}", qn:"Question {0} / {1} — Score: {2}", final:"Final result", final_score:"{0} / {1} correct!", restart:"Play again",
     t_true:"TRUE", t_false:"FALSE", ok:"Correct!", bad:"Wrong. Correct answer: {0}",
@@ -622,7 +654,9 @@ const CONTENT = {
     { id:"wheel", title:"Omad G'ildiragi", emoji:"🎡", desc:"G'ildirakni aylantiring — chiqqan savolga javob bering" },
     { id:"memory", title:"Juftlikni Top", emoji:"🧩", desc:"Atama va ta'rifni mos qiling" },
     { id:"tfrush", title:"To'g'ri yoki Noto'g'ri", emoji:"⚡", desc:"Tezkor va qiziqarli viktorina" },
-    { id:"timeline", title:"Vaqt Lentasi", emoji:"⏳", desc:"Voqealarni tartib bilan joylashtiring", only:["tarix"] }
+    { id:"timeline", title:"Vaqt Lentasi", emoji:"⏳", desc:"Voqealarni tartib bilan joylashtiring", only:["tarix"] },
+    { id:"hangman", title:"So'zni Top", emoji:"🪢", desc:"Atamani harflab toping, xato qilsangiz rasm to'liq chiziladi" },
+    { id:"race", title:"Bilim Poygasi", emoji:"🏁", desc:"Jamoalar savolga to'g'ri javob berib poygada oldinga siljiydi" }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -1562,7 +1596,7 @@ function renderGame(){
     <div id="editor-root"></div>`);
   refreshGame();
 }
-const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline };
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace };
 function refreshGame(){
   const root = document.getElementById('game-root'); if(!root) return;
   GAME_RENDER[state.game](root, state.subject);
@@ -1815,6 +1849,129 @@ function pickEvent(subjectId, i){
   if(+TL.items[i].year === min){ TL.placed.push(i); award(100); drawTimeline(subjectId); }
   else { TL.mistakes++; award(0); drawTimeline(subjectId, t('tl_wrong')); }
 }
+/* ================= HANGMAN (So'zni top) — "Juftlikni top" ma'lumotlaridan foydalanadi ================= */
+let HM = null;
+const HM_MAX_WRONG = 6;
+const HM_ALPHA = "ABCDEFGHIJKLMNOPQRSTUVWXYZ'".split('');
+const hmClean = term => String(term).toUpperCase();
+function renderHangman(root, subjectId){
+  const pairs = getGameData(subjectId,'memory');
+  if(!pairs || pairs.length===0){ root.innerHTML = emptyState(); return; }
+  HM = { pool: pairs.slice().sort(()=>Math.random()-0.5), idx:0, guessed:new Set(), wrong:0, state:'play', awarded:false };
+  drawHangman(subjectId);
+}
+function hmFig(wrong){
+  const parts = [
+    '<circle cx="60" cy="38" r="12"/>',
+    '<line x1="60" y1="50" x2="60" y2="85"/>',
+    '<line x1="60" y1="60" x2="40" y2="78"/>',
+    '<line x1="60" y1="60" x2="80" y2="78"/>',
+    '<line x1="60" y1="85" x2="42" y2="110"/>',
+    '<line x1="60" y1="85" x2="78" y2="110"/>'
+  ];
+  return `<svg viewBox="0 0 140 130" class="hm-fig" aria-hidden="true">
+    <line x1="10" y1="120" x2="90" y2="120"/><line x1="30" y1="120" x2="30" y2="10"/><line x1="30" y1="10" x2="60" y2="10"/><line x1="60" y1="10" x2="60" y2="26"/>
+    ${parts.slice(0,wrong).join('')}
+  </svg>`;
+}
+function drawHangman(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !HM) return;
+  const pair = HM.pool[HM.idx % HM.pool.length];
+  const word = hmClean(pair.term);
+  const letterChars = [...word].filter(ch=>/[A-Z']/.test(ch));
+  const lost = HM.wrong >= HM_MAX_WRONG;
+  const won = !lost && letterChars.every(ch=>HM.guessed.has(ch));
+  HM.state = lost ? 'lost' : won ? 'won' : 'play';
+  if(HM.state!=='play' && !HM.awarded){ HM.awarded = true; award(HM.state==='won' ? 100 : 0); }
+  const boxes = [...word].map(ch=>{
+    if(ch===' ') return `<span class="hm-sp"></span>`;
+    const show = HM.state!=='play' || HM.guessed.has(ch);
+    return `<span class="hm-box">${show?esc(ch):''}</span>`;
+  }).join('');
+  root.innerHTML = `
+    <div class="hangman-wrap">
+      ${hmFig(HM.wrong)}
+      <div class="hm-hint">${esc(pair.def||'')}</div>
+      <div class="hm-word">${boxes}</div>
+      ${HM.state==='play'
+        ? `<div class="hm-kb">${HM_ALPHA.map(ch=>`<button type="button" class="hm-key${HM.guessed.has(ch)?' used':''}" data-ch="${ch}" ${HM.guessed.has(ch)?'disabled':''} onclick="hmGuess('${subjectId}',this.dataset.ch)">${ch}</button>`).join('')}</div>`
+        : `<div style="text-align:center">
+            <div class="feedback ${HM.state==='won'?'ok':'bad'}">${HM.state==='won' ? t('ok') : t('hm_lost', word)}</div>
+            <button type="button" class="btn" style="margin-top:14px" onclick="hmNext('${subjectId}')">${t('next_word')}</button>
+          </div>`}
+    </div>`;
+}
+function hmGuess(subjectId, ch){
+  if(!HM || HM.state!=='play' || HM.guessed.has(ch)) return;
+  HM.guessed.add(ch);
+  const pair = HM.pool[HM.idx % HM.pool.length];
+  if(!hmClean(pair.term).includes(ch)) HM.wrong++;
+  drawHangman(subjectId);
+}
+function hmNext(subjectId){
+  if(!HM) return;
+  HM.idx++; HM.guessed = new Set(); HM.wrong = 0; HM.awarded = false;
+  drawHangman(subjectId);
+}
+/* ================= RACE (Bilim poygasi) — "To'g'ri/Noto'g'ri" ma'lumotlaridan foydalanadi ================= */
+let RACE = null;
+const RACE_LEN = 8;
+let raceTimer = null;
+function renderRace(root, subjectId){
+  clearTimeout(raceTimer);
+  if(!TEAMS || TEAMS.list.length<2){
+    root.innerHTML = `<div class="empty"><h3>${t('race_need_teams')}</h3><p>${t('race_need_teams_sub')}</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:14px">
+        <button type="button" class="btn" onclick="setTeams(2);refreshGame()">2 ${t('teams')}</button>
+        <button type="button" class="btn ghost" onclick="setTeams(3);refreshGame()">3 ${t('teams')}</button>
+      </div></div>`;
+    return;
+  }
+  const qs = getGameData(subjectId,'tfrush');
+  if(!qs || qs.length===0){ root.innerHTML = emptyState(); return; }
+  RACE = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, positions: Array(TEAMS.list.length).fill(0), winner:null, busy:false };
+  drawRace(subjectId);
+}
+function raceTrack(){
+  return `<div class="race-track">${TEAMS.list.map((_,i)=>`
+    <div class="race-lane">
+      <span class="race-label ${i===TEAMS.turn && RACE.winner==null ? 'on':''}">${t('team_n',i+1)}</span>
+      <div class="race-road"><span class="race-runner" style="left:${Math.min(RACE.positions[i],RACE_LEN)/RACE_LEN*100}%">🏃</span></div>
+    </div>`).join('')}</div>`;
+}
+function drawRace(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !RACE) return;
+  if(RACE.winner!=null){
+    root.innerHTML = `${raceTrack()}<div style="text-align:center;margin-top:18px"><div class="scoreboard">${t('race_win', RACE.winner+1)}</div>
+      <button type="button" class="btn" onclick="renderRace(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  if(RACE.idx >= RACE.qs.length) RACE.idx = 0;
+  const q = RACE.qs[RACE.idx];
+  RACE.busy = false;
+  root.innerHTML = `${raceTrack()}
+    <div class="scoreboard" style="text-align:center;margin-top:12px">${t('race_turn', TEAMS.turn+1)}</div>
+    ${qImg(q)}<div class="tf-question">${esc(q.q)}</div>
+    <div class="tf-btns">
+      <button type="button" class="tf-btn tf-true" onclick="answerRace('${subjectId}',true)">${t('t_true')}</button>
+      <button type="button" class="tf-btn tf-false" onclick="answerRace('${subjectId}',false)">${t('t_false')}</button>
+    </div>
+    <div class="feedback" id="race-feedback" aria-live="polite"></div>`;
+}
+function answerRace(subjectId, choice){
+  if(!RACE || RACE.busy || !TEAMS) return;
+  RACE.busy = true;
+  const q = RACE.qs[RACE.idx], correct = choice===q.a, turn = TEAMS.turn;
+  const fb = document.getElementById('race-feedback');
+  if(fb){
+    fb.textContent = correct ? t('ok') : t('bad', q.a ? t('t_true') : t('t_false'));
+    fb.className = 'feedback ' + (correct?'ok':'bad');
+  }
+  if(correct){ RACE.positions[turn]++; if(RACE.positions[turn] >= RACE_LEN) RACE.winner = turn; }
+  award(correct ? 100 : 0);
+  RACE.idx++;
+  raceTimer = setTimeout(()=>drawRace(subjectId), 1100);
+}
 /* ================= SAVOL MUHARRIRI ================= */
 const val = id => document.getElementById(id).value.trim();
 const put = (id, v) => { document.getElementById(id).value = v == null ? '' : v; };
@@ -1856,6 +2013,7 @@ function pickTF(btn, v){
 function drawEditor(){
   const box = document.getElementById('editor-root'); if(!box) return;
   const f = FORMS[state.game];
+  if(!f){ box.innerHTML = `<p class="q-note">${t('editor_reuses')}</p>`; return; }
   TF_NEW = true; ED_CUR = null; ED_LIST = ownList(state.subject, state.game);
   box.innerHTML = `<form class="panel q-form" id="q-form" onsubmit="submitQuestion();return false"><h4 id="q-title">${t(f.title)}</h4>${f.html()}
       <div class="q-btns"><button class="btn" type="submit">${t('save')}</button><button type="button" class="btn ghost" id="q-cancel" onclick="drawEditor()" hidden>${t('cancel')}</button></div>
