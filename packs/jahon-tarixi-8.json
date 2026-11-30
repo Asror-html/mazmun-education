@@ -1,0 +1,63 @@
+{
+ "id": "jahon-tarixi-8",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi (XIII-XV asrlar)",
+ "quizbattle": {
+  "categories": ["Yevropa", "Usmonlilar", "Amerika xalqlari", "Buyuk shaxslar"],
+  "points": [100, 200, 300],
+  "cells": {
+   "Yevropa-100": {"q": "Angliyada 1215-yilda qabul qilingan, qirol hokimiyatini cheklovchi hujjat qanday nomlanadi?", "a": "Erkinlikning buyuk xartiyasi (Magna Carta)"},
+   "Yevropa-200": {"q": "Vizantiya imperiyasining poytaxti bo'lgan shahar qaysi?", "a": "Konstantinopol"},
+   "Yevropa-300": {"q": "Yevropada ilm-fan va san'atning uyg'onish davri qanday ataladi?", "a": "Renessans (Uyg'onish davri)"},
+   "Usmonlilar-100": {"q": "Usmonli davlatiga asos solgan sulola nomi nimadan kelib chiqqan?", "a": "Usmon Gʻoziy ismidan"},
+   "Usmonlilar-200": {"q": "Usmonlilar Vizantiya poytaxtini qachon egalladilar?", "a": "1453-yilda"},
+   "Usmonlilar-300": {"q": "Konstantinopolni qaysi usmonli sultoni egallagan?", "a": "Sulton Mehmed II (Fotih)"},
+   "Amerika xalqlari-100": {"q": "O'rta Amerikada rivojlangan, piramidalar qurgan qadimiy xalq qaysi?", "a": "Mayyalar"},
+   "Amerika xalqlari-200": {"q": "Meksika vodiysida qudratli davlat qurgan xalq qaysi?", "a": "Atsteklar"},
+   "Amerika xalqlari-300": {"q": "Atsteklar poytaxti qaysi shahar edi?", "a": "Tenochtitlan"},
+   "Buyuk shaxslar-100": {"q": "Movarounnahr va Xurosonni birlashtirgan, jahon tarixiga ta'sir ko'rsatgan sarkarda kim?", "a": "Amir Temur"},
+   "Buyuk shaxslar-200": {"q": "Misrda Mamluklar davlatiga qaysi yili asos solingan?", "a": "1250-yilda"},
+   "Buyuk shaxslar-300": {"q": "XIV-XV asrlarda Xitoyda qaysi sulola hukmronlik qilgan?", "a": "Min sulolasi"}
+  }
+ },
+ "wheel": [
+  {"q": "Magna Carta hujjati qaysi davlatda qabul qilingan?", "a": "Angliyada"},
+  {"q": "Vizantiya imperiyasi qachon qulagan?", "a": "1453-yilda"},
+  {"q": "Atsteklar qachon mustaqillikka erishib, kuchli davlatga aylangan?", "a": "1429-yilda"},
+  {"q": "Mayyalar poytaxti Mayyapan shahriga qachon asos solingan?", "a": "1263-yilda"},
+  {"q": "Amir Temur davlatining poytaxti qayerda bo'lgan?", "a": "Samarqandda"},
+  {"q": "Renessans davri birinchi bo'lib qaysi mamlakatda boshlangan?", "a": "Italiyada"},
+  {"q": "XIII-XV asrlarda Buyuk Ipak yo'li qaysi qit'alarni bog'lagan?", "a": "Osiyo va Yevropani"},
+  {"q": "Usmonlilar davlati qaysi qit'ada joylashgan edi?", "a": "Osiyo va Yevropa chegarasida (Kichik Osiyoda)"}
+ ],
+ "memory": [
+  {"term": "Magna Carta", "def": "1215-yilda Angliyada qirol hokimiyatini cheklagan hujjat"},
+  {"term": "Konstantinopol", "def": "Vizantiyaning poytaxti, 1453-yilda usmonlilar tomonidan egallangan"},
+  {"term": "Renessans", "def": "Yevropada ilm-fan va san'atning Uyg'onish davri"},
+  {"term": "Mehmed II (Fotih)", "def": "Konstantinopolni egallagan usmonli sultoni"},
+  {"term": "Atsteklar", "def": "Meksika vodiysida kuchli davlat qurgan qadimiy xalq"},
+  {"term": "Mayyalar", "def": "O'rta Amerikada piramidalar qurgan qadimiy xalq"},
+  {"term": "Amir Temur", "def": "Movarounnahrni birlashtirgan, jahon tarixiga ta'sir ko'rsatgan sarkarda"},
+  {"term": "Mamluklar", "def": "1250-yilda Misrda hokimiyatni egallagan harbiy sulola"}
+ ],
+ "tfrush": [
+  {"q": "Magna Carta 1215-yilda Angliyada qabul qilingan", "a": true},
+  {"q": "Vizantiya imperiyasi 1453-yilda qulagan", "a": true},
+  {"q": "Atsteklar Yevropada yashagan xalq bo'lgan", "a": false},
+  {"q": "Mayyalar O'rta Amerikada rivojlangan qadimiy xalq", "a": true},
+  {"q": "Amir Temur Yevropa hukmdori bo'lgan", "a": false},
+  {"q": "Konstantinopolni Sulton Mehmed II egallagan", "a": true},
+  {"q": "Renessans davri faqat musiqa bilan bog'liq bo'lgan", "a": false},
+  {"q": "Mamluklar davlati Misrda 1250-yilda tashkil topgan", "a": true},
+  {"q": "Atsteklar poytaxti Tenochtitlan bo'lgan", "a": true},
+  {"q": "XIII-XV asrlarda jahon xalqlari o'rtasida savdo aloqalari bo'lmagan", "a": false}
+ ],
+ "timeline": [
+  {"year": 1215, "event": "Angliyada Erkinlikning buyuk xartiyasi (Magna Carta) qabul qilindi"},
+  {"year": 1250, "event": "Misrda Mamluklar davlatiga asos solindi"},
+  {"year": 1263, "event": "Mayyalar poytaxti Mayyapan shahriga asos solindi"},
+  {"year": 1370, "event": "Amir Temur Movarounnahr hukmdori bo'ldi"},
+  {"year": 1429, "event": "Atsteklar mustaqillikka erishib, qudratli davlatga aylandi"},
+  {"year": 1453, "event": "Vizantiya imperiyasi qulab, Usmonlilar Konstantinopolni egalladi"}
+ ]
+}

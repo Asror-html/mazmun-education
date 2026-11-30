@@ -1,0 +1,63 @@
+{
+ "id": "jahon-tarixi-9",
+ "subject": "tarix",
+ "title": "9-sinf · Jahon tarixi (Yangi davr)",
+ "quizbattle": {
+  "categories": ["Buyuk kashfiyotlar", "Yevropa inqiloblari", "Amerika", "Mustamlakachilik"],
+  "points": [100, 200, 300],
+  "cells": {
+   "Buyuk kashfiyotlar-100": {"q": "Amerika qit'asini kashf etgan dengizchi kim?", "a": "Xristofor Kolumb"},
+   "Buyuk kashfiyotlar-200": {"q": "Kolumb Amerikaga qaysi yili yetib bordi?", "a": "1492-yilda"},
+   "Buyuk kashfiyotlar-300": {"q": "Dunyo bo'ylab birinchi sayohatni amalga oshirgan dengizchi kim?", "a": "Fernand Magellan"},
+   "Yevropa inqiloblari-100": {"q": "\"Davlat - bu men!\" iborasi qaysi mamlakat monarxiyasiga tegishli?", "a": "Fransiyaga (Lyudovik XIV)"},
+   "Yevropa inqiloblari-200": {"q": "Fransiya burjua inqilobi qachon boshlangan?", "a": "1789-yilda"},
+   "Yevropa inqiloblari-300": {"q": "Angliyada qirol hokimiyati qaysi davrda sezilarli kuchaygan?", "a": "Absolyutizm davrida (XVI-XVII asrlar)"},
+   "Amerika-100": {"q": "AQSH mustaqilligi qachon e'lon qilingan?", "a": "1776-yilda"},
+   "Amerika-200": {"q": "Shimoliy Amerikadagi yangi davlat qaysi asrda vujudga keldi?", "a": "XVIII asrda"},
+   "Amerika-300": {"q": "Lotin Amerikasi qaysi davlatlar tomonidan mustamlaka qilingan edi?", "a": "Ispaniya va Portugaliya"},
+   "Mustamlakachilik-100": {"q": "Hindiston qaysi davlatning mustamlakasiga aylangan?", "a": "Buyuk Britaniyaning"},
+   "Mustamlakachilik-200": {"q": "Afrikada mustamlakachilik bilan bog'liq eng og'ir savdo turi qanday atalgan?", "a": "Qul savdosi"},
+   "Mustamlakachilik-300": {"q": "XIX asrda Xitoyda ichki beqarorlikka olib kelgan yirik qo'zg'olon nima deb ataladi?", "a": "Tayping qo'zg'oloni"}
+  }
+ },
+ "wheel": [
+  {"q": "Buyuk geografik kashfiyotlar davri qaysi asrda boshlangan?", "a": "XV asr oxirida"},
+  {"q": "Angliyada sanoat inqilobi qaysi sohada ayniqsa kuchli rivojlangan?", "a": "To'qimachilik va mashinasozlikda"},
+  {"q": "Fransiya burjua inqilobi natijasida qanday boshqaruv tizimi barpo etilgan?", "a": "Respublika (monarxiya tugatilgan)"},
+  {"q": "AQSH mustaqillik urushida kim g'alaba qozondi?", "a": "Amerika mustamlakachilari (Angliyadan mustaqillikka erishdilar)"},
+  {"q": "Boburiylar imperiyasi qaysi mamlakatda tashkil topgan?", "a": "Hindistonda"},
+  {"q": "Usmoniylar imperiyasi XIX asrda qanday holatga tushgan?", "a": "Inqiroz va islohotlar davriga"},
+  {"q": "Yaponiya XIX asrda qanday yo'l tutib mustaqilligini saqlab qoldi?", "a": "Ma'rifatli boshqaruv va zudlik bilan modernizatsiya orqali"},
+  {"q": "G'arbiy Yevropa davlatlari Afrikada nima bilan shug'ullangan?", "a": "Mustamlakachilik va qul savdosi"}
+ ],
+ "memory": [
+  {"term": "Xristofor Kolumb", "def": "Amerika qit'asini kashf etgan dengizchi"},
+  {"term": "Lyudovik XIV", "def": "\"Davlat - bu men!\" degan Fransiya qiroli"},
+  {"term": "Fransiya inqilobi", "def": "1789-yilda boshlangan, monarxiyani ag'dargan voqea"},
+  {"term": "AQSH mustaqilligi", "def": "1776-yilda e'lon qilingan mustaqillik"},
+  {"term": "Sanoat inqilobi", "def": "Angliyada boshlangan, mashinalashtirish jarayoni"},
+  {"term": "Boburiylar", "def": "Hindistonda Zahiriddin Muhammad Bobur asos solgan imperiya"},
+  {"term": "Qul savdosi", "def": "Afrikada mustamlakachilik davridagi og'ir savdo turi"},
+  {"term": "Tayping qo'zg'oloni", "def": "XIX asr Xitoyidagi yirik ichki qo'zg'olon"}
+ ],
+ "tfrush": [
+  {"q": "Xristofor Kolumb 1492-yilda Amerikaga yetib borgan", "a": true},
+  {"q": "Fransiya burjua inqilobi 1789-yilda boshlangan", "a": true},
+  {"q": "AQSH mustaqilligi 1900-yilda e'lon qilingan", "a": false},
+  {"q": "Lyudovik XIV Angliya qiroli bo'lgan", "a": false},
+  {"q": "Boburiylar imperiyasi Hindistonda tashkil topgan", "a": true},
+  {"q": "Sanoat inqilobi birinchi bo'lib Angliyada boshlangan", "a": true},
+  {"q": "Afrikada mustamlakachilik davrida qul savdosi rivojlangan", "a": true},
+  {"q": "Yaponiya XIX asrda hech qanday isloh qilmagan", "a": false},
+  {"q": "Magellan dunyo bo'ylab birinchi sayohatni amalga oshirgan", "a": true},
+  {"q": "Usmoniylar imperiyasi XIX asrda eng kuchli davrini boshidan kechirgan", "a": false}
+ ],
+ "timeline": [
+  {"year": 1492, "event": "Xristofor Kolumb Amerika qit'asini kashf etdi"},
+  {"year": 1526, "event": "Boburiylar imperiyasi Hindistonda tashkil topdi"},
+  {"year": 1689, "event": "Angliyada \"Huquqlar to'g'risidagi bill\" qabul qilindi"},
+  {"year": 1776, "event": "AQSH mustaqilligi e'lon qilindi"},
+  {"year": 1789, "event": "Fransiya burjua inqilobi boshlandi"},
+  {"year": 1853, "event": "Yaponiyada ma'rifatli boshqaruv davri (Meydzi) yaqinlashib, modernizatsiya boshlandi"}
+ ]
+}

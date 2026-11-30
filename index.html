@@ -716,7 +716,11 @@ const isApproved = () => !currentProfile || currentProfile.role === 'admin' || c
 const PACKS = [
   { id:'tarix-5', subject:'tarix', title:"5-sinf · Tarixdan hikoyalar" },
   { id:'tarix-6', subject:'tarix', title:"6-sinf · Qadimgi dunyo tarixi" },
-  { id:'tarix-7', subject:'tarix', title:"7-sinf · O'zbekiston tarixi (IV–XVI asrlar)" }
+  { id:'tarix-7', subject:'tarix', title:"7-sinf · O'zbekiston tarixi (IV–XVI asrlar)" },
+  { id:'tarix-8', subject:'tarix', title:"8-sinf · O'zbekiston tarixi (XIII-XV asrlar)" },
+  { id:'tarix-9', subject:'tarix', title:"9-sinf · O'zbekiston tarixi (XVI-XIX asrlar)" },
+  { id:'jahon-tarixi-8', subject:'tarix', title:"8-sinf · Jahon tarixi (XIII-XV asrlar)" },
+  { id:'jahon-tarixi-9', subject:'tarix', title:"9-sinf · Jahon tarixi (Yangi davr)" }
 ];
 const PACK_CACHE = {};
 const normT = x => String(x||'').toLowerCase().replace(/\s+/g,' ').trim();

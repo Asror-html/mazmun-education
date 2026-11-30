@@ -1,0 +1,63 @@
+{
+ "id": "tarix-8",
+ "subject": "tarix",
+ "title": "8-sinf · O'zbekiston tarixi (XIII-XV asrlar)",
+ "quizbattle": {
+  "categories": ["Xorazmshohlar", "Mo'g'ul istilosi", "Amir Temur", "Temuriylar"],
+  "points": [100, 200, 300],
+  "cells": {
+   "Xorazmshohlar-100": {"q": "XIII asr boshida Xorazmshohlar davlatining hukmdori kim edi?", "a": "Sulton Muhammad Xorazmshoh"},
+   "Xorazmshohlar-200": {"q": "Xorazmshohlar davlatining poytaxti sifatida qaysi shahar e'lon qilingan edi?", "a": "Samarqand"},
+   "Xorazmshohlar-300": {"q": "Sulton Muhammad Xorazmshohning onasi, davlat ishlarida katta mavqega ega bo'lgan ayol kim edi?", "a": "Turkon Xotun"},
+   "Mo'g'ul istilosi-100": {"q": "Mo'g'ullar davlatining asoschisi kim?", "a": "Chingizxon (Temuchin)"},
+   "Mo'g'ul istilosi-200": {"q": "Mo'g'ullarning Xorazmga bostirib kirishiga sabab bo'lgan voqea qaysi shaharda yuz bergan?", "a": "O'tror voqeasi (savdo karvonining qirilishi)"},
+   "Mo'g'ul istilosi-300": {"q": "Mo'g'ullarga qarshi eng jasur kurash olib borgan, Xorazmshohning o'g'li kim edi?", "a": "Jaloliddin Manguberdi"},
+   "Amir Temur-100": {"q": "Amir Temur qaysi yilda Movarounnahr hukmdori bo'ldi?", "a": "1370-yil"},
+   "Amir Temur-200": {"q": "Amir Temur davlatining poytaxti qaysi shahar edi?", "a": "Samarqand"},
+   "Amir Temur-300": {"q": "Amir Temur sulolasi qanday nom bilan tarixga kirgan?", "a": "Temuriylar"},
+   "Temuriylar-100": {"q": "Buyuk olim va hukmdor, Samarqandda rasadxona qurdirgan temuriy kim?", "a": "Mirzo Ulug'bek"},
+   "Temuriylar-200": {"q": "O'zbek va jahon adabiyotining buyuk namoyandasi, temuriylar davrida yashagan shoir kim?", "a": "Alisher Navoiy"},
+   "Temuriylar-300": {"q": "Temuriylar davridagi madaniy yuksalish tarixda qanday nom bilan ataladi?", "a": "Temuriylar Renessansi (Ikkinchi Renessans)"}
+  }
+ },
+ "wheel": [
+  {"q": "Chingizxon o'z davlatini qanday nom bilan atagan?", "a": "Yeke mo'ng'ol ulus (Buyuk mo'g'ul ulusi)"},
+  {"q": "O'tror voqeasida mo'g'ul savdo karvoni kim tomonidan qirib tashlangan?", "a": "O'tror hokimi Inolchiq (G'oyirxon) buyrug'i bilan"},
+  {"q": "Jaloliddin Manguberdi mo'g'ullarga qarshi qaysi daryo bo'yida mashhur jangda g'alaba qozongan?", "a": "Parvon jangida (1221-yil)"},
+  {"q": "Amir Temur tug'ilgan qishloq qayerda joylashgan?", "a": "Kesh (hozirgi Shahrisabz) yaqinida, Xo'ja Ilg'or qishlog'ida"},
+  {"q": "Amir Temur qancha yurt va mamlakatlarni o'z ichiga olgan ulkan davlat tuzgan?", "a": "Movarounnahr, Xuroson va ko'plab qo'shni hududlarni"},
+  {"q": "Mirzo Ulug'bek qaysi fan sohasida eng mashhur bo'lgan?", "a": "Astronomiya (yulduzlar jadvali - Ziji Ko'ragoniy)"},
+  {"q": "Sulton Husayn Mirzo davrida qaysi shahar ilm-fan va madaniyat markaziga aylangan?", "a": "Hirot"},
+  {"q": "Vizantiya imperiyasi qaysi yili qulagan?", "a": "1453-yil (Usmonlilar tomonidan)"}
+ ],
+ "memory": [
+  {"term": "Chingizxon", "def": "Mo'g'ul davlatining asoschisi va birinchi xoni"},
+  {"term": "Jaloliddin Manguberdi", "def": "Mo'g'ullarga qarshi jasorat bilan kurashgan Xorazmshoh o'g'li"},
+  {"term": "Amir Temur", "def": "Movarounnahrni birlashtirgan buyuk sarkarda va davlat arbobi"},
+  {"term": "Mirzo Ulug'bek", "def": "Samarqandda rasadxona qurdirgan olim-hukmdor"},
+  {"term": "Alisher Navoiy", "def": "Hirotda ijod qilgan buyuk o'zbek shoiri va mutafakkiri"},
+  {"term": "Ziji Ko'ragoniy", "def": "Ulug'bek tomonidan tuzilgan yulduzlar jadvali"},
+  {"term": "Temuriylar Renessansi", "def": "Temuriylar davridagi ilm-fan va madaniyat yuksalishi"},
+  {"term": "O'tror voqeasi", "def": "Mo'g'ul-Xorazm urushiga sabab bo'lgan savdo karvoni voqeasi"}
+ ],
+ "tfrush": [
+  {"q": "Chingizxon mo'g'ul qabilalarini 1206-yilda birlashtirgan", "a": true},
+  {"q": "Amir Temur 1370-yilda Movarounnahr hukmdori bo'lgan", "a": true},
+  {"q": "Jaloliddin Manguberdi mo'g'ullarga qarshi kurashmagan", "a": false},
+  {"q": "Mirzo Ulug'bek faqat harbiy ishlar bilan shug'ullangan", "a": false},
+  {"q": "Samarqand Amir Temur davlatining poytaxti bo'lgan", "a": true},
+  {"q": "Alisher Navoiy temuriylar davrida yashagan", "a": true},
+  {"q": "Vizantiya imperiyasi 1453-yilda qulagan", "a": true},
+  {"q": "Turkon Xotun Sulton Muhammad Xorazmshohning onasi bo'lgan", "a": true},
+  {"q": "Amir Temur davlati faqat Movarounnahr hududida bo'lgan, boshqa yerlarga yurish qilmagan", "a": false},
+  {"q": "Hirot Sulton Husayn Mirzo davrida madaniyat markaziga aylangan", "a": true}
+ ],
+ "timeline": [
+  {"year": 1206, "event": "Chingizxon mo'g'ul qabilalarini birlashtirib xon deb e'lon qilindi"},
+  {"year": 1219, "event": "Mo'g'ullarning Movarounnahrga bostirib kirishi boshlandi"},
+  {"year": 1221, "event": "Jaloliddin Manguberdi Parvon jangida g'alaba qozondi"},
+  {"year": 1370, "event": "Amir Temur Movarounnahr hukmdori bo'ldi"},
+  {"year": 1449, "event": "Mirzo Ulug'bek vafot etdi"},
+  {"year": 1453, "event": "Vizantiya imperiyasi qulab, Usmonlilar Konstantinopolni egalladi"}
+ ]
+}

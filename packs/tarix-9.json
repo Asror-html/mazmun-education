@@ -1,0 +1,63 @@
+{
+ "id": "tarix-9",
+ "subject": "tarix",
+ "title": "9-sinf · O'zbekiston tarixi (XVI-XIX asrlar)",
+ "quizbattle": {
+  "categories": ["Shayboniylar", "Ashtarxoniylar", "Xiva xonligi", "Qo'qon xonligi"],
+  "points": [100, 200, 300],
+  "cells": {
+   "Shayboniylar-100": {"q": "Movarounnahrda Shayboniylar hukmronligini o'rnatgan xon kim?", "a": "Muhammad Shayboniyxon"},
+   "Shayboniylar-200": {"q": "Shayboniylar davrida davlatning asosiy poytaxti qaysi shahar bo'lgan?", "a": "Buxoro"},
+   "Shayboniylar-300": {"q": "XVI asr boshida Shayboniyxonga qarshi kurashgan temuriy shahzoda kim edi?", "a": "Zahiriddin Muhammad Bobur"},
+   "Ashtarxoniylar-100": {"q": "Ashtarxoniylar sulolasi qaysi davlat o'rnida hokimiyatga kelgan?", "a": "Shayboniylar davlati o'rnida (Buxoro xonligida)"},
+   "Ashtarxoniylar-200": {"q": "Ashtarxoniylardan so'ng Buxoroda hokimiyatga kelgan sulola qanday nomlangan?", "a": "Mang'itlar sulolasi"},
+   "Ashtarxoniylar-300": {"q": "Mang'itlar sulolasi davrida davlat qanday nom bilan atalgan?", "a": "Buxoro amirligi"},
+   "Xiva xonligi-100": {"q": "Xiva xonligini barpo etgan sulola qanday nomlangan?", "a": "Qo'ng'irotlar sulolasi"},
+   "Xiva xonligi-200": {"q": "Xiva xonligining poytaxti qaysi shahar bo'lgan?", "a": "Xiva"},
+   "Xiva xonligi-300": {"q": "XVI-XIX asrlarda Orolbo'yida yashagan, o'ziga xos turmush tarziga ega xalq qaysi?", "a": "Qoraqalpoqlar"},
+   "Qo'qon xonligi-100": {"q": "Qo'qon xonligi qaysi vodiyda tashkil topgan?", "a": "Farg'ona vodiysida"},
+   "Qo'qon xonligi-200": {"q": "Qo'qon xonligida ichki va tashqi savdoni tartibga soluvchi tizim nima deb atalgan?", "a": "Soliq tizimi"},
+   "Qo'qon xonligi-300": {"q": "XIX asrda Turkiston hududida nechta yirik xonlik mavjud edi?", "a": "Uchta (Buxoro, Xiva, Qo'qon)"}
+  }
+ },
+ "wheel": [
+  {"q": "Muhammad Shayboniyxon qaysi davlatni tugatib, Movarounnahrni egalladi?", "a": "Temuriylar davlatini"},
+  {"q": "Buxoro amirligida hukmronlik qilgan oxirgi mahalliy sulola qaysi?", "a": "Mang'itlar sulolasi"},
+  {"q": "Xiva xonligida Qo'ng'irotlar sulolasi qachon hokimiyat tepasiga kelgan?", "a": "XVIII asr oxiri - XIX asr boshlarida"},
+  {"q": "Qo'qon xonligi qachon mustaqil davlat sifatida shakllangan?", "a": "1709-yilda (Farg'ona vodiysida)"},
+  {"q": "XIX asrda O'zbek davlatlari o'rtasida qanday munosabatlar hukm surgan?", "a": "Ko'pincha ichki nizolar va urushlar"},
+  {"q": "Qoraqalpoqlar asosan qaysi hudud bo'ylab yashagan?", "a": "Amudaryoning quyi oqimi, Orol bo'yi"},
+  {"q": "Rossiya imperiyasi Turkiston xonliklarini qachon bosib ola boshladi?", "a": "XIX asrning ikkinchi yarmida"},
+  {"q": "Mang'itlar davrida Buxoroda ilm-fan va ta'lim qanday rivojlangan?", "a": "Madrasalar faoliyati davom etgan, lekin umumiy taraqqiyot sekinlashgan"}
+ ],
+ "memory": [
+  {"term": "Shayboniyxon", "def": "Movarounnahrda Shayboniylar sulolasiga asos solgan xon"},
+  {"term": "Ashtarxoniylar", "def": "Shayboniylardan keyin Buxoroda hukmronlik qilgan sulola"},
+  {"term": "Mang'itlar", "def": "Buxoro amirligida hukmronlik qilgan so'nggi mahalliy sulola"},
+  {"term": "Qo'ng'irotlar", "def": "Xiva xonligiga asos solgan sulola"},
+  {"term": "Qoraqalpoqlar", "def": "Orol bo'yida yashagan, o'ziga xos turmush tarziga ega xalq"},
+  {"term": "Qo'qon xonligi", "def": "Farg'ona vodiysida 1709-yilda tashkil topgan davlat"},
+  {"term": "Buxoro amirligi", "def": "Mang'itlar sulolasi davridagi davlatning nomi"},
+  {"term": "Uch xonlik", "def": "XIX asrda Turkistondagi Buxoro, Xiva va Qo'qon davlatlari"}
+ ],
+ "tfrush": [
+  {"q": "Shayboniyxon temuriylar davlatini tugatib, Movarounnahrni egallagan", "a": true},
+  {"q": "Buxoro amirligida hukmronlik qilgan oxirgi sulola Shayboniylar bo'lgan", "a": false},
+  {"q": "Xiva xonligiga Qo'ng'irotlar sulolasi asos solgan", "a": true},
+  {"q": "Qo'qon xonligi Xorazm vodiysida tashkil topgan", "a": false},
+  {"q": "Qoraqalpoqlar Farg'ona vodiysida yashagan", "a": false},
+  {"q": "XIX asrda Turkistonda uchta yirik xonlik mavjud bo'lgan", "a": true},
+  {"q": "Mang'itlar sulolasi Buxoro amirligida hukmronlik qilgan", "a": true},
+  {"q": "Rossiya imperiyasi XIX asrda Turkiston xonliklarini bosib ola boshlagan", "a": true},
+  {"q": "Ashtarxoniylar Shayboniylardan oldin hukmronlik qilgan", "a": false},
+  {"q": "Uch xonlik o'rtasida doimiy tinchlik va ittifoq bo'lgan", "a": false}
+ ],
+ "timeline": [
+  {"year": 1500, "event": "Shayboniyxon Movarounnahrni egallab, Shayboniylar davlatiga asos soldi"},
+  {"year": 1599, "event": "Ashtarxoniylar sulolasi Buxoroda hokimiyat tepasiga keldi"},
+  {"year": 1709, "event": "Qo'qon xonligi Farg'ona vodiysida mustaqil davlat sifatida shakllandi"},
+  {"year": 1753, "event": "Mang'itlar sulolasi Buxoro amirligida hokimiyatni egalladi"},
+  {"year": 1873, "event": "Xiva xonligi Rossiya imperiyasiga qaram bo'lib qoldi"},
+  {"year": 1876, "event": "Qo'qon xonligi Rossiya imperiyasi tomonidan tugatildi"}
+ ]
+}
