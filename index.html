@@ -363,6 +363,64 @@
   .q-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--glass-line);}
   .q-row span{flex:1;min-width:0;overflow-wrap:anywhere;}
   @media (max-width:560px){.q-row{flex-wrap:wrap;}.q-row span{flex-basis:100%;}}
+
+  /* ---------- Immersive scene: Ocean (pilot) ---------- */
+  .immerse{
+    position:relative; overflow:hidden; border-radius:28px; margin-bottom:28px;
+    height:min(78vh,620px); min-height:420px;
+    background:
+      radial-gradient(1200px 500px at 50% -10%, #1aa6c9 0%, transparent 60%),
+      linear-gradient(180deg,#073b57 0%,#042a44 35%,#021a2e 70%,#010e1c 100%);
+    isolation:isolate;
+  }
+  .immerse *{box-sizing:border-box;}
+  .immerse-layer{position:absolute; inset:0; pointer-events:none; will-change:transform;}
+  /* god-rays: two rotating conic beams of light filtering down through water */
+  .ocean-rays{
+    background:
+      conic-gradient(from -20deg at 30% -10%, rgba(255,255,255,.16) 0deg, transparent 18deg, transparent 340deg, rgba(255,255,255,.1) 360deg),
+      conic-gradient(from 25deg at 70% -15%, rgba(180,235,255,.14) 0deg, transparent 22deg, transparent 338deg, rgba(180,235,255,.08) 360deg);
+    mix-blend-mode:screen; animation:raySway 9s ease-in-out infinite alternate;
+    opacity:.8;
+  }
+  @keyframes raySway{ from{ transform:rotate(-2deg) translateX(-2%);} to{ transform:rotate(3deg) translateX(2%);} }
+  /* caustics shimmer: moving soft light blobs mimicking water-surface light patterns */
+  .ocean-caustics{
+    background:
+      radial-gradient(220px 90px at 15% 25%, rgba(255,255,255,.10), transparent 70%),
+      radial-gradient(260px 110px at 60% 15%, rgba(190,245,255,.10), transparent 70%),
+      radial-gradient(200px 90px at 85% 35%, rgba(255,255,255,.08), transparent 70%);
+    mix-blend-mode:screen; animation:causticsDrift 13s ease-in-out infinite alternate;
+  }
+  @keyframes causticsDrift{ from{ transform:translate(-3%,-2%) scale(1);} to{ transform:translate(3%,2%) scale(1.08);} }
+  .ocean-fish{ font-size:28px; position:absolute; filter:drop-shadow(0 4px 10px rgba(0,0,0,.4)); opacity:.85; transform:scaleX(-1); }
+  .ocean-fish.f1{ top:28%; animation:swim1 17s linear infinite; }
+  .ocean-fish.f2{ top:52%; font-size:20px; opacity:.6; animation:swim2 23s linear infinite; animation-delay:-6s; }
+  .ocean-fish.f3{ top:68%; font-size:34px; animation:swim1 27s linear infinite; animation-delay:-14s; }
+  @keyframes swim1{ from{ left:-10%; } to{ left:110%; } }
+  @keyframes swim2{ from{ left:-8%; transform:scaleX(1);} to{ left:108%; transform:scaleX(1);} }
+  .ocean-bubble{
+    position:absolute; bottom:-8%; border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, rgba(255,255,255,.85), rgba(255,255,255,.08) 70%);
+    animation-name:bubbleRise; animation-timing-function:ease-in; animation-iteration-count:infinite;
+  }
+  @keyframes bubbleRise{
+    0%{ transform:translate(0,0); opacity:0; }
+    8%{ opacity:.9; }
+    90%{ opacity:.5; }
+    100%{ transform:translate(var(--sway,18px),-760px); opacity:0; }
+  }
+  .immerse-content{
+    position:relative; z-index:3; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:28px; gap:14px; color:#eaf7ff;
+  }
+  .immerse-content h1{ margin:0; font-size:clamp(26px,4vw,42px); text-shadow:0 4px 24px rgba(0,30,50,.6); }
+  .immerse-content p{ margin:0; opacity:.85; font-size:16px; max-width:460px; }
+  .immerse-btns{ display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:6px; }
+  .immerse-vignette{ background:radial-gradient(120% 90% at 50% 50%, transparent 45%, rgba(0,10,20,.55) 100%); }
+  @media (prefers-reduced-motion:reduce){
+    .ocean-rays,.ocean-caustics,.ocean-fish,.ocean-bubble{animation:none !important;}
+  }
 </style>
 </head>
 <body>
@@ -422,7 +480,8 @@ const I18N = {
     dlg_ok:"Tushunarli", dlg_yes:"Ha, o'chirish", dlg_no:"Bekor qilish", dlg_notice:"Diqqat",
     pack_label:"Tayyor savollar to'plami", pack_none:"— Yo'q (umumiy savollar)", pack_badge:"Tayyor savollar",
     theme_dark:"Qorong'i mavzu", theme_light:"Yorug' mavzu", fullscreen:"Butun ekran", exit_fullscreen:"Oddiy ko'rinish",
-    save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til"
+    save:"Saqlash", saved:"Saqlandi", fill_all:"Iltimos, barcha maydonlarni to'ldiring", loading:"Yuklanmoqda...", error:"Xatolik: {0}", lang:"Til",
+    ocean_title:"Okean olamiga xush kelibsiz", ocean_sub:"Chuqurlikka sho'ng'ib, geografiyani his qiling", ocean_cta:"O'yinlarni boshlash", ocean_sound_on:"🔊 Tovushni yoqish", ocean_sound_off:"🔇 Tovushni o'chirish"
   },
   ru: {
     app:"Обучающие игры", school:"Международная школа «Мазмун»",
@@ -460,7 +519,8 @@ const I18N = {
     dlg_ok:"Понятно", dlg_yes:"Да, удалить", dlg_no:"Отмена", dlg_notice:"Внимание",
     pack_label:"Готовый набор вопросов", pack_none:"— Нет (общие вопросы)", pack_badge:"Готовые вопросы",
     theme_dark:"Тёмная тема", theme_light:"Светлая тема", fullscreen:"На весь экран", exit_fullscreen:"Обычный вид",
-    save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык"
+    save:"Сохранить", saved:"Сохранено", fill_all:"Пожалуйста, заполните все поля", loading:"Загрузка...", error:"Ошибка: {0}", lang:"Язык",
+    ocean_title:"Добро пожаловать в мир океана", ocean_sub:"Погрузитесь в глубину и почувствуйте географию", ocean_cta:"Начать игры", ocean_sound_on:"🔊 Включить звук", ocean_sound_off:"🔇 Выключить звук"
   },
   en: {
     app:"Learning Games", school:"Mazmun International School",
@@ -498,7 +558,8 @@ const I18N = {
     dlg_ok:"Got it", dlg_yes:"Yes, delete", dlg_no:"Cancel", dlg_notice:"Notice",
     pack_label:"Ready-made question set", pack_none:"— None (general questions)", pack_badge:"Ready questions",
     theme_dark:"Dark theme", theme_light:"Light theme", fullscreen:"Fullscreen", exit_fullscreen:"Exit fullscreen",
-    save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language"
+    save:"Save", saved:"Saved", fill_all:"Please fill in all fields", loading:"Loading...", error:"Error: {0}", lang:"Language",
+    ocean_title:"Welcome to the ocean world", ocean_sub:"Dive in and feel geography", ocean_cta:"Start the games", ocean_sound_on:"🔊 Turn on sound", ocean_sound_off:"🔇 Turn off sound"
   }
 };
 const LANGS = ['uz','ru','en'];
@@ -1400,14 +1461,86 @@ function renderGames(){
     ${state.section==='books'
       ? crumbs([`<button type="button" onclick="goAllBooks()">${t('nav_books')}</button>`, esc(state.book ? state.book.title : '')])
       : crumbs([`<button type="button" onclick="goHome()">${t('nav_home')}</button>`, `<button type="button" onclick="goSubject('${id}')">${esc(subjTitle(id))}</button>`, esc(state.book ? state.book.title : '')])}
+    ${id==='geografiya' ? immerseOcean() : ''}
     <div class="page-head"><h1>${t('pick_game')}</h1></div>
-    <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+    <section class="grid" id="games-grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
       ${gamesFor(id).map(g=>{ return `
         <button type="button" class="card" onclick="goGame('${g.id}')">
           ${gem(g.id,72)}
           <span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span>
         </button>`; }).join('')}
     </section>`);
+  if(id==='geografiya') initImmerseOcean();
+}
+
+/* =========================================================
+   IMMERSIVE SCENE — Okean (pilot). Parallax qatlamlar + pufakchalar +
+   baliqlar + to'lqin shovqini (Web Audio API, tashqi fayl kerak emas).
+   ========================================================= */
+function immerseOcean(){
+  const bubbles = Array.from({length:16}, (_,i)=>{
+    const left = Math.round(Math.random()*96)+2, size = Math.round(6+Math.random()*16);
+    const dur = (7+Math.random()*9).toFixed(1), delay = (-Math.random()*16).toFixed(1), sway = Math.round(-30+Math.random()*60);
+    return `<span class="ocean-bubble" style="left:${left}%;width:${size}px;height:${size}px;--sway:${sway}px;animation-duration:${dur}s;animation-delay:${delay}s"></span>`;
+  }).join('');
+  return `
+  <div class="immerse" id="ocean-scene">
+    <div class="immerse-layer ocean-rays" data-depth="6"></div>
+    <div class="immerse-layer ocean-caustics" data-depth="10"></div>
+    <div class="immerse-layer" data-depth="22" aria-hidden="true">${bubbles}</div>
+    <div class="immerse-layer" data-depth="34" aria-hidden="true">
+      <span class="ocean-fish f1">🐟</span>
+      <span class="ocean-fish f2">🐠</span>
+      <span class="ocean-fish f3">🐡</span>
+    </div>
+    <div class="immerse-layer immerse-vignette"></div>
+    <div class="immerse-content">
+      <h1>🌊 ${t('ocean_title')}</h1>
+      <p>${t('ocean_sub')}</p>
+      <div class="immerse-btns">
+        <button type="button" class="btn" onclick="document.getElementById('games-grid').scrollIntoView({behavior:'smooth',block:'start'})">${t('ocean_cta')} ↓</button>
+        <button type="button" class="btn ghost" id="ocean-sound-btn" onclick="toggleOceanSound()">${t('ocean_sound_on')}</button>
+      </div>
+    </div>
+  </div>`;
+}
+function initImmerseOcean(){
+  const scene = document.getElementById('ocean-scene');
+  if(!scene) return;
+  const onMove = e=>{
+    const r = scene.getBoundingClientRect();
+    const x = ((e.clientX - r.left)/r.width - .5), y = ((e.clientY - r.top)/r.height - .5);
+    scene.querySelectorAll('[data-depth]').forEach(el=>{
+      const d = +el.dataset.depth;
+      el.style.transform = `translate(${(-x*d).toFixed(1)}px, ${(-y*d).toFixed(1)}px)`;
+    });
+  };
+  scene.addEventListener('mousemove', onMove);
+  scene.addEventListener('mouseleave', ()=>{
+    scene.querySelectorAll('[data-depth]').forEach(el=> el.style.transform = '');
+  });
+}
+/* Web Audio API orqali to'lqin shovqini — tashqi audio fayl talab qilinmaydi */
+let OCEAN_AUDIO = null;
+function toggleOceanSound(){
+  const btn = document.getElementById('ocean-sound-btn');
+  if(OCEAN_AUDIO){ OCEAN_AUDIO.stop(); OCEAN_AUDIO = null; if(btn) btn.textContent = t('ocean_sound_on'); return; }
+  try{
+    const ctx = new (window.AudioContext||window.webkitAudioContext)();
+    const bufSize = ctx.sampleRate * 4, buf = ctx.createBuffer(1, bufSize, ctx.sampleRate), data = buf.getChannelData(0);
+    let last = 0;
+    for(let i=0;i<bufSize;i++){ const white = Math.random()*2-1; last = (last + 0.02*white)/1.02; data[i] = last*3.2; }
+    const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+    const filter = ctx.createBiquadFilter(); filter.type='lowpass'; filter.frequency.value=500;
+    const gain = ctx.createGain(); gain.gain.value = .05;
+    const lfo = ctx.createOscillator(); lfo.frequency.value = .12;
+    const lfoGain = ctx.createGain(); lfoGain.gain.value = .035;
+    lfo.connect(lfoGain); lfoGain.connect(gain.gain);
+    src.connect(filter); filter.connect(gain); gain.connect(ctx.destination);
+    src.start(); lfo.start();
+    OCEAN_AUDIO = { stop(){ src.stop(); lfo.stop(); ctx.close(); } };
+    if(btn) btn.textContent = t('ocean_sound_off');
+  }catch(e){ /* Web Audio mavjud emas — jim o'tkazamiz */ }
 }
 function renderGame(){
   const id = state.subject, gid = state.game, sec = state.section || 'home';
