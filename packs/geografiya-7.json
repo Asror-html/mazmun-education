@@ -1,0 +1,63 @@
+{
+  "id": "geografiya-7",
+  "subject": "geografiya",
+  "title": "7-sinf · Materiklar va okeanlar",
+  "quizbattle": {
+    "categories": ["Afrika", "Yevrosiyo", "Amerika materiklari", "Dunyo okeani"],
+    "points": [100, 200, 300],
+    "cells": {
+      "Afrika-100": { "q": "Afrika materigi yer yuzasida qaysi iqlim mintaqalarining ko'pchiligida joylashgan?", "a": "Issiq (subekvatorial, ekvatorial va tropik) iqlim mintaqalarida" },
+      "Afrika-200": { "q": "Afrikadagi eng baland cho'qqi qanday nomlanadi?", "a": "Kilimanjaro vulqoni" },
+      "Afrika-300": { "q": "Afrikani shimoldan janubga tutashtirib turgan dunyodagi eng uzun daryo qaysi?", "a": "Nil daryosi" },
+      "Yevrosiyo-100": { "q": "Yevrosiyo necha qism dunyoning birlashishidan tashkil topgan?", "a": "Ikkita — Yevropa va Osiyo" },
+      "Yevrosiyo-200": { "q": "Dunyodagi eng baland tog' tizmasi Yevrosiyoning qaysi qismida joylashgan?", "a": "Himoloy tog' tizmasi (Janubiy Osiyoda)" },
+      "Yevrosiyo-300": { "q": "Yevrosiyo materigining eng chuqur ko'li qaysi?", "a": "Baykal ko'li" },
+      "Amerika materiklari-100": { "q": "Shimoliy va Janubiy Amerikani bir-biridan ajratib turuvchi tor quruqlik qismi qanday ataladi?", "a": "Panama bo'g'izi (Markaziy Amerika)" },
+      "Amerika materiklari-200": { "q": "Janubiy Amerikadagi dunyodagi eng mo'l suvli daryo qaysi?", "a": "Amazonka daryosi" },
+      "Amerika materiklari-300": { "q": "Shimoliy Amerikaning g'arbiy qismini bo'ylab cho'zilgan katta tog' tizmasi nima deb ataladi?", "a": "Kordilyera tog' tizmasi" },
+      "Dunyo okeani-100": { "q": "Yer yuzidagi eng katta va eng chuqur okean qaysi?", "a": "Tinch okeani" },
+      "Dunyo okeani-200": { "q": "Dunyo okeani necha qismga — okeanga bo'linadi?", "a": "To'rtta (ba'zan beshta): Tinch, Atlantika, Hind, Shimoliy Muz (va Janubiy) okeanlari" },
+      "Dunyo okeani-300": { "q": "Okean suvining o'rtacha sho'rligi necha promillega teng?", "a": "Taxminan 35 promille" }
+    }
+  },
+  "wheel": [
+    { "q": "Geografiya fanining asoschisi hisoblangan va shu nomli kitob yozgan qadimgi yunon olimi kim?", "a": "Eratosfen" },
+    { "q": "1492-yilda Atlantika okeanini kesib o'tib, Amerika qirg'oqlariga yetib borgan dengizchi kim?", "a": "Xristofor Kolumb" },
+    { "q": "1519–1522-yillarda dunyo bo'ylab birinchi marta suzib o'tgan ekspeditsiya kimning boshchiligida bo'lgan?", "a": "Fernan Magellan" },
+    { "q": "1820-yilda Antarktida materigini kashf etgan ikki rus dengiz sayyohi kim?", "a": "F. Bellinsgauzen va M. Lazarev" },
+    { "q": "Yer yuzidagi eng katta material qaysi?", "a": "Yevrosiyo" },
+    { "q": "Yer yuzidagi eng kichik material qaysi?", "a": "Avstraliya" },
+    { "q": "Dunyodagi eng issiq va eng quruq material qaysi hisoblanadi?", "a": "Afrika" },
+    { "q": "Faqat muz bilan qoplangan va doimiy aholisi bo'lmagan material qaysi?", "a": "Antarktida" }
+  ],
+  "memory": [
+    { "term": "Globus", "def": "Yerning kichraytirilgan shar shaklidagi modeli" },
+    { "term": "Meridian", "def": "Shimoliy va janubiy qutblarni tutashtiruvchi shartli chiziq" },
+    { "term": "Parallel", "def": "Ekvatorga parallel ravishda o'tkazilgan shartli chiziq" },
+    { "term": "Ekvator", "def": "Yerni shimoliy va janubiy yarimsharlarga bo'luvchi 0° kenglikdagi chiziq" },
+    { "term": "Masshtab", "def": "Xaritadagi masofaning yer yuzasidagi haqiqiy masofaga nisbati" },
+    { "term": "Tabiat zonasi", "def": "O'xshash iqlim, o'simlik va tuproqqa ega bo'lgan yirik tabiiy hudud" },
+    { "term": "Okean oqimi", "def": "Okean suvining doimiy yo'nalishda harakatlanuvchi katta massasi" },
+    { "term": "Arxipelag", "def": "Bir-biriga yaqin joylashgan orollar guruhi" }
+  ],
+  "tfrush": [
+    { "q": "Yevrosiyo dunyodagi eng katta materik hisoblanadi", "a": true },
+    { "q": "Afrika materigi to'liq ekvatordan shimolda joylashgan", "a": false },
+    { "q": "Tinch okeani Yer yuzidagi eng katta okean hisoblanadi", "a": true },
+    { "q": "Avstraliya materigi faqat bitta davlatdan iborat", "a": true },
+    { "q": "Antarktidada doimiy yashovchi aholi mavjud", "a": false },
+    { "q": "Amazonka — Janubiy Amerikadagi eng mo'l suvli daryo", "a": true },
+    { "q": "Shimoliy Muz okeani — okeanlar ichida eng kichigi", "a": true },
+    { "q": "Himoloy tog'lari Afrika materigida joylashgan", "a": false },
+    { "q": "Geografik kenglik ekvatordan qutblar tomon o'lchanadi", "a": true },
+    { "q": "Daraja to'ri meridian va parallellarning kesishishidan hosil bo'ladi", "a": true }
+  ],
+  "timeline": [
+    { "year": -230, "event": "Eratosfen Yer radiusini birinchilardan bo'lib hisoblab chiqdi" },
+    { "year": 1492, "event": "Xristofor Kolumb Amerika qirg'oqlariga yetib bordi" },
+    { "year": 1498, "event": "Vasko da Gama dengiz orqali Hindistonga yetib bordi" },
+    { "year": 1522, "event": "Magellan ekspeditsiyasi dunyo bo'ylab birinchi sayohatni yakunladi" },
+    { "year": 1820, "event": "Bellinsgauzen va Lazarev Antarktida materigini kashf etishdi" },
+    { "year": 1957, "event": "Birinchi sun'iy yo'ldosh Yer orbitasiga chiqarildi" }
+  ]
+}

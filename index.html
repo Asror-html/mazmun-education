@@ -452,7 +452,7 @@ const I18N = {
     err_empty:"Email va parolni kiriting", err_short:"Parol kamida 6 belgidan iborat bo'lishi kerak", err_creds:"Email yoki parol noto'g'ri",
     err_registered:"Bu email allaqachon ro'yxatdan o'tgan", err_confirm:"Avval emailingizni tasdiqlang", signup_ok:"Ro'yxatdan o'tish muvaffaqiyatli! Emailingizni tasdiqlang va kiring.",
     nav_subjects:"Fanlar", subjects_title:"Qaysi fanni o'rganamiz?", subjects_sub:"Fanni tanlang, kitobni oching va o'yin orqali mavzuni mustahkamlang.",
-    s_math:"Matematika", s_adabiyot:"Adabiyot", s_tarix:"Tarix", s_ingliz:"Ingliz tili", s_biologiya:"Biologiya", s_geografiya:"Geografiya",
+    s_math:"Matematika", s_adabiyot:"Adabiyot", s_tarix:"Tarix", s_ingliz:"Ingliz tili", s_biologiya:"Biologiya", s_geografiya:"Geografiya", s_astronomiya:"Astronomiya",
     books_of:"{0}: kitoblar", add_book:"Yangi kitob yoki mavzu", book_name:"Nomi", book_ph:"Masalan: Alpomish dostoni", add:"Qo'shish",
     no_books:"Hali kitob qo'shilmagan", no_books_sub:"Quyidagi shakl orqali birinchi kitobni qo'shing", open_games:"O'yinlarni ochish", err_title:"Nomini kiriting",
     pick_game:"O'yinni tanlang", back_games:"O'yinlarga qaytish", back_books:"Kitoblarga qaytish",
@@ -491,7 +491,7 @@ const I18N = {
     err_empty:"Введите email и пароль", err_short:"Пароль должен содержать не менее 6 символов", err_creds:"Неверный email или пароль",
     err_registered:"Этот email уже зарегистрирован", err_confirm:"Сначала подтвердите email", signup_ok:"Регистрация прошла успешно! Подтвердите email и войдите.",
     nav_subjects:"Предметы", subjects_title:"Какой предмет изучаем?", subjects_sub:"Выберите предмет, откройте книгу и закрепите тему в игре.",
-    s_math:"Математика", s_adabiyot:"Литература", s_tarix:"История", s_ingliz:"Английский язык", s_biologiya:"Биология", s_geografiya:"География",
+    s_math:"Математика", s_adabiyot:"Литература", s_tarix:"История", s_ingliz:"Английский язык", s_biologiya:"Биология", s_geografiya:"География", s_astronomiya:"Астрономия",
     books_of:"{0}: книги", add_book:"Новая книга или тема", book_name:"Название", book_ph:"Например: Алпомиш", add:"Добавить",
     no_books:"Книги ещё не добавлены", no_books_sub:"Добавьте первую книгу с помощью формы ниже", open_games:"Открыть игры", err_title:"Введите название",
     pick_game:"Выберите игру", back_games:"К играм", back_books:"К книгам",
@@ -530,7 +530,7 @@ const I18N = {
     err_empty:"Enter your email and password", err_short:"Password must be at least 6 characters", err_creds:"Incorrect email or password",
     err_registered:"This email is already registered", err_confirm:"Please confirm your email first", signup_ok:"Signed up successfully! Confirm your email, then sign in.",
     nav_subjects:"Subjects", subjects_title:"Which subject shall we study?", subjects_sub:"Pick a subject, open a book and reinforce the topic with a game.",
-    s_math:"Mathematics", s_adabiyot:"Literature", s_tarix:"History", s_ingliz:"English", s_biologiya:"Biology", s_geografiya:"Geography",
+    s_math:"Mathematics", s_adabiyot:"Literature", s_tarix:"History", s_ingliz:"English", s_biologiya:"Biology", s_geografiya:"Geography", s_astronomiya:"Astronomy",
     books_of:"{0}: books", add_book:"New book or topic", book_name:"Title", book_ph:"E.g. Alpomish", add:"Add",
     no_books:"No books added yet", no_books_sub:"Add the first book using the form below", open_games:"Open games", err_title:"Enter a title",
     pick_game:"Choose a game", back_games:"Back to games", back_books:"Back to books",
@@ -613,7 +613,8 @@ const CONTENT = {
     { id:"tarix", title:"Tarix", emoji:"🏺", color:"#fd7d00" },
     { id:"ingliz", title:"Ingliz tili", emoji:"🇬🇧", color:"#10b981" },
     { id:"biologiya", title:"Biologiya", emoji:"🧬", color:"#8b5cf6" },
-    { id:"geografiya", title:"Geografiya", emoji:"🌍", color:"#ef4444" }
+    { id:"geografiya", title:"Geografiya", emoji:"🌍", color:"#ef4444" },
+    { id:"astronomiya", title:"Astronomiya", emoji:"🔭", color:"#6366f1" }
   ],
 
   games: [
@@ -781,7 +782,9 @@ const PACKS = [
   { id:'tarix-8', subject:'tarix', title:"8-sinf · O'zbekiston tarixi (XIII-XV asrlar)" },
   { id:'tarix-9', subject:'tarix', title:"9-sinf · O'zbekiston tarixi (XVI-XIX asrlar)" },
   { id:'jahon-tarixi-8', subject:'tarix', title:"8-sinf · Jahon tarixi (XIII-XV asrlar)" },
-  { id:'jahon-tarixi-9', subject:'tarix', title:"9-sinf · Jahon tarixi (Yangi davr)" }
+  { id:'jahon-tarixi-9', subject:'tarix', title:"9-sinf · Jahon tarixi (Yangi davr)" },
+  { id:'geografiya-7', subject:'geografiya', title:"7-sinf · Materiklar va okeanlar" },
+  { id:'astronomiya-11', subject:'astronomiya', title:"11-sinf · Astronomiya" }
 ];
 const PACK_CACHE = {};
 const normT = x => String(x||'').toLowerCase().replace(/\s+/g,' ').trim();

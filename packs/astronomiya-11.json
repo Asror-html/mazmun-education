@@ -1,0 +1,66 @@
+{
+  "id": "astronomiya-11",
+  "subject": "astronomiya",
+  "title": "11-sinf · Astronomiya",
+  "quizbattle": {
+    "categories": ["Quyosh sistemasi", "Yulduzlar", "Galaktikalar va Koinot", "Kosmonavtika"],
+    "points": [100, 200, 300],
+    "cells": {
+      "Quyosh sistemasi-100": { "q": "Quyosh sistemasida nechta katta planeta mavjud?", "a": "Sakkizta" },
+      "Quyosh sistemasi-200": { "q": "Quyosh sistemasidagi eng katta planeta qaysi?", "a": "Yupiter" },
+      "Quyosh sistemasi-300": { "q": "Planetalarning Quyosh atrofida aylanish qonunlarini kim kashf etgan?", "a": "Iogann Kepler" },
+      "Yulduzlar-100": { "q": "Bizga eng yaqin yulduz qaysi?", "a": "Quyosh" },
+      "Yulduzlar-200": { "q": "Yulduzlarning rangi asosan nimaga bog'liq?", "a": "Uning sirt temperaturasiga" },
+      "Yulduzlar-300": { "q": "Massasi juda katta yulduz evolutsiyasi oxirida nimaga aylanishi mumkin?", "a": "Neytron yulduz yoki qora o'raga" },
+      "Galaktikalar va Koinot-100": { "q": "Quyosh sistemasi joylashgan galaktika qanday nomlanadi?", "a": "Somon yo'li (Galaktikamiz)" },
+      "Galaktikalar va Koinot-200": { "q": "Koinotning kengayishi haqidagi qonun kim nomi bilan ataladi?", "a": "Xabbl qonuni" },
+      "Galaktikalar va Koinot-300": { "q": "Kuchli radio nurlanish chiqaruvchi, juda yorqin va uzoq galaktik obyektlar nima deb ataladi?", "a": "Kvazarlar" },
+      "Kosmonavtika-100": { "q": "Insoniyat tarixidagi birinchi kosmonavt kim bo'lgan?", "a": "Yuriy Gagarin" },
+      "Kosmonavtika-200": { "q": "Jismning Yer tortishishini yengib, doimiy orbitaga chiqishi uchun zarur bo'lgan tezlik qanday ataladi?", "a": "Ikkinchi kosmik tezlik" },
+      "Kosmonavtika-300": { "q": "Dunyodagi eng yirik astronomik rasadxonalardan birini XV asrda Samarqandda kim qurdirgan?", "a": "Mirzo Ulug'bek" }
+    }
+  },
+  "wheel": [
+    { "q": "Yerning sharsimon shaklda ekanligi haqida birinchilardan bo'lib fikr bildirgan qadimgi yunon olimi kim?", "a": "Pifagor" },
+    { "q": "Dunyo tuzilishining geosentrik (Yer markazda) nazariyasini yaratgan olim kim?", "a": "Klavdiy Ptolemey" },
+    { "q": "Geliosentrik (Quyosh markazda) nazariyani ilgari surgan polyak olimi kim?", "a": "Nikolay Kopernik" },
+    { "q": "Astronomiyaga oid 40 dan ortiq asar yozgan o'zbek allomasi kim?", "a": "Abu Rayhon Beruniy" },
+    { "q": "Teleskopni astronomik kuzatishlarda birinchilardan bo'lib qo'llagan italyan olimi kim?", "a": "Galileo Galiley" },
+    { "q": "Butun olam tortishish qonunini kashf etgan ingliz fizigi kim?", "a": "Isaak Nyuton" },
+    { "q": "Birinchi sun'iy yo'ldosh qaysi yili uchirilgan?", "a": "1957-yilda" },
+    { "q": "Oyga birinchi marta inson qadam qo'ygan missiya qanday nomlangan?", "a": "Apollon-11" }
+  ],
+  "memory": [
+    { "term": "Galaktika", "def": "Yulduzlar, gaz, chang va qorong'u materiyadan tashkil topgan ulkan yulduzlar sistemasi" },
+    { "term": "Orbita", "def": "Osmon jismining boshqa jism atrofida aylanib harakatlanadigan yo'li" },
+    { "term": "Meteorit", "def": "Yer atmosferasini yorib o'tib, yer yuzasiga tushgan kosmik jism qoldig'i" },
+    { "term": "Kometa", "def": "Quyosh atrofida cho'zinchoq orbita bo'ylab aylanuvchi, dumli muzli-chang jism" },
+    { "term": "Asteroid", "def": "Asosan Mars va Yupiter orasidagi kamarda joylashgan mitti sayyoracha" },
+    { "term": "Parallaks", "def": "Jismning ikki turli nuqtadan kuzatilganda yo'nalishining ko'rinma o'zgarishi" },
+    { "term": "Fotosfera", "def": "Quyoshning biz ko'radigan yorug' sirt qatlami" },
+    { "term": "Kosmik tezlik", "def": "Jismning Yer tortishishini yengib kosmosga chiqishi uchun zarur minimal tezlik" }
+  ],
+  "tfrush": [
+    { "q": "Quyosh sistemasida sakkizta katta planeta mavjud", "a": true },
+    { "q": "Yupiter Quyosh sistemasidagi eng kichik planeta hisoblanadi", "a": false },
+    { "q": "Quyosh — bu yulduz emas, balki planeta", "a": false },
+    { "q": "Somon yo'li — bizning Quyosh sistemamiz joylashgan galaktika nomi", "a": true },
+    { "q": "Yuriy Gagarin tarixda birinchi bo'lib kosmosga uchgan inson hisoblanadi", "a": true },
+    { "q": "Mirzo Ulug'bek Samarqandda yirik rasadxona qurdirgan", "a": true },
+    { "q": "Kometalar doimiy ravishda bir xil yorqinlikda bo'ladi va o'zgarmaydi", "a": false },
+    { "q": "Xabbl qonuni Koinotning kengayishini tavsiflaydi", "a": true },
+    { "q": "Oy — Yerning tabiiy yo'ldoshi hisoblanadi", "a": true },
+    { "q": "Geosentrik nazariyaga ko'ra, Quyosh Yer atrofida aylanadi", "a": true }
+  ],
+  "timeline": [
+    { "year": -230, "event": "Eratosfen Yer o'lchamlarini hisoblab chiqdi" },
+    { "year": 150, "event": "Ptolemey geosentrik dunyo tizimini yaratdi" },
+    { "year": 1428, "event": "Mirzo Ulug'bek Samarqandda rasadxona qurdirdi" },
+    { "year": 1543, "event": "Kopernik geliosentrik nazariyasini e'lon qildi" },
+    { "year": 1609, "event": "Galiley teleskopni astronomik kuzatishlarda qo'llay boshladi" },
+    { "year": 1687, "event": "Nyuton butun olam tortishish qonunini nashr etdi" },
+    { "year": 1957, "event": "Birinchi sun'iy yo'ldosh Yer orbitasiga chiqarildi" },
+    { "year": 1961, "event": "Yuriy Gagarin kosmosga uchgan birinchi inson bo'ldi" },
+    { "year": 1969, "event": "Apollon-11 missiyasi Oyga birinchi odamni olib bordi" }
+  ]
+}
