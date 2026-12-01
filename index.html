@@ -223,6 +223,57 @@
   .bomb-ans{font-size:17px;font-weight:700;padding:10px 18px;border-radius:14px;background:rgba(255,255,255,.1);max-width:560px;}
   html[data-theme="light"] .bomb-ans{background:rgba(1,49,131,.08);}
 
+  /* ---------- SNAKES & LADDERS (Ilon va narvon) ---------- */
+  .sn-board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-width:540px;margin:0 auto 16px;}
+  .sn-cell{position:relative;min-height:58px;border-radius:14px;padding:6px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.18);display:flex;flex-direction:column;justify-content:space-between;font-size:12px;font-weight:800;}
+  .sn-cell.lad{background:rgba(45,212,191,.18);border-color:rgba(45,212,191,.45);}
+  .sn-cell.snk{background:rgba(255,138,154,.18);border-color:rgba(255,138,154,.45);}
+  .sn-cell.goal{background:rgba(253,125,0,.28);border-color:var(--orange);}
+  .sn-pawns{display:flex;gap:3px;flex-wrap:wrap;font-size:16px;line-height:1;}
+  .sn-dice{font-size:44px;line-height:1;display:inline-block;margin:6px 0;}
+  html[data-theme="light"] .sn-cell{background:rgba(1,49,131,.06);border-color:rgba(1,49,131,.15);}
+
+  /* ---------- SPEED DUEL (Tezkor duel) ---------- */
+  .duel-score{display:flex;align-items:center;justify-content:center;gap:20px;font-size:26px;font-weight:800;margin-bottom:14px;font-variant-numeric:tabular-nums;}
+  .duel-arena{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto;}
+  @media (max-width:600px){.duel-arena{grid-template-columns:1fr;}}
+  .duel-side{padding:18px;border-radius:24px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.22);display:flex;flex-direction:column;gap:12px;align-items:center;}
+  .duel-side.p1{border-color:rgba(96,165,250,.5);}
+  .duel-side.p2{border-color:rgba(253,125,0,.5);}
+  .duel-side h4{font-size:17px;font-weight:800;}
+  .duel-btns{display:flex;gap:10px;width:100%;}
+  .duel-btns button{flex:1;min-height:58px;border-radius:18px;border:0;font-size:22px;font-weight:800;cursor:pointer;color:#fff;transition:transform .12s;}
+  .duel-btns button:active{transform:scale(.95);}
+  html[data-theme="light"] .duel-side{background:rgba(255,255,255,.65);}
+
+  /* ---------- KNOWLEDGE TOWER (Bilim minorasi) ---------- */
+  .tw-wrap{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap;max-width:780px;margin:0 auto;}
+  .tw-stack{width:170px;min-height:240px;display:flex;flex-direction:column-reverse;gap:6px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
+  .tw-block{height:24px;border-radius:8px;background:linear-gradient(90deg,#ffa24d,#fd7d00);color:#0a1f5c;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;animation:popCorrect .3s ease;}
+  .tw-main{flex:1;min-width:280px;}
+  html[data-theme="light"] .tw-stack{background:rgba(1,49,131,.06);border-color:rgba(1,49,131,.15);}
+
+  /* ---------- 4 CLUES (1 atama - 4 imkoniyat) ---------- */
+  .cl-list{display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px;}
+  .cl-item{padding:12px 16px;border-radius:14px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;}
+  .cl-item.locked{opacity:.7;}
+  .cl-input{display:flex;gap:8px;width:100%;max-width:460px;}
+  .cl-input input{flex:1;min-height:46px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:var(--glass-soft);color:#fff;font-size:16px;}
+  html[data-theme="light"] .cl-item{background:rgba(1,49,131,.06);border-color:rgba(1,49,131,.15);}
+  html[data-theme="light"] .cl-input input{background:rgba(255,255,255,.8);color:var(--text);border-color:rgba(1,49,131,.25);}
+
+  /* ---------- MINI CROSSWORD (Krossvord) ---------- */
+  .cw-wrap{display:flex;gap:24px;align-items:flex-start;justify-content:center;flex-wrap:wrap;}
+  .cw-grid{display:grid;gap:4px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
+  .cw-cell{width:34px;height:34px;position:relative;}
+  .cw-cell input{width:100%;height:100%;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff;text-align:center;font-size:16px;font-weight:800;text-transform:uppercase;padding:0;}
+  .cw-cell input.ok{background:rgba(45,212,191,.35);border-color:#2dd4bf;}
+  .cw-cell input.bad{background:rgba(255,138,154,.35);border-color:#ff8a9a;}
+  .cw-num{position:absolute;top:2px;left:4px;font-size:9px;font-weight:800;opacity:.85;pointer-events:none;}
+  .cw-clues{max-width:340px;display:flex;flex-direction:column;gap:8px;font-size:14px;}
+  html[data-theme="light"] .cw-grid{background:rgba(1,49,131,.06);border-color:rgba(1,49,131,.15);}
+  html[data-theme="light"] .cw-cell input{background:#fff;color:var(--text);border-color:rgba(1,49,131,.28);}
+
   /* ---------- GAME FEEL: timer, pop/shake, confetti, win screen ---------- */
   .gtimer{width:100%;max-width:420px;height:8px;border-radius:999px;background:rgba(255,255,255,.12);margin:0 auto 18px;overflow:hidden;}
   html[data-theme="light"] .gtimer{background:rgba(1,49,131,.1);}
@@ -559,6 +610,11 @@ const I18N = {
     g_millionaire:"Test sinovi", g_millionaire_d:"4 ta variantdan to'g'risini tanlang, yordam va seriyalardan foydalaning", mq_streak:"Seriya: {0}x", mq_5050:"50 / 50", mq_time:"+15s", mq_skip:"O'tkazish", mq_done:"Sinov yakunlandi!", mq_score:"Jami ball: {0}",
     g_scramble:"Harflar jangi", g_scramble_d:"Aralash harflardan atamani yig'ing", sc_shuffle:"Aralashtirish", sc_hint:"Yordam", sc_skip:"Keyingi so'z", sc_done:"Barcha so'zlar yig'ildi!", sc_clear:"Tozalash",
     g_bomb:"Vaqtli bomba", g_bomb_d:"Bomba portlamasidan javob berib, navbatni o'tkazing!", bomb_pass:"To'g'ri! Bombadan qutuldingiz →", bomb_boom:"BOOM! Bomba portladi! 💥", bomb_caught:"{0}-jamoa qo'lida portladi!", bomb_round_win:"Bomba o'yinida {0} ta savol yechildi", bomb_new:"Yangi raund", bomb_solo:"Javob berildi →",
+    g_snakes:"Ilon va narvon", g_snakes_d:"Kubik tashlang, savolga javob bering va marraga yeting", sn_roll:"Kubikni tashlash", sn_rolled:"Kubik: {0}", sn_lad:"Narvon! +{0} katak", sn_snk:"Ilon! {0} katak", sn_win:"{0}-jamoa marraga yetdi! 🏆",
+    g_duel:"Tezkor duel", g_duel_d:"1 ga 1 tezlik bellashuvi: kim birinchi to'g'ri javob beradi?", duel_p1:"1-o'yinchi", duel_p2:"2-o'yinchi", duel_win:"{0} g'alaba qozondi! 🏆",
+    g_tower:"Bilim minorasi", g_tower_d:"Qavatma-qavat minora quring — ballni saqlang yoki xavf qiling!", tw_bank:"Ballni saqlash (+{0})", tw_floor:"{0}-qavat · Bank: {1}", tw_boom:"Minora quladi! 💥",
+    g_clues:"4 imkoniyat", g_clues_d:"Kamroq yordam ochib, atamani toping", cl_len:"{0} ta harf", cl_open:"Yordamni ochish", cl_check:"Tekshirish", cl_found:"Topildi (+{0})", cl_ph:"Atamani yozing...",
+    g_crossword:"Mini-krossvord", g_crossword_d:"Mavzu atamalaridan krossvord yeching", cw_across:"Gorizontal", cw_down:"Vertikal", cw_check:"Tekshirish", cw_hint:"Harf ochish", cw_done:"Krossvord yechildi! 🏆",
     editor_reuses:"Bu o'yin mavjud savollardan avtomatik foydalanadi.",
     qb_cleared:"Barcha savollar tugadi!", qb_cleared_sub:"Doska tozalandi — zo'r o'ynadingiz!", mem_done:"Barcha juftliklar topildi!", restart_hint:"Yana bir bor urinib ko'ring",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
@@ -605,6 +661,11 @@ const I18N = {
     g_millionaire:"Тест-шоу", g_millionaire_d:"Выберите верный из 4 вариантов с подсказками и серией побед", mq_streak:"Серия: {0}x", mq_5050:"50 / 50", mq_time:"+15с", mq_skip:"Пропустить", mq_done:"Тест-шоу завершено!", mq_score:"Всего баллов: {0}",
     g_scramble:"Битва букв", g_scramble_d:"Соберите термин из перепутанных букв", sc_shuffle:"Перемешать", sc_hint:"Подсказка", sc_skip:"Следующее слово", sc_done:"Все слова собраны!", sc_clear:"Очистить",
     g_bomb:"Бомба-эстафета", g_bomb_d:"Успейте ответить и передать ход, пока бомба не взорвалась!", bomb_pass:"Верно! Передать бомбу →", bomb_boom:"БУМ! Бомба взорвалась! 💥", bomb_caught:"Взорвалась у команды {0}!", bomb_round_win:"В раунде решено вопросов: {0}", bomb_new:"Новый раунд", bomb_solo:"Отвечено →",
+    g_snakes:"Змеи и лестницы", g_snakes_d:"Бросайте кубик, отвечайте на вопросы и дойдите до финиша", sn_roll:"Бросить кубик", sn_rolled:"Выпало: {0}", sn_lad:"Лестница! +{0}", sn_snk:"Змея! {0}", sn_win:"Команда {0} дошла до финиша! 🏆",
+    g_duel:"Блиц-дуэль", g_duel_d:"Соревнование 1 на 1 на скорость реакции", duel_p1:"Игрок 1", duel_p2:"Игрок 2", duel_win:"{0} победил! 🏆",
+    g_tower:"Башня знаний", g_tower_d:"Стройте башню этаж за этажом — заберите баллы или рискните!", tw_bank:"Забрать (+{0})", tw_floor:"Этаж {0} · Банк: {1}", tw_boom:"Башня рухнула! 💥",
+    g_clues:"4 подсказки", g_clues_d:"Угадайте термин, открыв минимум подсказок", cl_len:"Букв: {0}", cl_open:"Открыть подсказку", cl_check:"Проверить", cl_found:"Угадано (+{0})", cl_ph:"Введите термин...",
+    g_crossword:"Мини-кроссворд", g_crossword_d:"Решите кроссворд по терминам темы", cw_across:"По горизонтали", cw_down:"По вертикали", cw_check:"Проверить", cw_hint:"Открыть букву", cw_done:"Кроссворд решён! 🏆",
     editor_reuses:"Эта игра автоматически использует вопросы из существующих наборов.",
     qb_cleared:"Все вопросы разобраны!", qb_cleared_sub:"Доска очищена — отличная игра!", mem_done:"Все пары найдены!", restart_hint:"Попробуйте ещё раз",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
@@ -651,6 +712,11 @@ const I18N = {
     g_millionaire:"Quiz Show", g_millionaire_d:"Pick the right answer from 4 choices with lifelines", mq_streak:"Streak: {0}x", mq_5050:"50 / 50", mq_time:"+15s", mq_skip:"Skip", mq_done:"Quiz Show complete!", mq_score:"Total score: {0}",
     g_scramble:"Word Scramble", g_scramble_d:"Unscramble the letters to spell the term", sc_shuffle:"Shuffle", sc_hint:"Hint", sc_skip:"Next word", sc_done:"All words unscrambled!", sc_clear:"Clear",
     g_bomb:"Hot Potato", g_bomb_d:"Answer before the bomb explodes and pass it on!", bomb_pass:"Correct! Pass the bomb →", bomb_boom:"BOOM! The bomb exploded! 💥", bomb_caught:"Exploded on Team {0}!", bomb_round_win:"Questions answered this round: {0}", bomb_new:"New round", bomb_solo:"Answered →",
+    g_snakes:"Snakes & Ladders", g_snakes_d:"Roll the dice, answer questions, and race to square 25", sn_roll:"Roll dice", sn_rolled:"Rolled: {0}", sn_lad:"Ladder! +{0}", sn_snk:"Snake! {0}", sn_win:"Team {0} reached the finish! 🏆",
+    g_duel:"Speed Duel", g_duel_d:"1v1 split-screen reaction battle", duel_p1:"Player 1", duel_p2:"Player 2", duel_win:"{0} wins! 🏆",
+    g_tower:"Knowledge Tower", g_tower_d:"Stack floors with right answers — bank points or risk it!", tw_bank:"Bank (+{0})", tw_floor:"Floor {0} · Bank: {1}", tw_boom:"Tower collapsed! 💥",
+    g_clues:"4 Clues", g_clues_d:"Guess the term using as few clues as possible", cl_len:"{0} letters", cl_open:"Reveal clue", cl_check:"Check", cl_found:"Solved (+{0})", cl_ph:"Type the term...",
+    g_crossword:"Mini Crossword", g_crossword_d:"Solve an auto-generated crossword from topic terms", cw_across:"Across", cw_down:"Down", cw_check:"Check", cw_hint:"Reveal letter", cw_done:"Crossword complete! 🏆",
     editor_reuses:"This game automatically reuses questions from your existing sets.",
     qb_cleared:"All questions done!", qb_cleared_sub:"The board is cleared — great game!", mem_done:"All pairs found!", restart_hint:"Give it another try",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
@@ -740,7 +806,12 @@ const CONTENT = {
     { id:"race", title:"Bilim Poygasi", emoji:"🏁", desc:"Jamoalar savolga to'g'ri javob berib poygada oldinga siljiydi" },
     { id:"millionaire", title:"Test Sinovi", emoji:"🧠", desc:"4 ta variantdan to'g'risini tanlang, yordam va seriyalardan foydalaning" },
     { id:"scramble", title:"Harflar Jangi", emoji:"🔤", desc:"Aralash harflardan atamani yig'ing" },
-    { id:"bomb", title:"Vaqtli Bomba", emoji:"💣", desc:"Bomba portlamasidan javob berib, navbatni o'tkazing!" }
+    { id:"bomb", title:"Vaqtli Bomba", emoji:"💣", desc:"Bomba portlamasidan javob berib, navbatni o'tkazing!" },
+    { id:"snakes", title:"Ilon va narvon", emoji:"🎲", desc:"Kubik tashlang va 25-katakka birinchi yeting" },
+    { id:"duel", title:"Tezkor duel", emoji:"⚡", desc:"1 ga 1 tezlik bellashuvi" },
+    { id:"tower", title:"Bilim minorasi", emoji:"🧱", desc:"Qavatma-qavat minora quring" },
+    { id:"clues", title:"4 imkoniyat", emoji:"🔍", desc:"Kamroq yordam bilan atamani toping" },
+    { id:"crossword", title:"Mini-krossvord", emoji:"🧩", desc:"Mavzu atamalaridan krossvord yeching" }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -870,7 +941,12 @@ const CONTENT = {
 const GEM_SVG = {
   millionaire:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4"/><circle cx="12" cy="17" r=".8" fill="currentColor"/>',
   scramble:'<path d="M4 7h6M7 4v16M14 10h6l-6 7h6"/>',
-  bomb:'<circle cx="11" cy="13" r="7"/><path d="M16 8l3-3M19 5l1 1M14 5l1 2"/>'
+  bomb:'<circle cx="11" cy="13" r="7"/><path d="M16 8l3-3M19 5l1 1M14 5l1 2"/>',
+  snakes:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/>',
+  duel:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  tower:'<rect x="5" y="16" width="14" height="4" rx="1"/><rect x="6" y="10" width="12" height="4" rx="1"/><rect x="8" y="4" width="8" height="4" rx="1"/>',
+  clues:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>',
+  crossword:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="15" y="9" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/>'
 };
 function gem(id, size){
   if(GEM_SVG[id]) return `<span class="ico-wrap" style="width:${size}px;height:${size}px;display:inline-flex;align-items:center;justify-content:center"><svg width="${Math.round(size*.72)}" height="${Math.round(size*.72)}" viewBox="0 0 24 24" fill="none" stroke="var(--icon,#fff)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GEM_SVG[id]}</svg></span>`;
@@ -1686,7 +1762,7 @@ function renderGame(){
     <div id="editor-root"></div>`);
   refreshGame();
 }
-const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb };
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword };
 function refreshGame(){
   const root = document.getElementById('game-root'); if(!root) return;
   GAME_RENDER[state.game](root, state.subject);
@@ -2513,6 +2589,431 @@ function bombPass(subjectId){
   award(50);
   drawBomb(subjectId);
   popFx(document.getElementById('bomb-q'));
+}
+
+/* ================= SNAKES & LADDERS (Ilon va narvon) ================= */
+let SN = null, snTimer = null;
+const SN_LADDERS = { 3:11, 8:17, 14:22 }, SN_SNAKES = { 13:5, 19:9, 24:16 };
+const SN_DICE_CH = ['⚀','⚁','⚂','⚃','⚄','⚅'];
+const SN_PAWNS = ['🔵','🟠','🟢'];
+function renderSnakes(root, subjectId){
+  clearTimeout(snTimer); stopTimerBar('sn-timer');
+  if(!TEAMS || TEAMS.list.length<2){
+    root.innerHTML = `<div class="empty"><h3>${t('race_need_teams')}</h3><p>${t('race_need_teams_sub')}</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:14px">
+        <button type="button" class="btn" onclick="setTeams(2);refreshGame()">2 ${t('teams')}</button>
+        <button type="button" class="btn ghost" onclick="setTeams(3);refreshGame()">3 ${t('teams')}</button>
+      </div></div>`;
+    return;
+  }
+  const qs = getGameData(subjectId, 'tfrush');
+  if(!qs || !qs.length){ root.innerHTML = emptyState(); return; }
+  SN = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, pos:Array(TEAMS.list.length).fill(1), roll:null, winner:null, msg:'', busy:false };
+  drawSnakes(subjectId);
+}
+function snBoardHTML(){
+  const cells = [];
+  for(let row=4;row>=0;row--){
+    const cols = [];
+    for(let c=0;c<5;c++) cols.push(row%2===0 ? row*5+c+1 : row*5+(4-c)+1);
+    cols.forEach(n=>{
+      const lad = SN_LADDERS[n], snk = SN_SNAKES[n];
+      const cls = n===25 ? ' goal' : lad ? ' lad' : snk ? ' snk' : '';
+      const tag = n===25 ? '🏁' : lad ? `🪜→${lad}` : snk ? `🐍→${snk}` : '';
+      const pawns = SN.pos.map((p,i)=>p===n?SN_PAWNS[i%SN_PAWNS.length]:'').join('');
+      cells.push(`<div class="sn-cell${cls}"><span>${n} ${tag}</span><div class="sn-pawns">${pawns}</div></div>`);
+    });
+  }
+  return `<div class="sn-board">${cells.join('')}</div>`;
+}
+function drawSnakes(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !SN) return;
+  if(SN.winner!=null){
+    root.innerHTML = snBoardHTML() + winScreen(t('sn_win', SN.winner+1), '') +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderSnakes(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  if(SN.idx >= SN.qs.length) SN.idx = 0;
+  const q = SN.qs[SN.idx];
+  SN.busy = false;
+  root.innerHTML = snBoardHTML() + `
+    <div style="text-align:center">
+      <div class="scoreboard">${SN_PAWNS[TEAMS.turn%3]} ${t('race_turn', TEAMS.turn+1)}</div>
+      ${SN.msg ? `<div class="feedback ok" style="margin:4px 0 8px">${esc(SN.msg)}</div>` : ''}
+      ${SN.roll==null
+        ? `<button type="button" class="btn" onclick="snRoll('${subjectId}')">🎲 ${t('sn_roll')}</button>`
+        : `<div class="sn-dice">${SN_DICE_CH[SN.roll-1]}</div>
+           <div class="scoreboard">${t('sn_rolled', SN.roll)}</div>
+           ${timerBarHTML('sn-timer',10)}
+           ${qImg(q)}<div class="tf-question" id="sn-q" style="margin:12px 0 20px">${esc(q.q)}</div>
+           <div class="tf-btns">
+             <button type="button" class="tf-btn tf-true" onclick="snAnswer('${subjectId}',true)">${t('t_true')}</button>
+             <button type="button" class="tf-btn tf-false" onclick="snAnswer('${subjectId}',false)">${t('t_false')}</button>
+           </div>
+           <div class="feedback" id="sn-fb" aria-live="polite"></div>`}
+    </div>`;
+  if(SN.roll!=null) startTimerBar('sn-timer', 10, ()=>snAnswer(subjectId, !q.a));
+}
+function snRoll(subjectId){
+  if(!SN || SN.roll!=null) return;
+  sfxClick();
+  SN.roll = 1 + Math.floor(Math.random()*6);
+  SN.msg = '';
+  drawSnakes(subjectId);
+}
+function snAnswer(subjectId, choice){
+  if(!SN || SN.busy || SN.roll==null) return;
+  SN.busy = true;
+  stopTimerBar('sn-timer');
+  const q = SN.qs[SN.idx], ok = choice===q.a, turn = TEAMS.turn;
+  const fb = document.getElementById('sn-fb'), qEl = document.getElementById('sn-q');
+  if(ok){
+    sfxCorrect(); popFx(qEl);
+    let next = Math.min(25, SN.pos[turn] + SN.roll);
+    if(SN_LADDERS[next]){ SN.msg = t('sn_lad', SN_LADDERS[next]-next); next = SN_LADDERS[next]; }
+    else if(SN_SNAKES[next]){ SN.msg = t('sn_snk', SN_SNAKES[next]-next); next = SN_SNAKES[next]; }
+    SN.pos[turn] = next;
+    if(next >= 25) SN.winner = turn;
+    if(fb){ fb.textContent = t('ok'); fb.className = 'feedback ok'; }
+    award(100);
+  } else {
+    sfxWrong(); shakeFx(qEl);
+    if(fb){ fb.textContent = t('bad', q.a ? t('t_true') : t('t_false')); fb.className = 'feedback bad'; }
+    award(0);
+  }
+  SN.roll = null; SN.idx++;
+  snTimer = setTimeout(()=>drawSnakes(subjectId), 1100);
+}
+
+/* ================= SPEED DUEL (Tezkor duel) ================= */
+let DUEL = null, duelTimer = null;
+const DUEL_GOAL = 5;
+function renderDuel(root, subjectId){
+  clearTimeout(duelTimer);
+  const qs = getGameData(subjectId, 'tfrush');
+  if(!qs || !qs.length){ root.innerHTML = emptyState(); return; }
+  DUEL = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, s1:0, s2:0, busy:false };
+  drawDuel(subjectId);
+}
+function drawDuel(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !DUEL) return;
+  if(DUEL.s1>=DUEL_GOAL || DUEL.s2>=DUEL_GOAL){
+    const winner = DUEL.s1>=DUEL_GOAL ? t('duel_p1') : t('duel_p2');
+    root.innerHTML = `<div class="duel-score">${DUEL.s1} : ${DUEL.s2}</div>` + winScreen(t('duel_win', winner), '') +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderDuel(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  if(DUEL.idx >= DUEL.qs.length) DUEL.idx = 0;
+  const q = DUEL.qs[DUEL.idx];
+  DUEL.busy = false;
+  root.innerHTML = `
+    <div class="duel-score"><span>🔵 ${DUEL.s1}</span><span style="opacity:.4">:</span><span>${DUEL.s2} 🟠</span></div>
+    ${qImg(q)}<div class="tf-question" id="duel-q" style="margin:12px 0 22px">${esc(q.q)}</div>
+    <div class="duel-arena">
+      <div class="duel-side p1">
+        <h4>🔵 ${t('duel_p1')}</h4>
+        <div class="duel-btns">
+          <button type="button" class="tf-true" onclick="duelTap('${subjectId}',1,true)">${t('t_true')}</button>
+          <button type="button" class="tf-false" onclick="duelTap('${subjectId}',1,false)">${t('t_false')}</button>
+        </div>
+      </div>
+      <div class="duel-side p2">
+        <h4>🟠 ${t('duel_p2')}</h4>
+        <div class="duel-btns">
+          <button type="button" class="tf-true" onclick="duelTap('${subjectId}',2,true)">${t('t_true')}</button>
+          <button type="button" class="tf-false" onclick="duelTap('${subjectId}',2,false)">${t('t_false')}</button>
+        </div>
+      </div>
+    </div>
+    <div class="feedback" id="duel-fb" aria-live="polite"></div>`;
+}
+function duelTap(subjectId, player, choice){
+  if(!DUEL || DUEL.busy) return;
+  DUEL.busy = true;
+  const q = DUEL.qs[DUEL.idx], ok = choice===q.a;
+  const pointTo = ok ? player : (player===1 ? 2 : 1);
+  if(pointTo===1) DUEL.s1++; else DUEL.s2++;
+  const fb = document.getElementById('duel-fb'), qEl = document.getElementById('duel-q');
+  (ok ? sfxCorrect : sfxWrong)();
+  (ok ? popFx : shakeFx)(qEl);
+  if(fb){
+    fb.textContent = (ok ? t('ok') : t('bad', q.a?t('t_true'):t('t_false'))) + ` → ${pointTo===1?t('duel_p1'):t('duel_p2')} +1`;
+    fb.className = 'feedback ' + (ok?'ok':'bad');
+  }
+  if(TEAMS && TEAMS.list.length>=2){ TEAMS.list[(pointTo-1)%TEAMS.list.length] += 100; drawTeams(); }
+  DUEL.idx++;
+  duelTimer = setTimeout(()=>drawDuel(subjectId), 1100);
+}
+
+/* ================= KNOWLEDGE TOWER (Bilim minorasi) ================= */
+let TW = null, twTimer = null;
+function renderTower(root, subjectId){
+  clearTimeout(twTimer);
+  const pool = collectQAPool(subjectId);
+  const answers = [...new Set(pool.map(x=>x.a))];
+  if(pool.length<2 || answers.length<2){ root.innerHTML = emptyState(); return; }
+  TW = { qs: pool.slice().sort(()=>Math.random()-0.5), answers, idx:0, floors:0, bank:0, total:0, opts:null, busy:false, collapsed:false };
+  drawTower(subjectId);
+}
+function drawTower(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !TW) return;
+  if(TW.floors >= 8){
+    TW.total += TW.bank;
+    root.innerHTML = winScreen(t('ok'), t('mq_score', TW.total)) +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderTower(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  if(TW.idx >= TW.qs.length) TW.idx = 0;
+  const q = TW.qs[TW.idx];
+  if(!TW.opts) TW.opts = [q.a, ...TW.answers.filter(a=>a!==q.a).sort(()=>Math.random()-0.5).slice(0,3)].sort(()=>Math.random()-0.5);
+  TW.busy = false;
+  const blocks = Array.from({length:TW.floors}, (_,i)=>`<div class="tw-block">${(i+1)*100}</div>`).join('');
+  root.innerHTML = `
+    <div class="scoreboard" style="text-align:center">${t('tw_floor', TW.floors, TW.bank)} · ${t('mq_score', TW.total)}</div>
+    <div class="tw-wrap">
+      <div class="tw-stack" id="tw-stack">${blocks}</div>
+      <div class="tw-main">
+        ${qImg(q)}<div class="mq-q" id="tw-q">${esc(q.q)}</div>
+        <div class="mq-opts">${TW.opts.map((o,i)=>`<button type="button" class="mq-opt" id="tw-opt-${i}" onclick="twAnswer('${subjectId}',${i})"><b>${['A','B','C','D'][i]}</b><span>${esc(o)}</span></button>`).join('')}</div>
+        ${TW.bank>0 ? `<div style="text-align:center;margin-top:14px"><button type="button" class="btn ok" onclick="twBank('${subjectId}')">💰 ${t('tw_bank', TW.bank)}</button></div>` : ''}
+        <div class="feedback" id="tw-fb" aria-live="polite"></div>
+      </div>
+    </div>`;
+}
+function twAnswer(subjectId, idx){
+  if(!TW || TW.busy) return;
+  TW.busy = true;
+  const q = TW.qs[TW.idx], rightIdx = TW.opts.indexOf(q.a), ok = idx===rightIdx;
+  TW.opts.forEach((_,i)=>{
+    const b = document.getElementById('tw-opt-'+i); if(!b) return;
+    b.disabled = true;
+    if(i===rightIdx) b.classList.add('right');
+    else if(i===idx) b.classList.add('wrong');
+  });
+  const fb = document.getElementById('tw-fb');
+  if(ok){
+    sfxCorrect();
+    TW.floors++;
+    TW.bank += TW.floors * 100;
+    if(fb){ fb.textContent = t('ok'); fb.className = 'feedback ok'; }
+  } else {
+    sfxBoom();
+    shakeFx(document.getElementById('tw-stack'));
+    TW.floors = 0; TW.bank = 0;
+    if(fb){ fb.textContent = `${t('tw_boom')} ${t('bad', q.a)}`; fb.className = 'feedback bad'; }
+    award(0);
+  }
+  TW.idx++; TW.opts = null;
+  twTimer = setTimeout(()=>drawTower(subjectId), 1200);
+}
+function twBank(subjectId){
+  if(!TW || TW.busy || !TW.bank) return;
+  sfxWin();
+  TW.total += TW.bank;
+  award(TW.bank);
+  TW.floors = 0; TW.bank = 0; TW.opts = null; TW.idx++;
+  drawTower(subjectId);
+}
+
+/* ================= 4 CLUES (4 imkoniyat) ================= */
+let CL = null, clTimer = null;
+function renderClues(root, subjectId){
+  clearTimeout(clTimer);
+  const pairs = getGameData(subjectId, 'memory');
+  if(!pairs || !pairs.length){ root.innerHTML = emptyState(); return; }
+  const pool = pairs.filter(p=>p && p.term && String(p.term).trim().length>=2).sort(()=>Math.random()-0.5).slice(0,6);
+  if(!pool.length){ root.innerHTML = emptyState(); return; }
+  CL = { pool, idx:0, revealed:1, score:0, busy:false };
+  drawClues(subjectId);
+}
+function clMask(term, rev){
+  const w = String(term).trim().toUpperCase();
+  if(rev < 3) return [...w].map(c=>c===' '?'  ':'_').join(' ');
+  const mid = Math.floor(w.length/2);
+  return [...w].map((c,i)=>c===' ' ? '  ' : (i===0 || i===w.length-1 || (rev>=4 && i===mid)) ? c : '_').join(' ');
+}
+function drawClues(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !CL) return;
+  if(CL.idx >= CL.pool.length){
+    root.innerHTML = winScreen(t('sc_done'), t('mq_score', CL.score)) +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderClues(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  const pair = CL.pool[CL.idx], pts = [300,200,100,50][CL.revealed-1] || 50;
+  const term = String(pair.term).trim();
+  const clues = [
+    t('cl_len', term.replace(/\s+/g,'').length),
+    pair.def || '—',
+    clMask(term, 3),
+    clMask(term, 4)
+  ];
+  CL.busy = false;
+  root.innerHTML = `
+    <div class="sc-wrap">
+      <div class="scoreboard">${CL.idx+1} / ${CL.pool.length} · ${t('mq_score', CL.score)} · ${t('points_n', pts)}</div>
+      ${qImg(pair)}
+      <div class="hm-word" style="font-size:24px;font-weight:800;letter-spacing:.12em">${esc(clMask(term, CL.revealed))}</div>
+      <div class="cl-list">
+        ${clues.map((c,i)=>`<div class="cl-item${i>=CL.revealed?' locked':''}">
+          <span>${i<CL.revealed ? esc(c) : `#${i+1}`}</span>
+          ${i===CL.revealed ? `<button type="button" class="btn ghost sm" onclick="clReveal('${subjectId}')">${t('cl_open')}</button>` : ''}
+        </div>`).join('')}
+      </div>
+      <form class="cl-input" onsubmit="clCheck('${subjectId}');return false">
+        <input id="cl-ans" placeholder="${esc(t('cl_ph'))}" autocomplete="off">
+        <button type="submit" class="btn">${t('cl_check')}</button>
+      </form>
+      <div class="sc-actions">
+        <button type="button" class="btn ok sm" onclick="clSolved('${subjectId}')">✓ ${t('cl_found', pts)}</button>
+        <button type="button" class="btn ghost sm" onclick="clNext('${subjectId}')">⏭️ ${t('sc_skip')}</button>
+      </div>
+      <div class="feedback" id="cl-fb" aria-live="polite"></div>
+    </div>`;
+}
+function clReveal(subjectId){ if(!CL || CL.busy) return; sfxClick(); CL.revealed = Math.min(4, CL.revealed+1); drawClues(subjectId); }
+function clCheck(subjectId){
+  if(!CL || CL.busy) return;
+  const inp = document.getElementById('cl-ans'); if(!inp) return;
+  const guess = inp.value.trim().toUpperCase(), target = String(CL.pool[CL.idx].term).trim().toUpperCase();
+  if(!guess) return;
+  if(guess === target) clSolved(subjectId);
+  else {
+    sfxWrong(); shakeFx(inp);
+    const fb = document.getElementById('cl-fb');
+    if(fb){ fb.textContent = t('bad', '...'); fb.className = 'feedback bad'; }
+  }
+}
+function clSolved(subjectId){
+  if(!CL || CL.busy) return;
+  CL.busy = true;
+  const pts = [300,200,100,50][CL.revealed-1] || 50;
+  CL.score += pts;
+  sfxCorrect();
+  const fb = document.getElementById('cl-fb');
+  if(fb){ fb.textContent = `${t('ok')} +${pts}`; fb.className = 'feedback ok'; }
+  award(pts);
+  clTimer = setTimeout(()=>clNext(subjectId), 1000);
+}
+function clNext(subjectId){ if(!CL) return; CL.idx++; CL.revealed = 1; drawClues(subjectId); }
+
+/* ================= MINI CROSSWORD (Krossvord) ================= */
+let CW = null;
+function cwBuild(pairs){
+  const words = pairs.map(p=>({ w:String(p.term||'').trim().toUpperCase().replace(/[^A-ZА-ЯЁЎҚҒҲ']/g,''), def:p.def||'' }))
+    .filter(x=>x.w.length>=3 && x.w.length<=11)
+    .sort((a,b)=>b.w.length-a.w.length).slice(0,6);
+  if(!words.length) return null;
+  const N = 13, grid = Array.from({length:N},()=>Array(N).fill(null));
+  const placed = [];
+  const putWord = (item, r, c, dir) => {
+    for(let i=0;i<item.w.length;i++) grid[r+(dir==='V'?i:0)][c+(dir==='H'?i:0)] = item.w[i];
+    placed.push({ ...item, r, c, dir });
+  };
+  const canPlace = (w, r, c, dir) => {
+    if(r<0 || c<0 || (dir==='H' && c+w.length>N) || (dir==='V' && r+w.length>N)) return false;
+    let inter = 0;
+    for(let i=0;i<w.length;i++){
+      const rr = r+(dir==='V'?i:0), cc = c+(dir==='H'?i:0);
+      const cur = grid[rr][cc];
+      if(cur && cur!==w[i]) return false;
+      if(cur===w[i]) inter++;
+      if(!cur){
+        if(dir==='H' && ((rr>0 && grid[rr-1][cc]) || (rr<N-1 && grid[rr+1][cc]))) return false;
+        if(dir==='V' && ((cc>0 && grid[rr][cc-1]) || (cc<N-1 && grid[rr][cc+1]))) return false;
+      }
+    }
+    const br = r-(dir==='V'?1:0), bc = c-(dir==='H'?1:0);
+    const ar = r+(dir==='V'?w.length:0), ac = c+(dir==='H'?w.length:0);
+    if(br>=0 && bc>=0 && grid[br][bc]) return false;
+    if(ar<N && ac<N && grid[ar][ac]) return false;
+    return inter > 0;
+  };
+  putWord(words[0], 6, Math.max(0, Math.floor((N-words[0].w.length)/2)), 'H');
+  for(let wi=1;wi<words.length;wi++){
+    const item = words[wi]; let done = false;
+    for(const p of placed){
+      if(done) break;
+      const dir = p.dir==='H' ? 'V' : 'H';
+      for(let pi=0;pi<p.w.length && !done;pi++){
+        for(let ci=0;ci<item.w.length && !done;ci++){
+          if(p.w[pi]!==item.w[ci]) continue;
+          const r = p.dir==='H' ? p.r-ci : p.r+pi;
+          const c = p.dir==='H' ? p.c+pi : p.c-ci;
+          if(canPlace(item.w, r, c, dir)){ putWord(item, r, c, dir); done = true; }
+        }
+      }
+    }
+  }
+  let r0=N,r1=0,c0=N,c1=0;
+  for(let r=0;r<N;r++) for(let c=0;c<N;c++) if(grid[r][c]){ r0=Math.min(r0,r); r1=Math.max(r1,r); c0=Math.min(c0,c); c1=Math.max(c1,c); }
+  const rows = r1-r0+1, cols = c1-c0+1;
+  const cells = {};
+  for(let r=r0;r<=r1;r++) for(let c=c0;c<=c1;c++) if(grid[r][c]) cells[`${r-r0}-${c-c0}`] = { ans:grid[r][c], val:'', num:0 };
+  placed.forEach((p,i)=>{ p.r-=r0; p.c-=c0; p.num=i+1; if(cells[`${p.r}-${p.c}`] && !cells[`${p.r}-${p.c}`].num) cells[`${p.r}-${p.c}`].num = p.num; });
+  return { rows, cols, cells, placed };
+}
+function renderCrossword(root, subjectId){
+  const pairs = getGameData(subjectId, 'memory');
+  const cw = pairs && pairs.length ? cwBuild(pairs) : null;
+  if(!cw){ root.innerHTML = emptyState(); return; }
+  CW = cw;
+  drawCrossword(subjectId);
+}
+function drawCrossword(subjectId, marks){
+  const root = document.getElementById('game-root'); if(!root || !CW) return;
+  const keys = Object.keys(CW.cells);
+  if(keys.every(k=>CW.cells[k].val===CW.cells[k].ans)){
+    award(200);
+    root.innerHTML = winScreen(t('cw_done'), '') +
+      `<div style="text-align:center"><button type="button" class="btn" onclick="renderCrossword(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>`;
+    return;
+  }
+  let gridHTML = '';
+  for(let r=0;r<CW.rows;r++) for(let c=0;c<CW.cols;c++){
+    const k = `${r}-${c}`, cell = CW.cells[k];
+    if(!cell){ gridHTML += `<div></div>`; continue; }
+    const cls = marks && marks[k] ? ' '+marks[k] : '';
+    gridHTML += `<div class="cw-cell">${cell.num?`<span class="cw-num">${cell.num}</span>`:''}<input maxlength="1" class="${cls}" data-k="${k}" value="${esc(cell.val)}" oninput="cwInput('${subjectId}','${k}',this.value)"></div>`;
+  }
+  const across = CW.placed.filter(p=>p.dir==='H'), down = CW.placed.filter(p=>p.dir==='V');
+  root.innerHTML = `
+    <div class="cw-wrap">
+      <div class="cw-grid" style="grid-template-columns:repeat(${CW.cols},34px)">${gridHTML}</div>
+      <div class="cw-clues">
+        ${across.length ? `<h4>${t('cw_across')}</h4>` + across.map(p=>`<div><b>${p.num}.</b> ${esc(p.def)} (${p.w.length})</div>`).join('') : ''}
+        ${down.length ? `<h4 style="margin-top:8px">${t('cw_down')}</h4>` + down.map(p=>`<div><b>${p.num}.</b> ${esc(p.def)} (${p.w.length})</div>`).join('') : ''}
+        <div class="sc-actions" style="justify-content:flex-start;margin-top:12px">
+          <button type="button" class="btn sm" onclick="cwCheck('${subjectId}')">${t('cw_check')}</button>
+          <button type="button" class="btn ghost sm" onclick="cwHint('${subjectId}')">💡 ${t('cw_hint')}</button>
+        </div>
+      </div>
+    </div>`;
+}
+function cwInput(subjectId, k, v){
+  if(!CW || !CW.cells[k]) return;
+  CW.cells[k].val = v.trim().toUpperCase().slice(0,1);
+  if(Object.keys(CW.cells).every(x=>CW.cells[x].val===CW.cells[x].ans)){ sfxCorrect(); drawCrossword(subjectId); }
+}
+function cwCheck(subjectId){
+  if(!CW) return;
+  const marks = {}; let allOk = true;
+  Object.keys(CW.cells).forEach(k=>{
+    const c = CW.cells[k];
+    if(!c.val){ allOk = false; return; }
+    if(c.val===c.ans) marks[k] = 'ok';
+    else { marks[k] = 'bad'; allOk = false; }
+  });
+  (allOk ? sfxCorrect : sfxWrong)();
+  drawCrossword(subjectId, marks);
+}
+function cwHint(subjectId){
+  if(!CW) return;
+  const empty = Object.keys(CW.cells).filter(k=>CW.cells[k].val!==CW.cells[k].ans);
+  if(!empty.length) return;
+  const k = empty[Math.floor(Math.random()*empty.length)];
+  sfxClick();
+  CW.cells[k].val = CW.cells[k].ans;
+  drawCrossword(subjectId);
 }
 /* ================= SAVOL MUHARRIRI ================= */
 const val = id => document.getElementById(id).value.trim();
