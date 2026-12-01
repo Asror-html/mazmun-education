@@ -867,7 +867,13 @@ const CONTENT = {
 };
 
 
+const GEM_SVG = {
+  millionaire:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4"/><circle cx="12" cy="17" r=".8" fill="currentColor"/>',
+  scramble:'<path d="M4 7h6M7 4v16M14 10h6l-6 7h6"/>',
+  bomb:'<circle cx="11" cy="13" r="7"/><path d="M16 8l3-3M19 5l1 1M14 5l1 2"/>'
+};
 function gem(id, size){
+  if(GEM_SVG[id]) return `<span class="ico-wrap" style="width:${size}px;height:${size}px;display:inline-flex;align-items:center;justify-content:center"><svg width="${Math.round(size*.72)}" height="${Math.round(size*.72)}" viewBox="0 0 24 24" fill="none" stroke="var(--icon,#fff)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GEM_SVG[id]}</svg></span>`;
   const u = `url(icons/${id}.png)`;
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
