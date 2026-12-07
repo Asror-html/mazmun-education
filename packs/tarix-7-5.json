@@ -1,0 +1,304 @@
+{
+ "id": "tarix-7-5",
+ "subject": "tarix",
+ "title": "7-sinf · Saljuqiylar va Xorazmshohlar",
+ "quizbattle": {
+  "categories": [
+   "Qoraxoniylar madaniyati",
+   "Saljuqiylar",
+   "Xorazmshohlar",
+   "Xorazmshohlar · 2"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Qoraxoniylar madaniyati-100": {
+    "q": "«Qutadg'u bilig» asarining muallifi kim?",
+    "a": "Yusuf Xos Hojib"
+   },
+   "Qoraxoniylar madaniyati-200": {
+    "q": "«Devonu lug'otit-turk» asarini XI asrda kim yozgan?",
+    "a": "Mahmud Qoshg'ariy"
+   },
+   "Qoraxoniylar madaniyati-300": {
+    "q": "Qoraxoniylar davrida Buxoroda bunyod etilgan mashhur minora qaysi?",
+    "a": "Minorai kalon"
+   },
+   "Saljuqiylar-100": {
+    "q": "Saljuqiylar nomi qaysi shaxs ismidan olingan?",
+    "a": "Saljuq"
+   },
+   "Saljuqiylar-200": {
+    "q": "1040-yilda saljuqiylar g'aznaviylarni qayerda mag'lub etgan?",
+    "a": "Dandanaqonda"
+   },
+   "Saljuqiylar-300": {
+    "q": "Saljuqiylarning mashhur vaziri Nizomulmulkning asl ismi nima va u qaysi asarni yozgan?",
+    "a": "Abu Ali Xasan ibn at-Tusiy; «Siyosatnoma» («Siyar ulmuluk»)"
+   },
+   "Xorazmshohlar-100": {
+    "q": "Xorazmshohlar davlatining asosiy poytaxti qaysi shahar edi?",
+    "a": "Gurganch (Urganch)"
+   },
+   "Xorazmshohlar-200": {
+    "q": "Anushteginiylar sulolasi asoschisi Anushtegin qaysi saljuqiy sultonning xizmatchisi bo'lgan?",
+    "a": "Malikshohning"
+   },
+   "Xorazmshohlar-300": {
+    "q": "Saljuqiylarga qaramlikdan bosh torta boshlagan, o'z nomida tanga zarb qilgan xorazmshoh kim?",
+    "a": "Otsiz"
+   },
+   "Xorazmshohlar · 2-100": {
+    "q": "Xorazmshohlar davlatida bozordagi tartib va o'lchov to'g'riligini kim nazorat qilgan?",
+    "a": "Muhtasib"
+   },
+   "Xorazmshohlar · 2-200": {
+    "q": "Alovuddin Muhammad qaysi yillarda hukmronlik qilgan?",
+    "a": "1200–1220-yillarda"
+   },
+   "Xorazmshohlar · 2-300": {
+    "q": "Sulton Muhammad Xorazmshohning onasi kim bo'lgan va u qanday laqab olgan?",
+    "a": "Turkon xotun; «Jahon hokimi»"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Yusuf Xos Hojib «Qutadg'u bilig» asarini qaysi shaharda tugatgan va qaysi hukmdorga taqdim etgan?",
+   "a": "Qoshg'arda; Mashriq maliki Tavg'achxonga"
+  },
+  {
+   "q": "Qoraxoniylar davrida Surxondaryoda qaysi minora qurilgan?",
+   "a": "Jarqo'rg'on minorasi"
+  },
+  {
+   "q": "Mahmud Qoshg'ariy asarida qanday xarita chizgan?",
+   "a": "Doira shaklidagi dunyo xaritasi"
+  },
+  {
+   "q": "Saljuqiylar dastlab qaysi hududda ko'chmanchi hayot kechirgan?",
+   "a": "Janubiy Qozog'iston yaylovlarida, Sirdaryoning o'rta oqimida"
+  },
+  {
+   "q": "Saljuqiylar saltanati qaysi asr boshida sharqiy va g'arbiy qismga bo'linib ketgan?",
+   "a": "XII asr boshlarida"
+  },
+  {
+   "q": "Saljuqiylar davlatida oliy hukmdor qanday unvon olgan?",
+   "a": "Sulton (Sulton ul-a'zam)"
+  },
+  {
+   "q": "Umar Xayyom Nizomulmulk davrida qaysi ishga rahbarlik qilgan?",
+   "a": "Shamsiy taqvimni (kalendar) isloh qilish"
+  },
+  {
+   "q": "Saljuqiylar davrida eng yuqori pul birligi qaysi tanga edi?",
+   "a": "Sof oltindan zarb etilgan dinor (qizil dinor)"
+  },
+  {
+   "q": "Anushtegin qaysi yili Xorazm hokimi etib tayinlangan (taxminan)?",
+   "a": "Taxminan 1077-yilda"
+  },
+  {
+   "q": "Takash hukmronligi qaysi yillarga to'g'ri keladi?",
+   "a": "1172–1200-yillar"
+  },
+  {
+   "q": "Xorazmshoh Muhammad qaysi davlatni Movarounnahrdan haydab chiqargan?",
+   "a": "Qoraxitoylarni"
+  },
+  {
+   "q": "Xorazmshoh Muhammad Bag'dod yurishini nima uchun to'xtatgan?",
+   "a": "Hulvon viloyatida qor va qattiq sovuq tufayli"
+  },
+  {
+   "q": "Sulton Muhammad qaysi shaharni o'z poytaxti deb e'lon qilgan?",
+   "a": "Samarqandni"
+  },
+  {
+   "q": "Mo'g'ul sarkardasi Subutoy Turkon xotunni qaysi qal'ada qamal qilgan?",
+   "a": "Ilol qal'asida"
+  },
+  {
+   "q": "Xorazmshohlar davlatida bosh vazir boshchiligidagi hukumat idorasi qanday nomlangan?",
+   "a": "«Oliy toj faxriy majlisi»"
+  },
+  {
+   "q": "Gurganch binokorligida qaysi yog'ochdan keng foydalanilgan va nega?",
+   "a": "Majnuntol; yengil va zilzilaga chidamli bo'lgani uchun"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Qutadg'u bilig",
+   "def": "Yusuf Xos Hojibning turkiy xalqlar durdonasi hisoblangan asari"
+  },
+  {
+   "term": "Devonu lug'otit-turk",
+   "def": "Mahmud Qoshg'ariyning XI asrda yozilgan turkiy tillar lug'ati"
+  },
+  {
+   "term": "Minorai kalon",
+   "def": "Qoraxoniylar davrida Buxoroda qurilgan mashhur minora"
+  },
+  {
+   "term": "Jarqo'rg'on minorasi",
+   "def": "Surxondaryodagi qoraxoniylar davri minorasi"
+  },
+  {
+   "term": "Saljuq",
+   "def": "Saljuqiylar sulolasi nomi olingan o'g'uz sardori"
+  },
+  {
+   "term": "Dandanaqon",
+   "def": "1040-yilda saljuqiylar g'aznaviylarni yengib chiqqan joy"
+  },
+  {
+   "term": "Sulton Sanjar",
+   "def": "Saljuqiylarning sharqiy qismidagi eng qudratli sultoni"
+  },
+  {
+   "term": "Siyosatnoma",
+   "def": "Nizomulmulkning davlat boshqaruvi haqidagi asari"
+  },
+  {
+   "term": "Nizomiya",
+   "def": "Nizomulmulk Bag'dod, Basra va Isfahonda qurdirgan madrasalar"
+  },
+  {
+   "term": "Umar Xayyom",
+   "def": "Taqvim islohotiga rahbarlik qilgan yulduzshunos, matematik va to'rtliklar ustasi"
+  },
+  {
+   "term": "Anushtegin",
+   "def": "Xorazmshohlar (anushteginiylar) sulolasining asoschisi"
+  },
+  {
+   "term": "Takash",
+   "def": "1172–1200-yillarda hukmronlik qilgan xorazmshoh"
+  },
+  {
+   "term": "Alovuddin Muhammad",
+   "def": "1200–1220-yillarda hukmronlik qilgan xorazmshoh, qoraxitoylarni haydagan"
+  },
+  {
+   "term": "Turkon xotun",
+   "def": "Muhammad Xorazmshohning onasi, «Jahon hokimi» laqabli"
+  },
+  {
+   "term": "Muhtasib",
+   "def": "Bozordagi tartib va o'lchov to'g'riligini nazorat qilgan amaldor"
+  },
+  {
+   "term": "Etnik jarayon",
+   "def": "Kelib chiqishi yaqin qabila va elatlarning asrlar davomida qo'shilib borishi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Yusuf Xos Hojib Bolasog'unda tug'ilgan",
+   "a": true
+  },
+  {
+   "q": "Mahmud Qoshg'ariy «Qutadg'u bilig» asarini yozgan",
+   "a": false
+  },
+  {
+   "q": "Minorai kalon Samarqandda qurilgan",
+   "a": false
+  },
+  {
+   "q": "Saljuqiylar g'aznaviylarni Dandanaqon yonida mag'lub etgan",
+   "a": true
+  },
+  {
+   "q": "Saljuqiylar Bag'dodni egallagan",
+   "a": true
+  },
+  {
+   "q": "Alp Arslon Vizantiya podshosi Roman IV Diogenni yengib, saljuqiylarning Kichik Osiyoda o'rnashishiga zamin yaratgan",
+   "a": true
+  },
+  {
+   "q": "Saljuqiylar saltanati XII asr boshlarida sharqiy va g'arbiy qismlarga bo'lingan",
+   "a": true
+  },
+  {
+   "q": "«Siyosatnoma»ning muallifi Umar Xayyom",
+   "a": false
+  },
+  {
+   "q": "Nizomulmulk qurdirgan madrasalar «Nizomiya» deb atalgan",
+   "a": true
+  },
+  {
+   "q": "Saljuqiylar davrida chek va naqd pulsiz muomala tizimi qo'llanilmagan",
+   "a": false
+  },
+  {
+   "q": "Anushteginiylar sulolasi Xorazmdan chiqib, saltanat darajasiga erishgan",
+   "a": true
+  },
+  {
+   "q": "Otsiz Sulton Sanjarga to'liq itoat etib, hech qachon qarshilik ko'rsatmagan",
+   "a": false
+  },
+  {
+   "q": "Takash 1172–1200-yillarda hukmronlik qilgan",
+   "a": true
+  },
+  {
+   "q": "Alovuddin Muhammad Movarounnahrdan qoraxitoylarni haydab chiqargan",
+   "a": true
+  },
+  {
+   "q": "Xorazmshoh Muhammad Samarqandni o'z poytaxti deb e'lon qilgan",
+   "a": true
+  },
+  {
+   "q": "Xorazmshoh Muhammadning bosh vazir lavozimi Chingizxon bosqini arafasida bekor qilingan",
+   "a": true
+  },
+  {
+   "q": "Turkon xotun qang'li urug'idan bo'lgan va saltanat ishlarida yetakchi mavqega ega edi",
+   "a": true
+  },
+  {
+   "q": "Turkon xotun Qoraqurumga olib ketilgan",
+   "a": true
+  },
+  {
+   "q": "Urganch binolarida majnuntol yog'ochidan foydalanilgan",
+   "a": true
+  },
+  {
+   "q": "O'zbek xalqi etnogenezida faqat turkiy qabilalar qatnashgan, mahalliy aholi emas",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1040,
+   "event": "Saljuqiylar Dandanaqonda g'aznaviylarni mag'lub etdi"
+  },
+  {
+   "year": 1077,
+   "event": "Anushtegin Xorazm hokimi etib tayinlandi (taxminan)"
+  },
+  {
+   "year": 1097,
+   "event": "Xorazm hokimligi Anushtegin o'g'li Qutbiddin Muhammadga o'tdi"
+  },
+  {
+   "year": 1172,
+   "event": "Takash xorazmshoh bo'ldi (1172–1200)"
+  },
+  {
+   "year": 1200,
+   "event": "Alovuddin Muhammad xorazmshoh bo'ldi (1200–1220)"
+  }
+ ]
+}

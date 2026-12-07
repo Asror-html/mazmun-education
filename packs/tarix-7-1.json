@@ -1,0 +1,313 @@
+{
+ "id": "tarix-7-1",
+ "subject": "tarix",
+ "title": "7-sinf · IV–VII asrlar: Xorazm, eftaliylar, Turk xoqonligi",
+ "quizbattle": {
+  "categories": [
+   "Ilk o'rta asrlar davlatlari",
+   "Ilk o'rta asrlar davlatlari · 2",
+   "Eftaliylar",
+   "Turk xoqonligi",
+   "Turk xoqonligi · 2"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Ilk o'rta asrlar davlatlari-100": {
+    "q": "Xorazmda III–X asrlarda hukmronlik qilgan xorazmshohlar sulolasi qanday nomlangan?",
+    "a": "Afrig'iylar"
+   },
+   "Ilk o'rta asrlar davlatlari-200": {
+    "q": "Xorazmshoh Afrig' o'z qarorgohini qaysi shaharga ko'chirgan va qachon?",
+    "a": "Kat shahriga, milodiy 305-yilda"
+   },
+   "Ilk o'rta asrlar davlatlari-300": {
+    "q": "Xorazm davlatining dastlabki poytaxti qaysi shahar xarobasi o'rnida bo'lgan?",
+    "a": "Tuproqqal'a (hozirgi Qoraqalpog'iston, Ellikqal'a tumani)"
+   },
+   "Ilk o'rta asrlar davlatlari · 2-100": {
+    "q": "Xioniylarni G'arb tarixchilari qanday atashgan?",
+    "a": "«Oq xunnlar»"
+   },
+   "Ilk o'rta asrlar davlatlari · 2-200": {
+    "q": "Kidariy davlatining poytaxti qaysi shahar edi?",
+    "a": "Balx"
+   },
+   "Ilk o'rta asrlar davlatlari · 2-300": {
+    "q": "456-yilda kidariylar qaysi davlat bilan to'qnashib, yengilgan?",
+    "a": "Eron sosoniylari bilan"
+   },
+   "Eftaliylar-100": {
+    "q": "Eftaliylar davlatining dastlabki poytaxtlari qaysi shaharlar bo'lgan?",
+    "a": "Buxoro yaqinidagi Poykent va Varaxsha"
+   },
+   "Eftaliylar-200": {
+    "q": "Eftaliylar davlatida oliy hukmdor qanday atalgan?",
+    "a": "Sho (shoh)"
+   },
+   "Eftaliylar-300": {
+    "q": "484-yilda eftaliylarga qarshi urushda halok bo'lgan sosoniylar shohi kim?",
+    "a": "Pero'z"
+   },
+   "Turk xoqonligi-100": {
+    "q": "Turk xoqonligining asoschisi kim?",
+    "a": "Bumin (Yabg'u xoqon)"
+   },
+   "Turk xoqonligi-200": {
+    "q": "Turk xoqonligi qaysi asrning oxirlarida ikkiga bo'linib ketdi va qaysi xoqonliklarga?",
+    "a": "VI asrning 80-yillari oxirlarida Sharqiy va G'arbiy turk xoqonligiga"
+   },
+   "Turk xoqonligi-300": {
+    "q": "Buxoroda turk xoqonligi davrida dehqonlarga qarshi qo'zg'olonni kim boshlagan?",
+    "a": "Abruy"
+   },
+   "Turk xoqonligi · 2-100": {
+    "q": "Turk xoqonligida Buxoro hokimi qanday unvon bilan atalgan?",
+    "a": "Xudot"
+   },
+   "Turk xoqonligi · 2-200": {
+    "q": "Turk xoqonligida Xorazm hukmdori qanday atalgan?",
+    "a": "Xorazmshoh"
+   },
+   "Turk xoqonligi · 2-300": {
+    "q": "Turk xoqonligida Ustrushona va Choch hukmdorlari qanday unvonlar bilan atalgan?",
+    "a": "Ustrushonada — afshin, Chochda — tudun"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Ilk o'rta asrlarda «qishloq hokimlari» deb atalgan yirik yer egalari kimlar?",
+   "a": "Dehqonlar"
+  },
+  {
+   "q": "Ilk o'rta asrlarda erkin ziroatchilar tabaqasi qanday atalgan?",
+   "a": "Kashovarzlar"
+  },
+  {
+   "q": "Dehqon mulkini qo'riqlovchi harbiy posbonlar qanday atalgan?",
+   "a": "Chokarlar"
+  },
+  {
+   "q": "Xorazmning hukmronlik ramzlari qaysi qushlar bo'lgan?",
+   "a": "Burgut va lochin"
+  },
+  {
+   "q": "Xorazmda VIII asrgacha qaysi dinning ta'siri kuchli bo'lgan?",
+   "a": "Zardushtiylik"
+  },
+  {
+   "q": "Zardushtiylik ibodatxonalarida diniy marosimlarni bajaruvchi ruhoniylar kimlar?",
+   "a": "Mobadlar"
+  },
+  {
+   "q": "Kidariylar nomi qaysi hukmdor ismidan olingan?",
+   "a": "Kidar"
+  },
+  {
+   "q": "Kidariylar tangalari qaysi yozuvda zarb etilgan?",
+   "a": "Braxmiy yozuvida"
+  },
+  {
+   "q": "Eftaliylar alifbosi qaysi yozuv asosida shakllangan va necha harfdan iborat bo'lgan?",
+   "a": "Baqtriya yozuvi asosida, 25 harfdan"
+  },
+  {
+   "q": "Eftaliylar davrida xalqaro savdo tili qaysi til bo'lgan?",
+   "a": "Sug'd tili"
+  },
+  {
+   "q": "Eftaliylar podshosi Katulf qaysi asarda tilga olinadi?",
+   "a": "Firdavsiyning «Shohnoma» asarida"
+  },
+  {
+   "q": "Turk xoqonligida «o'n ming suvoriyga ega» tuman boshi qanday atalgan?",
+   "a": "Shod"
+  },
+  {
+   "q": "Turk xoqonligida xoqon urug'iga mansub, yuqori daraja egalari qanday atalgan?",
+   "a": "Yabg'u"
+  },
+  {
+   "q": "Turkiylar qaysi hayvonni ilohiylashtirgan (totem)?",
+   "a": "Bo'rini"
+  },
+  {
+   "q": "Abruy qo'zg'olonini bostirish uchun turk xoqoni yuborgan o'g'li kim?",
+   "a": "Sheri Kishvar (El Arslon)"
+  },
+  {
+   "q": "Ajinatepadan topilgan, bo'yi 12 metrga yetadigan haykal kim haykali?",
+   "a": "Buddaning (hozir Dushanbedagi Milliy arxeologiya muzeyida)"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Dehqon",
+   "def": "Ilk o'rta asrlarda mulkdor tabaqa, qishloq hokimi"
+  },
+  {
+   "term": "Kashovarz",
+   "def": "Yer va suvdan iborat umumiy mulkka ega erkin ziroatchi (oddiy qo'shchi)"
+  },
+  {
+   "term": "Kadivar",
+   "def": "Qishloqning dehqonlarga qaram aholisi"
+  },
+  {
+   "term": "Chokar",
+   "def": "Dehqon mulkini qo'riqlovchi harbiy posbon"
+  },
+  {
+   "term": "Xubbi",
+   "def": "Xorazm afsonalaridagi suv ilohi"
+  },
+  {
+   "term": "Mobad",
+   "def": "Zardushtiylik ibodatxonasida diniy marosimlarni bajaruvchi ruhoniy"
+  },
+  {
+   "term": "Xioniylar",
+   "def": "G'arb tarixchilari «oq xunnlar» deb atagan turkiy qabilalar"
+  },
+  {
+   "term": "Kidariylar",
+   "def": "Toxariylar, Kidar hukmdor boshchiligidagi kushonlar avlodlari; poytaxti Balx"
+  },
+  {
+   "term": "Poykand",
+   "def": "Arab manbalarida «Savdogarlar shahri» deb atalgan Sug'd shahri"
+  },
+  {
+   "term": "Bumin",
+   "def": "Turk xoqonligining asoschisi, «Yabg'u xoqon» unvonini olgan"
+  },
+  {
+   "term": "Ashina",
+   "def": "Turk xoqonlari mansub bo'lgan xonadon"
+  },
+  {
+   "term": "Tangri",
+   "def": "Turkiylarning moviy osmon va ilohiy kuch timsoli bo'lgan oliy ilohi"
+  },
+  {
+   "term": "Malikshoh",
+   "def": "Toxariston hukmdorining unvoni"
+  },
+  {
+   "term": "Afshin",
+   "def": "Ustrushona hukmdorining unvoni"
+  },
+  {
+   "term": "Tudun",
+   "def": "Choch hukmdorining unvoni; xoqonning noibi"
+  },
+  {
+   "term": "Abruy",
+   "def": "Buxoroda turk xoqonligi davrida dehqonlarga qarshi qo'zg'olon boshlig'i"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Yevropada o'rta asrlarning boshlanishi Rim imperiyasining qulashi (476-yil) bilan bog'liq",
+   "a": true
+  },
+  {
+   "q": "O'rta asrlar Turon tarixida faqat XV asrdan boshlangan",
+   "a": false
+  },
+  {
+   "q": "Xorazmda III–X asrlarda Afrig'iylar sulolasi hukmronlik qilgan",
+   "a": true
+  },
+  {
+   "q": "Xorazmshoh Afrig' 305-yilda qarorgohini Kat shahriga ko'chirgan",
+   "a": true
+  },
+  {
+   "q": "Xorazmda islom dini kirib kelguniga qadar suv muqaddas hisoblangan",
+   "a": true
+  },
+  {
+   "q": "Xioniylar davlatining markazi Xorazm bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Kidariylar poytaxti Balx shahri bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Kidariylar 456-yilda sosoniylarni mag'lub etgan",
+   "a": false
+  },
+  {
+   "q": "Eftaliylar davlatining dastlabki poytaxtlari Poykent va Varaxsha bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Eftaliylar davlatida taxt faqat otadan o'g'ilga o'tgan",
+   "a": false
+  },
+  {
+   "q": "Sosoniylar shohi Pero'z 484-yilda eftaliylarga qarshi urushda halok bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Eftaliylar davrida qizlar ham otda yurish va kamondan o'q otishga o'rgatilgan",
+   "a": true
+  },
+  {
+   "q": "Darg'om kanali V asrda barpo etilgan yirik sug'orish tarmoqlaridan biri",
+   "a": true
+  },
+  {
+   "q": "Turk xoqonligi asoschisi Bumin Oltoy va Janubiy Sibirda yashagan qabilalarni birlashtirgan",
+   "a": true
+  },
+  {
+   "q": "Turk xoqonligi VI asrning 80-yillari oxirlarida ikkiga bo'lingan",
+   "a": true
+  },
+  {
+   "q": "Turk xoqonligida Buxoro hokimi «afshin» deb atalgan",
+   "a": false
+  },
+  {
+   "q": "Samarqandda Turk xoqonligi davrida «Turk qonunnomasi» amalda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Abruy qo'zg'oloni turk xoqoni yuborgan qo'shin tomonidan bostirilgan",
+   "a": true
+  },
+  {
+   "q": "Turkiylar o'limni bir hayotdan ikkinchisiga o'tish deb bilgan",
+   "a": true
+  },
+  {
+   "q": "Sug'd yozuvi o'ngdan chapga qarab yozilgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 305,
+   "event": "Xorazmshoh Afrig' qarorgohini Kat shahriga ko'chirdi"
+  },
+  {
+   "year": 456,
+   "event": "Kidariylar sosoniylardan yengildi"
+  },
+  {
+   "year": 484,
+   "event": "Sosoniylar shohi Pero'z eftaliylarga qarshi urushda halok bo'ldi"
+  },
+  {
+   "year": 568,
+   "event": "Turk elchisi Vizantiya imperatori huzurida bo'lib, eftaliylar haqida so'zladi"
+  }
+ ]
+}

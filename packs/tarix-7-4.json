@@ -1,0 +1,328 @@
+{
+ "id": "tarix-7-4",
+ "subject": "tarix",
+ "title": "7-sinf · Somoniylar, G'aznaviylar, Qoraxoniylar",
+ "quizbattle": {
+  "categories": [
+   "Somoniylar",
+   "Somoniylar · 2",
+   "G'aznaviylar va Qoraxoniylar",
+   "G'aznaviylar va Qoraxoniylar · 2"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Somoniylar-100": {
+    "q": "Somoniylar davlatining poytaxti qaysi shahar edi?",
+    "a": "Buxoro"
+   },
+   "Somoniylar-200": {
+    "q": "Ismoil Somoniy akasi Nasrni qaysi yilgi jangda mag'lub etgan?",
+    "a": "888-yilda"
+   },
+   "Somoniylar-300": {
+    "q": "Ismoil Somoniy qaysi safforiylar hukmdorini mag'lub etib, Xurosonni qo'lga kiritgan?",
+    "a": "Amr ibn Laysni"
+   },
+   "Somoniylar · 2-100": {
+    "q": "Somoniylar davlatida kumush dirhamlar qanday nomlar bilan yuritilgan?",
+    "a": "«Ismoiliy» va «Muhammadiy»"
+   },
+   "Somoniylar · 2-200": {
+    "q": "Somoniylarda davlat tasarrufidagi yerlar qanday atalgan?",
+    "a": "Mulki sultoniy"
+   },
+   "Somoniylar · 2-300": {
+    "q": "Registonda amir qasri qarshisida devonlar uchun saroy qurdirgan somoniy amiri kim?",
+    "a": "Nasr ibn Ahmad (Nasr II)"
+   },
+   "G'aznaviylar va Qoraxoniylar-100": {
+    "q": "G'aznaviylar davlatining poytaxti qaysi shahar bo'lgan?",
+    "a": "G'azna"
+   },
+   "G'aznaviylar va Qoraxoniylar-200": {
+    "q": "G'aznaviylar davlati asoschisi Alptegin kim bo'lgan?",
+    "a": "Somoniylarning sobiq quli, keyinchalik sarkarda va Xuroson hokimi"
+   },
+   "G'aznaviylar va Qoraxoniylar-300": {
+    "q": "1017-yilda Mahmud G'aznaviy Xorazmni qaysi shahar yonidagi jangda mag'lub etgan va qaysi olim G'aznaga olib ketilgan?",
+    "a": "Hazorasp yonida; Abu Rayhon Beruniy"
+   },
+   "G'aznaviylar va Qoraxoniylar · 2-100": {
+    "q": "Mahmud G'aznaviy qaysi shoirga Firdavsiy taxallusini bergan?",
+    "a": "Abul Qosim ismli fors shoiriga"
+   },
+   "G'aznaviylar va Qoraxoniylar · 2-200": {
+    "q": "Qoraxoniylar sulolasi qaysi hukmdor davrida islomni qabul qilgan?",
+    "a": "Sotuq Bug'roxon"
+   },
+   "G'aznaviylar va Qoraxoniylar · 2-300": {
+    "q": "1008-yilda Mahmud G'aznaviy qoraxoniylar qo'shinini yengganida nechta jang fili bo'lgan?",
+    "a": "500 ta"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Ismoil Somoniy qaysi yilda butun Movarounnahr hukmdoriga aylandi (matnga ko'ra)?",
+   "a": "892-yilda"
+  },
+  {
+   "q": "Ismoil Somoniy Farg'onaning qaysi yilida tug'ilgan?",
+   "a": "849-yilda"
+  },
+  {
+   "q": "Somoniylarda hojiblarning boshlig'i qanday atalgan?",
+   "a": "Hojib ul-hujob yoki hojibi buzruk"
+  },
+  {
+   "q": "Somoniylar davrida davlat xizmati uchun yirik mansabdorlarga in'om etilgan yer-suv mulki nima deyilgan?",
+   "a": "Iqto (egasi — muqto yoki iqtodor)"
+  },
+  {
+   "q": "Masjid, madrasa va xonaqohlar foydalanishi uchun berilgan yerlar qanday atalgan?",
+   "a": "Vaqf yerlari"
+  },
+  {
+   "q": "Shosh o'zining qaysi mahsulotlari bilan mashhur bo'lgan?",
+   "a": "Ko'nchilik mahsulotlari va charm mollari"
+  },
+  {
+   "q": "Buxoroning Zandana qishlog'ida to'qilgan mato qanday nom bilan mashhur edi?",
+   "a": "Zandanichi"
+  },
+  {
+   "q": "Savdogarlar pulini sarrofga topshirib olgan hujjat nima deb atalgan?",
+   "a": "Chek"
+  },
+  {
+   "q": "Ismoil Somoniy maqbarasi tashqi tomonlarining uzunligi taxminan necha metr?",
+   "a": "Taxminan 10 metr"
+  },
+  {
+   "q": "Termiz yaqinidagi qariyb 1000 yil avval qurilgan mashhur qal'a qaysi?",
+   "a": "Qirqqiz qal'asi"
+  },
+  {
+   "q": "Alptegin G'aznada qaysi yillarda noib bo'lgan?",
+   "a": "962–963-yillarda"
+  },
+  {
+   "q": "Mahmud G'aznaviyga Bag'dod xalifasi qanday faxriy unvon bergan?",
+   "a": "«Yamin ud-davla va amin ul-milla»"
+  },
+  {
+   "q": "Mahmud G'aznaviy qachon vafot etgan?",
+   "a": "1030-yilda"
+  },
+  {
+   "q": "G'aznaviylarda viloyat boshlig'i va shahar boshlig'i qanday atalgan?",
+   "a": "Viloyat boshlig'i — voliy, shahar boshlig'i — rais"
+  },
+  {
+   "q": "Qoraxoniylar nomi qaysi hukmdorning laqabiga nisbatan aytilgan deb taxmin qilinadi?",
+   "a": "Isfijob hokimi Bilgakul («Qora» laqabli)"
+  },
+  {
+   "q": "Qoraxoniylar davlatida viloyat (mulk)larni kimlar boshqargan?",
+   "a": "Takinlar (tegin)"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Hojib ul-hujob",
+   "def": "Somoniylar saroyida hojiblarning boshlig'i, oliy unvon"
+  },
+  {
+   "term": "Visoqboshi",
+   "def": "To'rt kishilik harbiy guruh boshlig'i"
+  },
+  {
+   "term": "Haylboshi",
+   "def": "Kichik qo'shin boshlig'i"
+  },
+  {
+   "term": "Iqto",
+   "def": "Xizmat evaziga berilgan katta yer-suv mulki (egasi — iqtodor, muqto)"
+  },
+  {
+   "term": "Vaqf",
+   "def": "Masjid, madrasa va xonaqohlar uchun ajratilgan yer yoki mulk"
+  },
+  {
+   "term": "Barzikor",
+   "def": "Yer egalaridan yer ijaraga olgan dehqon (qo'shchi)"
+  },
+  {
+   "term": "Fals",
+   "def": "Ichki bozorlarda ishlatilgan mis chaqa"
+  },
+  {
+   "term": "Dirham",
+   "def": "Xalqaro savdoda ishlatilgan kumush tanga"
+  },
+  {
+   "term": "Chortoq",
+   "def": "Ismoil Somoniy maqbarasi tegishli bo'lgan me'moriy kompozitsiya turi"
+  },
+  {
+   "term": "Alptegin",
+   "def": "Somoniylarning sobiq quli, G'aznaviylar davlatiga asos solgan sarkarda"
+  },
+  {
+   "term": "Sabuktegin",
+   "def": "Alptegin quli, G'azna noibi, Mahmud G'aznaviyning otasi"
+  },
+  {
+   "term": "Sipohsolor",
+   "def": "G'aznaviylar davlatida bosh qo'mondon"
+  },
+  {
+   "term": "Xutba",
+   "def": "Juma namozida hukmdor nomini aytib, uning haqiga duo o'qish"
+  },
+  {
+   "term": "Takin (tegin)",
+   "def": "Qoraxoniylarda viloyat (mulk) boshqargan sulola vakili"
+  },
+  {
+   "term": "Qoraxon",
+   "def": "Qoraxoniylar davlatini boshqargan buyuk xonning unvoni"
+  },
+  {
+   "term": "Xos hojib",
+   "def": "Qoraxoniylar tomonidan Yusuf va Mahmud Qoshg'ariyga berilgan unvon"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Ismoil Somoniy davlatining poytaxti Buxoro bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Ismoil Somoniy 888-yilgi jangda akasi Nasrni mag'lub etgan",
+   "a": true
+  },
+  {
+   "q": "Xalifa Ismoilga hukmdorlik yorlig'ini yuborishga majbur bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Somoniylar davlati o'n devon orqali idora qilingan",
+   "a": true
+  },
+  {
+   "q": "Somoniylar davrida kumush tangalar mis zarbxonalarda chiqarilgan",
+   "a": false
+  },
+  {
+   "q": "Iqtodorlar iqto berilgan hududlardagi soliqlarning bir qismini olish huquqiga ega bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Savdogarlar chek orqali pulni boshqa shaharda qaytarib olishlari mumkin bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Ismoil Somoniy maqbarasi Samarqandda joylashgan",
+   "a": false
+  },
+  {
+   "q": "Turondagi ilk madrasa Buxoroda bunyod etilgan",
+   "a": true
+  },
+  {
+   "q": "Somoniylar xizmatida turkiy qullar bo'lmagan",
+   "a": false
+  },
+  {
+   "q": "Alptegin somoniylarning sobiq quli bo'lib, keyin yirik sarkarda va Xuroson hokimi bo'lgan",
+   "a": true
+  },
+  {
+   "q": "G'aznaviylar davlati nomi poytaxt G'azna shahri nomidan olingan",
+   "a": true
+  },
+  {
+   "q": "Mahmud G'aznaviy Xurosonni butunlay somoniylardan ajratib olgan",
+   "a": true
+  },
+  {
+   "q": "Mahmud G'aznaviy 1017-yilda Xorazmni zabt etgan",
+   "a": true
+  },
+  {
+   "q": "Abu Rayhon Beruniy Mahmud G'aznaviy vafotidan keyin G'aznani tark etgan",
+   "a": false
+  },
+  {
+   "q": "Ibn Sino Mahmud G'aznaviy saroyida xizmat qilishni istamagan",
+   "a": true
+  },
+  {
+   "q": "Sayida Xotun Mahmud G'aznaviyning tahdidiga bo'ysunmagan va uning hayotida Rayga hujum bo'lmagan",
+   "a": true
+  },
+  {
+   "q": "Qoraxoniylar sulolasi Sotuq Bug'roxon davrida islomni qabul qilgan",
+   "a": true
+  },
+  {
+   "q": "X asr oxirida Somoniylar davlati o'rniga Qoraxoniylar va G'aznaviylar davlatlari vujudga kelgan",
+   "a": true
+  },
+  {
+   "q": "Qoraxoniylar davrida markazlashgan davlat tizimi mustahkamlangan, mulkchilik shakli bekor qilingan",
+   "a": false
+  },
+  {
+   "q": "Qoraxoniylar siyosiy markazi Bolosog'un va Qoshg'arda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Qoraxoniy Ibrohim Nasr Samarqanddagi shifoxonaga karvonsaroylarni vaqf qilgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 888,
+   "event": "Ismoil Somoniy jangda akasi Nasrni mag'lub etdi"
+  },
+  {
+   "year": 892,
+   "event": "Ismoil Somoniy butun Movarounnahr hukmdoriga aylandi"
+  },
+  {
+   "year": 962,
+   "event": "Alptegin G'azna noibi sifatida G'aznaviylar davlati asoslarini qo'ydi"
+  },
+  {
+   "year": 977,
+   "event": "Sabuktegin G'aznada hukmronlik qila boshladi (977–997)"
+  },
+  {
+   "year": 1005,
+   "event": "Qoraxoniylar Buxoro va Samarqandni o'z tasarrufiga kiritdi"
+  },
+  {
+   "year": 1008,
+   "event": "Mahmud G'aznaviy qoraxoniylar qo'shinini yakson qildi"
+  },
+  {
+   "year": 1017,
+   "event": "Mahmud G'aznaviy Xorazm qo'shinini Hazorasp yonida mag'lub etdi"
+  },
+  {
+   "year": 1030,
+   "event": "Mahmud G'aznaviy vafot etdi"
+  },
+  {
+   "year": 1066,
+   "event": "Qoraxoniy Ibrohim Nasr Samarqanddagi shifoxonaga karvonsaroylarni vaqf qildi"
+  }
+ ]
+}

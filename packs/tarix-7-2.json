@@ -1,0 +1,293 @@
+{
+ "id": "tarix-7-2",
+ "subject": "tarix",
+ "title": "7-sinf · Mahalliy hokimliklar, harbiy san'at va madaniyat",
+ "quizbattle": {
+  "categories": [
+   "Mahalliy hokimliklar",
+   "Mahalliy hokimliklar · 2",
+   "Harbiy san'at",
+   "Madaniyat (VI–VII asrlar)",
+   "Aralash 1"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Mahalliy hokimliklar-100": {
+    "q": "Toxaristonning poytaxti qaysi shahar edi?",
+    "a": "Balx"
+   },
+   "Mahalliy hokimliklar-200": {
+    "q": "Sug'dda podsho — ixshid hokimiyatini cheklab qo'ygan oliy organ qanday nomlangan?",
+    "a": "Oqsoqollar Kengashi"
+   },
+   "Mahalliy hokimliklar-300": {
+    "q": "G'arbiy Turk xoqonligida 618–630-yillarda boshqaruv islohotlarini o'tkazgan xoqon kim?",
+    "a": "To'n yabg'u"
+   },
+   "Mahalliy hokimliklar · 2-100": {
+    "q": "Choch (Toshkent vohasi) arablar tomonidan qanday atalgan?",
+    "a": "Shosh"
+   },
+   "Mahalliy hokimliklar · 2-200": {
+    "q": "Chochni xoqon nomidan boshqargan sulola qanday nomlangan?",
+    "a": "Teginlar sulolasi"
+   },
+   "Mahalliy hokimliklar · 2-300": {
+    "q": "To'n yabg'u qaram o'lkalarga yuborgan o'z vakillari qanday atalgan?",
+    "a": "Eltabarlar"
+   },
+   "Harbiy san'at-100": {
+    "q": "Turk xoqonligi qo'shinining asosiy qismini qaysi jangchilar tashkil etgan?",
+    "a": "Otliq jangchilar"
+   },
+   "Harbiy san'at-200": {
+    "q": "Arab adibi Johiz qaysi xalqni harbiy ishda ustun deb hisoblagan?",
+    "a": "Turklarni"
+   },
+   "Harbiy san'at-300": {
+    "q": "Turkiy suvoriylar tomonidan kashf etilgan qaysi buyum otliqlarga ot ustida mustahkam o'tirish imkonini bergan?",
+    "a": "Uzangi"
+   },
+   "Madaniyat (VI–VII asrlar)-100": {
+    "q": "Tariximizdan darak beruvchi eng qadimgi yozma manba qaysi?",
+    "a": "«Avesto»"
+   },
+   "Madaniyat (VI–VII asrlar)-200": {
+    "q": "Turkiy run (ko'k turk) yozuvi nechta harfdan iborat edi?",
+    "a": "38–40 ta"
+   },
+   "Madaniyat (VI–VII asrlar)-300": {
+    "q": "Qadimgi ko'kturk yozuvidagi qaysi mashhur bitiklar tilga olinadi?",
+    "a": "Kultegin va Bilga xoqon bitiklari (shuningdek To'nyuquq bitigi)"
+   },
+   "Aralash 1-100": {
+    "q": "O'rta asrlarda shaharlar qaysi uch qismdan iborat bo'lgan?",
+    "a": "Ko'handiz, shahriston, rabod"
+   },
+   "Aralash 1-200": {
+    "q": "Turk xoqonligida har bir tuman nechta suvoriydan iborat bo'lgan?",
+    "a": "O'n ming"
+   },
+   "Aralash 1-300": {
+    "q": "Buddaviylik o'quv maskanlari — viharalarda asosiy fan nima bo'lgan?",
+    "a": "Daxarma — diniy qonun-qoidalar va Xudoning mohiyati haqida ta'lim"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "V–VII asrlarda Turk xoqonligi bo'linib, nechtadan ortiq mustaqil hokimlik tashkil topgan?",
+   "a": "15 tadan ortiq"
+  },
+  {
+   "q": "Toxaristonda nechta tog' va tog'oldi viloyatlaridan iborat mustaqil hokimliklar bo'lgan?",
+   "a": "27 ta"
+  },
+  {
+   "q": "Qashqadaryo vohasidagi Kesh viloyatida nechta yirik mulk birlashgan edi?",
+   "a": "O'n bitta"
+  },
+  {
+   "q": "Sug'dning qaysi hayvonlari mashhur bo'lgan?",
+   "a": "Hisori qo'ylari va tulporlari"
+  },
+  {
+   "q": "Farg'ona tulpor otlari qanday nom bilan dong taratgan?",
+   "a": "«Samoviy otlar»"
+  },
+  {
+   "q": "Choch qaysi daryolar havzasida joylashgan?",
+   "a": "Chirchiq va Ohangaron"
+  },
+  {
+   "q": "G'arbiy Turk hukmdori To'n yabg'u o'z qarorgohini Choch yaqinidagi qaysi mavzega ko'chirgan?",
+   "a": "Mingbuloq"
+  },
+  {
+   "q": "Choch tangalarida qaysi G'arbiy Turk xoqonining nomi chekilgan?",
+   "a": "Tardu xoqon"
+  },
+  {
+   "q": "«Turon» atamasi dastlab qaysi asarda tilga olingan?",
+   "a": "«Avesto»da"
+  },
+  {
+   "q": "«Manoqib al-atrok» asarining muallifi kim?",
+   "a": "Arab adibi Johiz"
+  },
+  {
+   "q": "Turk xoqonligida tuman nishoni (tug'i) nimadan yasalgan?",
+   "a": "Uzun nayzaga bo'ri yoki boshqa hayvonning tilla suvi yuritilgan boshi va otning yoli o'rnatilgan"
+  },
+  {
+   "q": "Turk jangchilari qaysi harbiy taktikadan keng foydalanishgan?",
+   "a": "Yolg'ondan chekinish"
+  },
+  {
+   "q": "Xorazmda o'g'il bolalarga qaysi fanlardan bilim berilgan?",
+   "a": "O'qish, yozish, hisob-kitob, geografiya, zoologiya, botanika, astronomiya, muhandislik, tibbiyot va me'morchilik"
+  },
+  {
+   "q": "Sug'diy tilda hujjatlari yozilgan katta xristian jamoalari qanday oqim vakillari edi?",
+   "a": "Nestorianlar"
+  },
+  {
+   "q": "Haykaltaroshlik rivojiga qaysi din kuchli ta'sir ko'rsatgan?",
+   "a": "Buddaviylik"
+  },
+  {
+   "q": "Surxon vohasida joylashgan, devoriy suratlari mashhur yodgorlik qaysi?",
+   "a": "Bolaliktepa"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Eltabar",
+   "def": "To'n yabg'u tomonidan qaram o'lkalarga yuborilgan davlat boshqaruvchisi"
+  },
+  {
+   "term": "Tudun",
+   "def": "Soliq yig'imlari nozirlari; xoqonning noibi"
+  },
+  {
+   "term": "Tegin",
+   "def": "Shahzoda, taxt vorisi; Chochda hukmronlik qilgan sulola"
+  },
+  {
+   "term": "Oqsoqollar Kengashi",
+   "def": "Sug'dda ixshid hokimiyatini cheklagan oliy organ"
+  },
+  {
+   "term": "Ko'handiz",
+   "def": "O'rta asr shahrining qal'a qismi"
+  },
+  {
+   "term": "Shahriston",
+   "def": "O'rta asr shahrining asosiy ichki qismi"
+  },
+  {
+   "term": "Rabod",
+   "def": "Shahar devori tashqarisidagi hunarmandlar va savdogarlar mahallasi"
+  },
+  {
+   "term": "Palash",
+   "def": "Turk xoqonligi davrida paydo bo'lgan uzun va og'ir qilich"
+  },
+  {
+   "term": "Tug'",
+   "def": "Turk qo'shinida har bir tumanning nishoni"
+  },
+  {
+   "term": "Vihara",
+   "def": "Buddaviylarning o'quv maskani"
+  },
+  {
+   "term": "Run yozuvi",
+   "def": "38–40 harfli ko'k turk yozuvi"
+  },
+  {
+   "term": "Kultegin",
+   "def": "Ko'kturk bitiklari bilan mashhur ulug' sarkarda"
+  },
+  {
+   "term": "Turon",
+   "def": "Amudaryo va Sirdaryodan shimolda, Xitoy devorigacha cho'zilgan turkiylar mamlakatlari"
+  },
+  {
+   "term": "Samoviy otlar",
+   "def": "Farg'ona vodiysida ko'paytirilgan tulpor otlar"
+  },
+  {
+   "term": "Shosh",
+   "def": "Choch viloyatining arabcha nomi"
+  },
+  {
+   "term": "Daxarma",
+   "def": "Buddaviylik o'quv maskanlarining asosiy fani: diniy qonun-qoidalar"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Toxaristonning poytaxti Balx shahri bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Sug'dda hokimiyatni Oqsoqollar Kengashi cheklab turgan",
+   "a": true
+  },
+  {
+   "q": "Samarqand Sug'dning poytaxti bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Farg'ona Sug'd siyosiy ittifoqiga kirgan",
+   "a": false
+  },
+  {
+   "q": "Chochda turkiy hokimlar davlat ishlarida sug'diy til va yozuvdan foydalanishgan",
+   "a": true
+  },
+  {
+   "q": "Arablar Chochni «Shosh» deb atagan, chunki arab alifbosida «ch» harfi yo'q",
+   "a": true
+  },
+  {
+   "q": "To'n yabg'u o'z qarorgohini Samarqand yaqiniga ko'chirgan",
+   "a": false
+  },
+  {
+   "q": "Turk xoqonligi qo'shini o'nlik, yuzlik, minglik va o'n minglik bo'linmalardan iborat bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Uzangini kashf etish otliqlarga og'ir qurollanish imkonini bergan",
+   "a": true
+  },
+  {
+   "q": "Turk xoqonligi davrida qizlarga chavandozlik o'rgatilmagan",
+   "a": false
+  },
+  {
+   "q": "Arab adibi Johiz fikricha, xitoyliklar hunarmandchilikda ustun bo'lgan",
+   "a": true
+  },
+  {
+   "q": "O'rta asr shaharlari bitta umumiy devor bilan o'ralgan, qismlarga bo'linmagan",
+   "a": false
+  },
+  {
+   "q": "Eng qadimgi yozma manba «Avesto»da faqat diniy bilimlar bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Samarqand va Buxoroda V asrda xristianlik tarqalgan",
+   "a": true
+  },
+  {
+   "q": "Ko'k turk yozuvi tosh va yog'ochga o'yib yozishga qulay bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Haykaltaroshlik rivojiga zardushtiylik kuchli ta'sir ko'rsatgan",
+   "a": false
+  },
+  {
+   "q": "Toxaristonda faqat xizmatchilar belbog' taqishgan, asilzoda ayollar belini bog'lamagan",
+   "a": true
+  },
+  {
+   "q": "Afrosiyob, Varaxsha va Panjikentdan devoriy suratlar topilgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 618,
+   "event": "To'n yabg'u G'arbiy Turk xoqonligida hukmronlik qila boshladi (618–630)"
+  }
+ ]
+}

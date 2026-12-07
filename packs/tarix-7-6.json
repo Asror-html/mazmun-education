@@ -1,0 +1,405 @@
+{
+ "id": "tarix-7-6",
+ "subject": "tarix",
+ "title": "7-sinf · Islom, ta'lim va ilm-fan (IX–XII asrlar)",
+ "quizbattle": {
+  "categories": [
+   "Islom va ta'lim",
+   "Islom va ta'lim · 2",
+   "Xorazmiy va Farg'oniy",
+   "Xorazmiy va Farg'oniy · 2",
+   "Forobiy, Beruniy, Ibn Sino"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Islom va ta'lim-100": {
+    "q": "Hanafiylik mazhabining asoschisi kim?",
+    "a": "Abu Hanifa No'mon ibn Sobit («Imomi A'zam»)"
+   },
+   "Islom va ta'lim-200": {
+    "q": "Moturidiya ta'limotiga asos solgan alloma kim va qaysi yillarda yashagan?",
+    "a": "Abu Mansur Moturidiy (870–944)"
+   },
+   "Islom va ta'lim-300": {
+    "q": "Buxoroda ilk madrasalardan eng mashhuri qaysi bo'lib, qaysi yili yonib ketgan?",
+    "a": "Farjak madrasasi; 937-yilda"
+   },
+   "Islom va ta'lim · 2-100": {
+    "q": "Imom Buxoriyning mashhur hadislar to'plami qanday nomlanadi?",
+    "a": "«Al-Jome' as-sahih»"
+   },
+   "Islom va ta'lim · 2-200": {
+    "q": "Imom Termiziy qaysi yillarda yashagan va qayerda tug'ilgan?",
+    "a": "824–892-yillar; Bug' qishlog'ida (hozirgi Sherobod tumani)"
+   },
+   "Islom va ta'lim · 2-300": {
+    "q": "Burhoniddin Marg'inoniyning shoh asari qaysi va u qaysi yili yozilgan?",
+    "a": "«Hidoya»; 1178-yilda Samarqandda"
+   },
+   "Xorazmiy va Farg'oniy-100": {
+    "q": "Algebra fanining asoschisi kim va qaysi asari nomidan «algebra» so'zi olingan?",
+    "a": "Muhammad ibn Muso al-Xorazmiy; «Al-jabr val-muqobala»"
+   },
+   "Xorazmiy va Farg'oniy-200": {
+    "q": "Xorazmiy ismi qaysi atama shaklida fanda abadiy qoldi?",
+    "a": "«Algoritm»"
+   },
+   "Xorazmiy va Farg'oniy-300": {
+    "q": "Ahmad Farg'oniy 861-yilda Qohira yaqinidagi Ravzo orolida qanday uskuna yasagan?",
+    "a": "«Miqyosi Nil» (nilometr) — Nil suv sathini o'lchaydigan qurilma"
+   },
+   "Xorazmiy va Farg'oniy · 2-100": {
+    "q": "Xorazmshoh Ma'mun Gurganchda qaysi yili akademiyaga asos solgan?",
+    "a": "1004-yilda (Ma'mun akademiyasi)"
+   },
+   "Xorazmiy va Farg'oniy · 2-200": {
+    "q": "Yevropada Ahmad Farg'oniy qanday nom bilan tanilgan?",
+    "a": "Alfraganus"
+   },
+   "Xorazmiy va Farg'oniy · 2-300": {
+    "q": "Xorazmiy qaysi xalifa uchun jahon xaritasini yaratishga yordam bergan va qaysi tekislikda meridian darajasini o'lchagan?",
+    "a": "Xalifa Ma'mun (813–833); Suriyadagi Sinjor tekisligida"
+   },
+   "Forobiy, Beruniy, Ibn Sino-100": {
+    "q": "Abu Nasr Forobiy qanday sharafli unvon bilan atalgan?",
+    "a": "«Al-muallim as-soniy» — «Ikkinchi muallim»"
+   },
+   "Forobiy, Beruniy, Ibn Sino-200": {
+    "q": "Beruniyning hind madaniyatiga bag'ishlangan mashhur asari qaysi?",
+    "a": "«Hindiston»"
+   },
+   "Forobiy, Beruniy, Ibn Sino-300": {
+    "q": "Ibn Sinoning tibbiyotga oid mashhur asari qaysi va u qancha vaqt Yevropa tabobatida asosiy qo'llanma bo'lgan?",
+    "a": "«Al-qonun fit-tib» («Tib qonunlari»); XII asrdan XVII asrgacha"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Qang' davri madaniyati arxeologiyada qanday nom olgan?",
+   "a": "Qovunchi madaniyati"
+  },
+  {
+   "q": "Movarounnahrda aholi qadimdan qaysi ikki tilda so'zlashgan?",
+   "a": "Sug'd va turk tillarida"
+  },
+  {
+   "q": "Shofe'iylik mazhabi asoschisi kim?",
+   "a": "Muhammad ibn Idris Shofe'iy"
+  },
+  {
+   "q": "Abul Hasan Ash'ariy qaysi ta'limotga asos solgan?",
+   "a": "Ash'ariya ta'limotiga"
+  },
+  {
+   "q": "Samarqandda X asrda nechta madrasa tashkil etilgan?",
+   "a": "17 ta"
+  },
+  {
+   "q": "Imom Buxoriy «Al-Jome as-sahih»ni necha yilda yozib tugatgan?",
+   "a": "16 yil mobaynida"
+  },
+  {
+   "q": "Zamaxshariy qanday nomlar bilan ulug'langan?",
+   "a": "«Jorulloh», «Arab va g'ayri arablar ustozi», «Xorazm faxri»"
+  },
+  {
+   "q": "Narshaxiy qaysi yillarda yashagan va qayerda tug'ilgan?",
+   "a": "899–959-yillar; Buxoroning Narshax qishlog'ida"
+  },
+  {
+   "q": "Xorazmiy qaysi shaharda va qaysi yillarda yashagan?",
+   "a": "Xivada tug'ilgan (783–850)"
+  },
+  {
+   "q": "Xorazmiy asarlaridan nechtasi bizgacha yetib kelgan?",
+   "a": "20 dan ortiq asarining 10 tasi"
+  },
+  {
+   "q": "Ahmad Farg'oniy qaysi yillarda yashagan va qayerda tug'ilgan?",
+   "a": "797–865; Farg'ona vodiysining Qubo (Quva) qishlog'ida"
+  },
+  {
+   "q": "Forobiy qaysi shaharda tug'ilgan va qaysi yillarda yashagan?",
+   "a": "Forob (O'tror); 873–950"
+  },
+  {
+   "q": "Beruniy qaysi yillarda yashagan va qayerda tug'ilgan?",
+   "a": "973–1048; Kot shahrida"
+  },
+  {
+   "q": "«Qonuni Mas'udiy» asarini Beruniy kimga bag'ishlagan?",
+   "a": "Sulton Mas'ud G'aznaviyga"
+  },
+  {
+   "q": "Ibn Sino qaysi yillarda yashagan va qayerda tug'ilgan?",
+   "a": "980–1037; Afshona qishlog'ida"
+  },
+  {
+   "q": "Ibn Sino sharafiga Karl Linney tropik daraxtni qanday atagan?",
+   "a": "Avitsenniya"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Qovunchi madaniyati",
+   "def": "Qang' davlati davrida turkiyzabon etnoslar ustun bo'lgan madaniyat"
+  },
+  {
+   "term": "Mazhab",
+   "def": "Islomda diniy huquq tizimi va yo'nalishi"
+  },
+  {
+   "term": "Ijmo",
+   "def": "Ilk islom davrida ulamolarning bir ovozdan qabul qilgan qarorlari"
+  },
+  {
+   "term": "Tariqat",
+   "def": "Arabcha «yo'l»; tasavvuf maktabi"
+  },
+  {
+   "term": "Majlis",
+   "def": "Madrasa nomi qat'iylashguncha yuqori bosqichdagi ta'lim dargohi"
+  },
+  {
+   "term": "Mufassir",
+   "def": "Qur'onni tafsir qiluvchi alloma"
+  },
+  {
+   "term": "Hidoya",
+   "def": "Burhoniddin Marg'inoniyning 57 bobli fiqh asari"
+  },
+  {
+   "term": "Kashshof",
+   "def": "Zamaxshariyning Qur'on tafsiriga bag'ishlangan mashhur kitobi"
+  },
+  {
+   "term": "Algoritm",
+   "def": "Al-Xorazmiy nomidan olingan atama"
+  },
+  {
+   "term": "Kitob surat-al-arz",
+   "def": "Xorazmiyning geografiyaga oid asari"
+  },
+  {
+   "term": "Miqyosi Nil",
+   "def": "Farg'oniy yasagan Nil suv sathini o'lchaydigan uskuna"
+  },
+  {
+   "term": "Ikkinchi muallim",
+   "def": "Abu Nasr Forobiyning unvoni (Aristoteldan keyin)"
+  },
+  {
+   "term": "Qadimgi xalqlardan qolgan yodgorliklar",
+   "def": "Beruniyning 1000-yilda tugallangan asari"
+  },
+  {
+   "term": "Saydana",
+   "def": "Beruniyning dorivor moddalarga bag'ishlangan asari"
+  },
+  {
+   "term": "Avitsenna",
+   "def": "Ibn Sinoning G'arbdagi nomi"
+  },
+  {
+   "term": "Shayx ar-rais",
+   "def": "Ibn Sino unvoni: donishmandlar sardori"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Qang' davlati davrida aholining antropologik qiyofasi to'liq shakllangan",
+   "a": true
+  },
+  {
+   "q": "O'zbek xalqi IX–XII asrlarda shakllangan",
+   "a": true
+  },
+  {
+   "q": "Islom dini Turonga faqat tinch yo'l bilan, arablarsiz kirib kelgan",
+   "a": false
+  },
+  {
+   "q": "Abu Hanifa arab bo'lmagan musulmonlarning teng huquqli ekanligi g'oyasini ilgari surgan",
+   "a": true
+  },
+  {
+   "q": "Hanafiylik mazhabi Markaziy Osiyoda keng tarqalgan",
+   "a": true
+  },
+  {
+   "q": "Moturidiy tavalludining 1130 yilligi 2000-yilda O'zbekistonda nishonlangan",
+   "a": true
+  },
+  {
+   "q": "Buxoro «Qubbatul islom» nomi bilan mashhur bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Buxoroda dastlabki madrasalar VIII–IX asrlardan boshlab barpo qilingan",
+   "a": true
+  },
+  {
+   "q": "Xorazmshoh Anushtegin davrida Gurganchning o'zida 700 ta madrasa bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Imom Buxoriy 600 000 hadis ichidan faqat sahih hadislarni kitobiga kiritgan",
+   "a": true
+  },
+  {
+   "q": "Imom Termiziy Imom Buxoriyning shogirdi bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Imom Termiziy Termiz yaqinidagi Bug' qishlog'ida tug'ilgan",
+   "a": true
+  },
+  {
+   "q": "Zamaxshariy arab tilida «Al-Mufassal» asarini yozgan",
+   "a": true
+  },
+  {
+   "q": "Burhoniddin Marg'inoniy «Hidoya» asarini 1178-yilda Samarqandda yozgan",
+   "a": true
+  },
+  {
+   "q": "Hakim Termiziyning barcha asarlari bizgacha yetib kelgan",
+   "a": false
+  },
+  {
+   "q": "Narshaxiyning «Buxoro tarixi» asl nusxasi bizgacha yetib kelgan",
+   "a": false
+  },
+  {
+   "q": "Madrasalarda ta'lim aslida bepul bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Mug' tog'idan topilgan hujjatni Divashtichning quli yozgan",
+   "a": true
+  },
+  {
+   "q": "Xorazmiy algebra fanining asoschisi hisoblanadi",
+   "a": true
+  },
+  {
+   "q": "Xorazmiy Yer yumaloq shaklda ekanini isbotlagan",
+   "a": true
+  },
+  {
+   "q": "Xorazmiy nol sonini son sifatida e'tirof etgan",
+   "a": true
+  },
+  {
+   "q": "Ahmad Farg'oniy Nil daryosida «Miqyosi Nil» uskunasini yasagan",
+   "a": true
+  },
+  {
+   "q": "Farg'oniy Samarqandda tug'ilgan",
+   "a": false
+  },
+  {
+   "q": "Forobiy «Ikkinchi muallim» deb atalgan",
+   "a": true
+  },
+  {
+   "q": "Forobiy Aristotel asarlariga sharhlar yozgan",
+   "a": true
+  },
+  {
+   "q": "Beruniy Yerning Quyosh atrofida aylanishi haqida fikr bildirgan",
+   "a": true
+  },
+  {
+   "q": "Beruniy Amerika qit'asining mavjudligini taxmin qilgan",
+   "a": true
+  },
+  {
+   "q": "Beruniy Buxoroda tug'ilgan",
+   "a": false
+  },
+  {
+   "q": "Beruniy 1017-yilda Mahmud G'aznaviy tomonidan G'aznaga olib ketilgan",
+   "a": true
+  },
+  {
+   "q": "Ibn Sino 980-yilda Afshona qishlog'ida tug'ilgan",
+   "a": true
+  },
+  {
+   "q": "«Tib qonunlari» XII asrda lotin tiliga tarjima qilingan",
+   "a": true
+  },
+  {
+   "q": "Ibn Sino 1037-yilda Hamadonda vafot etgan",
+   "a": true
+  },
+  {
+   "q": "Ma'mun akademiyasining 1000 yilligi 2006-yilda nishonlangan",
+   "a": true
+  },
+  {
+   "q": "Ibn Sino Forobiy bilan zamondosh bo'lgan va uni ustozi sifatida uchratgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 707,
+   "event": "Musulmonlar tomonidan dunyodagi birinchi shifoxona tashkil qilindi"
+  },
+  {
+   "year": 783,
+   "event": "Muhammad ibn Muso al-Xorazmiy Xivada tug'ildi"
+  },
+  {
+   "year": 861,
+   "event": "Farg'oniy Ravzo orolida «Miqyosi Nil» uskunasini yasadi"
+  },
+  {
+   "year": 873,
+   "event": "Abu Nasr Forobiy tug'ildi"
+  },
+  {
+   "year": 937,
+   "event": "Buxorodagi Farjak madrasasi yonib ketdi"
+  },
+  {
+   "year": 973,
+   "event": "Abu Rayhon Beruniy tug'ildi"
+  },
+  {
+   "year": 980,
+   "event": "Abu Ali ibn Sino tug'ildi"
+  },
+  {
+   "year": 1004,
+   "event": "Gurganchda Ma'mun akademiyasiga asos solindi"
+  },
+  {
+   "year": 1017,
+   "event": "Mahmud G'aznaviy Xorazmni zabt etdi, Beruniy G'aznaga olib ketildi"
+  },
+  {
+   "year": 1037,
+   "event": "Ibn Sino Hamadonda vafot etdi"
+  },
+  {
+   "year": 1048,
+   "event": "Beruniy G'aznada vafot etdi"
+  },
+  {
+   "year": 1178,
+   "event": "Marg'inoniy «Hidoya» asarini Samarqandda yozdi"
+  },
+  {
+   "year": 1197,
+   "event": "Burhoniddin Marg'inoniy vafot etdi"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "id": "tarix-7-3",
+ "subject": "tarix",
+ "title": "7-sinf · Arab istilosi va Abbosiylar davri",
+ "quizbattle": {
+  "categories": [
+   "Arab istilosi",
+   "Arab istilosi · 2",
+   "Abbosiylar va qo'zg'olonlar",
+   "Abbosiylar va qo'zg'olonlar · 2",
+   "Mustaqil sulolalar"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Arab istilosi-100": {
+    "q": "Arablar Xurosonning markazi qaysi shaharni 651-yilda egallagan?",
+    "a": "Marv"
+   },
+   "Arab istilosi-200": {
+    "q": "Arablar Amudaryodan shimoldagi yerlarni qanday nomlagan va bu so'z nimani anglatadi?",
+    "a": "Movarounnahr — «daryoning narigi tomoni»"
+   },
+   "Arab istilosi-300": {
+    "q": "705–715-yillarda Movarounnahrni bosib olgan Xuroson noibi kim?",
+    "a": "Qutayba ibn Muslim"
+   },
+   "Arab istilosi · 2-100": {
+    "q": "Arab istilosi davrida arablarga bo'ysunmagan hukmdorlar yerlari qanday atalgan?",
+    "a": "Arodi at-turk («Turklar yerlari»)"
+   },
+   "Arab istilosi · 2-200": {
+    "q": "720-yilda arablarga qarshi harbiy harakatlarni boshlagan Sug'd ixshidi va Panjikent hokimi kimlar?",
+    "a": "G'urak va Divashtich"
+   },
+   "Arab istilosi · 2-300": {
+    "q": "Islomni qabul qilmaganlardan olingan jon solig'i qanday nomlangan?",
+    "a": "Jiz'ya"
+   },
+   "Abbosiylar va qo'zg'olonlar-100": {
+    "q": "750-yilda abbosiylar xonadonidan taxtga o'tirgan xalifa kim?",
+    "a": "Abul Abbos Saffoh"
+   },
+   "Abbosiylar va qo'zg'olonlar-200": {
+    "q": "Umaviylarga qarshi Xurosonda targ'ibot olib borgan abbosiylar vakili kim?",
+    "a": "Abu Muslim"
+   },
+   "Abbosiylar va qo'zg'olonlar-300": {
+    "q": "751-yilda arablar va Tan imperiyasi qo'shinlari qaysi daryo bo'yida to'qnashgan?",
+    "a": "Talas daryosi bo'yida (Talas jangi)"
+   },
+   "Abbosiylar va qo'zg'olonlar · 2-100": {
+    "q": "«Oq kiyimlilar» qo'zg'olonining rahbari qanday laqab bilan mashhur?",
+    "a": "Muqanna («Niqobdor»)"
+   },
+   "Abbosiylar va qo'zg'olonlar · 2-200": {
+    "q": "Muqannaning qarorgohi Kesh vohasidagi qaysi qal'ada bo'lgan?",
+    "a": "Som qal'asi"
+   },
+   "Abbosiylar va qo'zg'olonlar · 2-300": {
+    "q": "806-yilda xalifalikka qarshi Samarqanddan boshlangan qo'zg'olonga kim rahbarlik qilgan?",
+    "a": "Rofe ibn Lays"
+   },
+   "Mustaqil sulolalar-100": {
+    "q": "Tohiriylar sulolasiga asos solgan shaxs kim?",
+    "a": "Tohir ibn Husayn (821-yil)"
+   },
+   "Mustaqil sulolalar-200": {
+    "q": "Safforiylar hokimiyatni qaysi yilda qo'lga kiritgan va qaysi shaharni egallagan?",
+    "a": "873-yilda, Nishopurni"
+   },
+   "Mustaqil sulolalar-300": {
+    "q": "Qarluqlar davlatining poytaxti qaysi shahar edi?",
+    "a": "Suyob (Chu daryosidan shimolroqda)"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Arab xalifaligi qo'shinlari qaysi davlatni zabt etgach, Movarounnahrga yo'l ochildi?",
+   "a": "Sosoniylar Eronini"
+  },
+  {
+   "q": "Movarounnahrga ilk arab hujumlari qachon va qayerdan boshlangan?",
+   "a": "654-yilda Maymurg'dan, 667-yilda Chag'oniyondan"
+  },
+  {
+   "q": "Narshaxiy yozishicha, Ubaydulloh ibn Ziyod kelgan paytda Buxoroni kim boshqargan?",
+   "a": "Podshoning kichik o'g'li Tag'shoda o'rniga uning onasi — ayol hukmdor"
+  },
+  {
+   "q": "Arab xalifaligi islomni qabul qilgan aholini dastlab qaysi soliqlardan ozod etgan?",
+   "a": "Xiroj va jiz'ya"
+  },
+  {
+   "q": "Turkash xoqonligi hukmdori arablarga qarshi kurashda turonliklarga yordam bergan. U kim?",
+   "a": "Suluxon"
+  },
+  {
+   "q": "To'nyuquq bitiktoshidagi arablar va tuxorlar hujumi qaysi xoqonga qaratilgan?",
+   "a": "Inal xoqonga"
+  },
+  {
+   "q": "Umaviylarga qarshi kurashda abbosiylar Xurosonga yuborgan targ'ibotchi kim edi va uning tarafdorlari qanday kiyim kiyishgan?",
+   "a": "Kufalik Abu Muslim; tarafdorlari qora libos kiyishgan"
+  },
+  {
+   "q": "Abu Muslim egallagan Umaviylar xalifaligining poytaxti qaysi shahar edi?",
+   "a": "Damashq"
+  },
+  {
+   "q": "Talas jangida arab qo'shiniga kim, xitoyliklarga esa kim qo'mondonlik qilgan?",
+   "a": "Arablarga Ziyod ibn Solih, xitoyliklarga Gao Syanchji"
+  },
+  {
+   "q": "Samarqand qog'ozi asosan nimadan tayyorlangan?",
+   "a": "Tut daraxtining po'stlog'idan"
+  },
+  {
+   "q": "Muqannaning asl ismi nima edi va u qaysi ta'limot g'oyalariga tayangan?",
+   "a": "Hoshim ibn Hakim; Mazdak g'oyalariga"
+  },
+  {
+   "q": "Rofe ibn Lays qo'zg'olonini bostirishda xalifaga qaysi mahalliy zodagonlar yordam bergan?",
+   "a": "Somonxudotning nabiralari Nuh, Ahmad va Yahyo"
+  },
+  {
+   "q": "Qarluqlar davlati VIII asr o'rtalarida qaysi o'lkada tashkil topgan?",
+   "a": "Yettisuvda"
+  },
+  {
+   "q": "O'g'uzlar davlatiga zarba bergan xalq qaysi? Ularning bir qismi qaysi sulolani yaratdi?",
+   "a": "Qipchoqlar; o'g'uzlardan saljuqiylar sulolasi"
+  },
+  {
+   "q": "Tohir ibn Husayn qanday faxriy taxallus olgan va uning ma'nosi nima?",
+   "a": "«Zul yaminayn» — ikki qo'lda kurashuvchi"
+  },
+  {
+   "q": "Amin va Ma'mun o'rtasida taxt uchun kurash qaysi yillarda bo'lgan?",
+   "a": "809–813-yillarda"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Movarounnahr",
+   "def": "«Daryoning narigi tomoni» — arablar Amudaryodan shimoldagi yerlarga bergan nom"
+  },
+  {
+   "term": "Xuroson",
+   "def": "Arablar bosib olgan, markazi Marv bo'lgan viloyat"
+  },
+  {
+   "term": "Arodi at-turk",
+   "def": "Arablarga bo'ysunmagan hukmdorlar yerlari («Turklar yerlari»)"
+  },
+  {
+   "term": "Jiz'ya",
+   "def": "Islomni qabul qilmagan aholidan olingan jon solig'i"
+  },
+  {
+   "term": "Xiroj",
+   "def": "Yerdan olinadigan soliq"
+  },
+  {
+   "term": "Abu Muslim",
+   "def": "Umaviylarga qarshi kurashda Xurosonda abbosiylar tarafdorlarini boshqargan targ'ibotchi"
+  },
+  {
+   "term": "Abul Abbos Saffoh",
+   "def": "750-yilda abbosiylardan taxtga o'tirgan birinchi xalifa"
+  },
+  {
+   "term": "Talas jangi",
+   "def": "751-yilda arablar va Tan imperiyasi qo'shinlari o'rtasidagi jang"
+  },
+  {
+   "term": "Muqanna",
+   "def": "«Niqobdor» — «Oq kiyimlilar» qo'zg'oloni rahbari Hoshim ibn Hakim laqabi"
+  },
+  {
+   "term": "Mazdakiylik",
+   "def": "Mulkiy umumiylik g'oyasiga asoslangan diniy-falsafiy ta'limot"
+  },
+  {
+   "term": "Rofe ibn Lays",
+   "def": "806-yilda Samarqanddan xalifalikka qarshi qo'zg'olon ko'targan rahbar"
+  },
+  {
+   "term": "Qarluqlar",
+   "def": "VIII asr o'rtalarida Yettisuvda davlat tuzgan turkiy qabila; poytaxti Suyob"
+  },
+  {
+   "term": "O'g'uzlar",
+   "def": "Sirdaryo havzasida Yangikent poytaxt bo'lgan davlat tuzgan turkiy qabila"
+  },
+  {
+   "term": "Tohiriylar",
+   "def": "821–873-yillarda Xurosonda hukmronlik qilgan sulola"
+  },
+  {
+   "term": "Safforiylar",
+   "def": "873-yilda tohiriylarni ag'dargan misgar aka-uka Ya'qub va Amr Layslar sulolasi"
+  },
+  {
+   "term": "Zul yaminayn",
+   "def": "Tohir ibn Husaynning faxriy taxallusi — ikki qo'lda kurashuvchi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Arablar Marvni 651-yilda egallagan",
+   "a": true
+  },
+  {
+   "q": "Arablar Movarounnahrni bir yilda bosib olgan",
+   "a": false
+  },
+  {
+   "q": "Qutayba ibn Muslim 705–715-yillarda Movarounnahrni bosib olgan",
+   "a": true
+  },
+  {
+   "q": "Arodi at-turk — arablarga bo'ysunmagan hukmdorlar yerlari",
+   "a": true
+  },
+  {
+   "q": "Islomni qabul qilgan aholi dastlabki yillarda xiroj va jiz'yadan ozod etilgan",
+   "a": true
+  },
+  {
+   "q": "Abu Muslim tarafdorlari oq kiyim kiygan",
+   "a": false
+  },
+  {
+   "q": "Abul Abbos Saffoh 750-yilda taxtga o'tirgan",
+   "a": true
+  },
+  {
+   "q": "Talas jangida arablar Tan imperiyasi qo'shinini yengib, Xitoy tajovuziga chek qo'ygan",
+   "a": true
+  },
+  {
+   "q": "Talas jangi 751-yilda Zarafshon daryosi bo'yida bo'lib o'tgan",
+   "a": false
+  },
+  {
+   "q": "Xitoylik asir hunarmandlar Samarqandda qog'oz ishlab chiqarishni rivojlantirishga hissa qo'shgan",
+   "a": true
+  },
+  {
+   "q": "Muqanna qo'zg'oloni 783-yilgacha davom etgan",
+   "a": true
+  },
+  {
+   "q": "Muqanna Som qal'asini qarorgohiga aylantirgan",
+   "a": true
+  },
+  {
+   "q": "Rofe ibn Lays qo'zg'olonini bostirishda Somonxudot nabiralari xalifaga yordam bergan",
+   "a": true
+  },
+  {
+   "q": "Qarluqlar davlatining poytaxti Yangikent bo'lgan",
+   "a": false
+  },
+  {
+   "q": "O'g'uzlar davlatining poytaxti Yangikent bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Tohiriylar sulolasi 821–873-yillarda hukmronlik qilgan",
+   "a": true
+  },
+  {
+   "q": "Safforiylar sulolasiga asos solgan Ya'qub ibn Lays misgar hunarmand bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Tohiriylar davrida mehnat ahlining ahvoli yaxshilangan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 651,
+   "event": "Arablar Marv shahrini egalladi"
+  },
+  {
+   "year": 654,
+   "event": "Arablarning Movarounnahrga ilk hujumlari boshlandi"
+  },
+  {
+   "year": 705,
+   "event": "Qutayba ibn Muslim Movarounnahrni zabt etishni boshladi (705–715)"
+  },
+  {
+   "year": 720,
+   "event": "G'urak va Divashtich boshchiligida arablarga qarshi harakat boshlandi"
+  },
+  {
+   "year": 750,
+   "event": "Abul Abbos Saffoh taxtga o'tirdi, hokimiyat abbosiylar qo'liga o'tdi"
+  },
+  {
+   "year": 751,
+   "event": "Talas jangi: arablar Xitoy qo'shinini mag'lub etdi"
+  },
+  {
+   "year": 783,
+   "event": "Muqanna qo'zg'oloni bostirildi"
+  },
+  {
+   "year": 806,
+   "event": "Rofe ibn Lays qo'zg'oloni boshlandi"
+  },
+  {
+   "year": 821,
+   "event": "Tohiriylar sulolasiga asos solindi"
+  },
+  {
+   "year": 873,
+   "event": "Safforiylar Nishopurni egallab, tohiriylar hukmronligini tugatdi"
+  }
+ ]
+}
