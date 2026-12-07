@@ -402,6 +402,13 @@
   .bg-mark{animation:breathe 8s ease-in-out infinite;will-change:transform,opacity;transform:translateZ(0);}
   @keyframes breathe{0%,100%{transform:scale(1) translateZ(0);opacity:.7;}50%{transform:scale(1.05) translateZ(0);opacity:1;}}
   @media (max-width:560px){.grid.subjects{grid-template-columns:1fr;}}
+  /* Oxirgi yakka karta butun qatorni egallaydi (7 ta fan — bo'sh joy qolmaydi) */
+  .grid.subjects>.card:last-child:nth-child(3n+1){grid-column:1/-1;}
+  @media (max-width:1100px){.grid.subjects>.card:last-child:nth-child(3n+1){grid-column:auto;}.grid.subjects>.card:last-child:nth-child(odd){grid-column:1/-1;}}
+  @media (max-width:560px){.grid.subjects>.card:last-child:nth-child(odd){grid-column:auto;}}
+  /* O'yinlar bo'limi: har bir o'yinga o'z rangi */
+  .g-tile{--icon:#fff;flex:none;width:72px;height:72px;border-radius:22px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,var(--gc),color-mix(in srgb,var(--gc) 55%,#03174d));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 22px -10px var(--gc);}
+  .g-tile .ico-wrap{filter:none;}
   @media (max-width:860px){body{background-position:72% center;}.bg-mark{left:auto;right:-12vw;width:70vw;opacity:.6;}}
   @media (prefers-reduced-motion:reduce){.bg-mark{animation:none;}.wheel{transition:none;}.card,.btn,.cell{transition:none;}}
 
@@ -588,7 +595,7 @@ let currentUser = null;
    ========================================================= */
 const I18N = {
   uz: {
-    app:"O'yinli Ta'lim", school:"Mazmun Xalqaro Maktabi",
+    app:"Mazmun", school:"Mazmun Xalqaro Maktabi",
     brand_h:"Darsni o'yinga aylantiring", brand_p:"Har bir kitob va mavzu uchun tayyor o'yinlar: Bilimlar Jangi, Omad g'ildiragi va boshqalar.", for_teachers:"O'qituvchilar uchun",
     login_title:"O'qituvchi kirishi", signup_title:"Ro'yxatdan o'tish", email:"Email", password:"Parol",
     login:"Kirish", signup:"Ro'yxatdan o'tish", no_account:"Hali hisobingiz yo'qmi?", have_account:"Hisobingiz bormi?", logout:"Chiqish",
@@ -639,7 +646,7 @@ const I18N = {
     ocean_title:"Okean olamiga xush kelibsiz", ocean_sub:"Chuqurlikka sho'ng'ib, geografiyani his qiling", ocean_cta:"O'yinlarni boshlash", ocean_sound_on:"🔊 Tovushni yoqish", ocean_sound_off:"🔇 Tovushni o'chirish"
   },
   ru: {
-    app:"Обучающие игры", school:"Международная школа «Мазмун»",
+    app:"Mazmun", school:"Международная школа «Мазмун»",
     brand_h:"Превратите урок в игру", brand_p:"Готовые игры для каждой книги и темы: «Битва знаний», «Колесо удачи» и другие.", for_teachers:"Для учителей",
     login_title:"Вход для учителя", signup_title:"Регистрация", email:"Email", password:"Пароль",
     login:"Войти", signup:"Зарегистрироваться", no_account:"Ещё нет аккаунта?", have_account:"Уже есть аккаунт?", logout:"Выйти",
@@ -690,7 +697,7 @@ const I18N = {
     ocean_title:"Добро пожаловать в мир океана", ocean_sub:"Погрузитесь в глубину и почувствуйте географию", ocean_cta:"Начать игры", ocean_sound_on:"🔊 Включить звук", ocean_sound_off:"🔇 Выключить звук"
   },
   en: {
-    app:"Learning Games", school:"Mazmun International School",
+    app:"Mazmun", school:"Mazmun International School",
     brand_h:"Turn every lesson into a game", brand_p:"Ready-made games for every book and topic: Quiz Battle, Wheel of Fortune and more.", for_teachers:"For teachers",
     login_title:"Teacher sign in", signup_title:"Create account", email:"Email", password:"Password",
     login:"Sign in", signup:"Sign up", no_account:"Don't have an account yet?", have_account:"Already have an account?", logout:"Sign out",
@@ -939,6 +946,7 @@ const CONTENT = {
 
 
 const GEM_SVG = {
+  astronomiya:'<circle cx="12" cy="12" r="5"/><path d="M3 15c-1-3 4-7 10-9s10-1 8 2M21 9c1 3-4 7-10 9S1 19 3 16"/><path d="M19 3v2M18 4h2" />',
   millionaire:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4"/><circle cx="12" cy="17" r=".8" fill="currentColor"/>',
   scramble:'<path d="M4 7h6M7 4v16M14 10h6l-6 7h6"/>',
   bomb:'<circle cx="11" cy="13" r="7"/><path d="M16 8l3-3M19 5l1 1M14 5l1 2"/>',
@@ -953,11 +961,19 @@ function gem(id, size){
   const u = `url(icons/${id}.png)`;
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
+const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16' };
 const subjTitle = id => t('s_'+id);
 /* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
 const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
 const gamesFor = sid => CONTENT.games.filter(g=>!g.only || g.only.includes(sid));
-const subjCover = id => `url(assets/subjects/${id}.webp) center/cover no-repeat`;
+/* Astronomiya uchun rasm fayli yo'q — yulduzli osmon va halqali sayyora CSS/SVG bilan chiziladi */
+const ASTRO_PLANET = "url('data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120"><defs><radialGradient id="p" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".55" stop-color="#e8883a"/><stop offset="1" stop-color="#7a2f2a"/></radialGradient></defs><ellipse cx="100" cy="62" rx="88" ry="19" fill="none" stroke="#fde7c0" stroke-opacity=".55" stroke-width="5" transform="rotate(-16 100 62)"/><circle cx="100" cy="60" r="34" fill="url(#p)"/></svg>') + "') right 28px center/auto 88% no-repeat";
+const ASTRO_SKY = [ASTRO_PLANET,
+  "radial-gradient(circle at 12% 28%,#fff 0 1px,transparent 2px)","radial-gradient(circle at 34% 72%,#fff 0 1.2px,transparent 2.4px)",
+  "radial-gradient(circle at 52% 18%,#cfe0ff 0 1px,transparent 2px)","radial-gradient(circle at 68% 80%,#fff 0 1px,transparent 2px)",
+  "radial-gradient(circle at 88% 14%,#fff 0 1.2px,transparent 2.4px)","radial-gradient(circle at 22% 90%,#cfe0ff 0 1px,transparent 2px)",
+  "radial-gradient(ellipse at 78% 40%,rgba(99,102,241,.55),transparent 60%)","linear-gradient(160deg,#0b1240,#1b1f6b 60%,#2a1b5e)"].join(",");
+const subjCover = id => id==='astronomiya' ? ASTRO_SKY : `url(assets/subjects/${id}.webp) center/cover no-repeat`;
 function applySubjectTheme(){
   const b = document.body, s = CONTENT.subjects.find(x=>x.id===state.subject);
   b.classList.toggle('subj', !!s);
@@ -1578,7 +1594,7 @@ function renderGamesHub(){
   app.innerHTML = shell(`
     <div><h1 style="font-size:36px;font-weight:800">${t('hub_title')}</h1><p class="sub" style="margin-top:8px">${t('hub_sub')}</p></div>
     <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
-      ${CONTENT.games.map(g=>`<button type="button" class="card" onclick="hubPick('${g.id}')">${gem(g.id,72)}<span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span></button>`).join('')}
+      ${CONTENT.games.map(g=>`<button type="button" class="card" onclick="hubPick('${g.id}')"><span class="g-tile" style="--gc:${GAME_COLOR[g.id]||'#3b82f6'}">${gem(g.id,44)}</span><span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span></button>`).join('')}
     </section>`);
 }
 function renderGameSubject(){
