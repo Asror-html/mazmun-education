@@ -1,6 +1,12 @@
 -- Run once in Supabase -> SQL Editor (after admin.sql and questions.sql: needs is_admin() and is_approved()).
 -- Safe to run again. Lets teachers attach a PDF to a book (private storage, 20 MB max).
 
+-- Same helper as in questions.sql (created here too so this file runs on its own; needs profiles.approved from admin.sql).
+create or replace function public.is_approved()
+returns boolean language sql security definer stable set search_path = public as $$
+  select exists (select 1 from public.profiles where id = auth.uid() and (approved or role = 'admin'));
+$$;
+
 alter table public.books add column if not exists pdf_path text;
 
 -- A teacher may update their own books (e.g. to attach a PDF). The admin policy already exists.
