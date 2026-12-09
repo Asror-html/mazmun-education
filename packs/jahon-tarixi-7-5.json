@@ -1,0 +1,320 @@
+{
+ "id": "jahon-tarixi-7-5",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: Cherkov, Salib yurishlari va o'rta asr shaharlari",
+ "quizbattle": {
+  "categories": [
+   "Xristian cherkovi",
+   "Salib yurishlari",
+   "Yevropa shaharlari",
+   "Osiyo shaharlari"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Xristian cherkovi-100": {
+    "q": "Xristian cherkovi qaysi yili rasman katolik va pravoslav qismlarga bo'lingan?",
+    "a": "1054-yilda"
+   },
+   "Xristian cherkovi-200": {
+    "q": "Indulgensiya nima?",
+    "a": "Papa tomonidan gunohlarni kechish haqidagi, pulga sotilgan yorliq"
+   },
+   "Xristian cherkovi-300": {
+    "q": "Yeretiklarga (dahriylarga) qarshi kurashish uchun tuzilgan cherkov sudi qanday nomlangan?",
+    "a": "Inkvizitsiya"
+   },
+   "Salib yurishlari-100": {
+    "q": "Salib yurishlari qaysi yillar oralig'ida bo'lib o'tgan?",
+    "a": "1096–1270-yillar"
+   },
+   "Salib yurishlari-200": {
+    "q": "Papa Urban II salib yurishlariga qaysi shaharda va qaysi yili chaqirgan?",
+    "a": "Fransiyaning Klermon shahrida, 1095-yilda"
+   },
+   "Salib yurishlari-300": {
+    "q": "1187-yilda salibchilardan Quddusni tortib olgan hukmdor kim va u qaysi davlatga asos solgan?",
+    "a": "Salohiddin Ayyubiy; Ayyubiylar davlati"
+   },
+   "Yevropa shaharlari-100": {
+    "q": "O'rta asr hunarmandlarining kasbiy uyushmasi qanday nomlangan?",
+    "a": "Sex"
+   },
+   "Yevropa shaharlari-200": {
+    "q": "Shimoliy dengiz savdosidagi Germaniyaning 70 dan ortiq shaharlari ittifoqi qanday atalgan?",
+    "a": "Ganza"
+   },
+   "Yevropa shaharlari-300": {
+    "q": "Xubilay saroyida 17 yil xizmat qilib, Xitoy haqida kitob yozgan venetsiyalik sayyoh kim?",
+    "a": "Marko Polo"
+   },
+   "Osiyo shaharlari-100": {
+    "q": "Osiyoning o'rta asrlardagi qaysi ikki O'rta Osiyo shahri yirik markaz bo'lgan?",
+    "a": "Buxoro va Samarqand"
+   },
+   "Osiyo shaharlari-200": {
+    "q": "O'rta Osiyo shaharlarining asosiy qismlari — shahar hokimi qal'asi va aholi yashaydigan qism qanday atalgan?",
+    "a": "Ark va shahriston"
+   },
+   "Osiyo shaharlari-300": {
+    "q": "Xitoyliklar qurgan 600–700 kishi sig'adigan yirik kemalar qanday nomlangan?",
+    "a": "Jonkalar"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Kiyev Rusi va Bolgariya pravoslav xristianlikni qaysi asr oxirida va qayerdan qabul qilgan?",
+   "a": "X asr oxirida, Vizantiyadan"
+  },
+  {
+   "q": "Papalar davlati (Papa viloyati) qaysi yili tashkil topgan?",
+   "a": "756-yilda"
+  },
+  {
+   "q": "Katolik cherkovi ruhoniylarga uylanishni taqiqlashi qanday atalgan?",
+   "a": "Selebat"
+  },
+  {
+   "q": "Cherkov aholidan qanday soliq undirgan?",
+   "a": "Ushr (hosilning 1/10 qismi)"
+  },
+  {
+   "q": "Katolik cherkovi qaysi papa davrida qudratining cho'qqisiga chiqqan?",
+   "a": "Innokentiy III (1198–1216)"
+  },
+  {
+   "q": "Inkvizitsiya qaysi papa davrida avj olgan?",
+   "a": "Grigoriy IX (1227–1241)"
+  },
+  {
+   "q": "Salib yurishlariga nom bergan belgi nima?",
+   "a": "Kiyimga tikilgan matodan xoch (salib)"
+  },
+  {
+   "q": "Birinchi salib yurishi natijasida qaysi davlat asosiy salibchi davlat bo'lgan?",
+   "a": "Quddus qirolligi"
+  },
+  {
+   "q": "Ikkinchi salib yurishi qaysi yillarda bo'lgan?",
+   "a": "1147–1149-yillarda"
+  },
+  {
+   "q": "To'rtinchi salib yurishida qaysi shahar talangan?",
+   "a": "Konstantinopol (1202–1204); Lotin imperiyasi tuzilgan"
+  },
+  {
+   "q": "Bolalar salib yurishini kim va qaysi yili boshlagan?",
+   "a": "Cho'pon bola Stefan, 1212-yilda"
+  },
+  {
+   "q": "Salibchilar Sharqdan Yevropaga qaysi ekinlarni olib kelgan (2 tasi)?",
+   "a": "Limon, o'rik, sholi, grechixa, tarvuz, shakarqamish"
+  },
+  {
+   "q": "Yevropada hunarmandchilik qishloq xo'jaligidan qaysi asrlarda ajrala boshlagan?",
+   "a": "X–XI asrlarda"
+  },
+  {
+   "q": "Shahar kengashi binosi qanday atalgan?",
+   "a": "Ratusha"
+  },
+  {
+   "q": "Xalfalik muddati qancha bo'lgan?",
+   "a": "Kasbning murakkabligiga qarab 2–7 yil"
+  },
+  {
+   "q": "Yaponiyada Xeyyan shahri 1177-yildagi yong'indan keyin qanday nom olgan?",
+   "a": "Kioto (mamlakat poytaxti bo'lgan)"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Katolik",
+   "def": "G'arbiy (Rim) xristian cherkovi, «jahon» ma'nosida"
+  },
+  {
+   "term": "Pravoslav",
+   "def": "Sharqiy xristian cherkovi, «sof din» ma'nosida"
+  },
+  {
+   "term": "Indulgensiya",
+   "def": "Pulga sotilgan papa afv yorlig'i"
+  },
+  {
+   "term": "Interdikt",
+   "def": "Mamlakatda ibodatlarni vaqtincha taqiqlash jazosi"
+  },
+  {
+   "term": "Yeretiklar",
+   "def": "Cherkov ta'limotiga qarshi chiqqan dahriylar"
+  },
+  {
+   "term": "Inkvizitsiya",
+   "def": "Yeretiklarni qidirib jazolagan cherkov sudi"
+  },
+  {
+   "term": "Urban II",
+   "def": "1095-yilda Klermonda salib yurishiga chaqirgan papa"
+  },
+  {
+   "term": "Salibchilar",
+   "def": "Quddusni ozod qilish uchun Sharqqa yurish qilgan ritsarlar"
+  },
+  {
+   "term": "Tampliyerlar",
+   "def": "Ziyoratchilarni himoya qilgan, boyliklari afsona bo'lgan ritsarlik ordeni"
+  },
+  {
+   "term": "Gospitalyerlar",
+   "def": "Dastlabki diniy-ritsarlik ordeni (ioanniylar)"
+  },
+  {
+   "term": "Salohiddin",
+   "def": "1187-yilda Quddusni qaytarib olgan Ayyubiylar asoschisi"
+  },
+  {
+   "term": "Lotin imperiyasi",
+   "def": "To'rtinchi salib yurishidan keyin Vizantiya xarobalarida tuzilgan davlat"
+  },
+  {
+   "term": "Sex",
+   "def": "O'rta asr hunarmandlarining kasbiy uyushmasi"
+  },
+  {
+   "term": "Xalfa",
+   "def": "Ustaning yordamchisi, ustalikka o'tishni kutgan hunarmand"
+  },
+  {
+   "term": "Ganza",
+   "def": "Shimoliy Yevropa savdo shaharlari ittifoqi"
+  },
+  {
+   "term": "Marko Polo",
+   "def": "XIII asrda Xitoyga sayohat qilgan venetsiyalik savdogar"
+  },
+  {
+   "term": "Ark",
+   "def": "O'rta Osiyo shahrida hokim qal'asi"
+  },
+  {
+   "term": "Shahriston",
+   "def": "Shaharning asosiy aholi yashaydigan qismi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Xristian cherkovi 1054-yilda katolik va pravoslav qismlarga bo'lingan",
+   "a": true
+  },
+  {
+   "q": "Katolik cherkovida ruhoniylarga uylanish ruxsat etilgan",
+   "a": false
+  },
+  {
+   "q": "Cherkov aholidan hosilning 1/10 qismi miqdorida ushr solig'i undirgan",
+   "a": true
+  },
+  {
+   "q": "Innokentiy III davrida katolik cherkovi qudratining cho'qqisiga chiqqan",
+   "a": true
+  },
+  {
+   "q": "Inkvizitsiya Grigoriy IX davrida avj olgan",
+   "a": true
+  },
+  {
+   "q": "Salib yurishlari 1096–1270-yillarda bo'lib o'tgan",
+   "a": true
+  },
+  {
+   "q": "Papa Urban II 1095-yilda Rimda salib yurishiga chaqirgan",
+   "a": false
+  },
+  {
+   "q": "Salibchilar Quddusni 1099-yilda egallagan",
+   "a": true
+  },
+  {
+   "q": "Salohiddin Ayyubiy 1187-yilda Quddusni qaytarib olgan",
+   "a": true
+  },
+  {
+   "q": "To'rtinchi salib yurishida salibchilar Konstantinopolni talagan",
+   "a": true
+  },
+  {
+   "q": "Bolalar salib yurishi 1212-yilda boshlangan",
+   "a": true
+  },
+  {
+   "q": "Salib yurishlari Sharqda kuchli xristian davlati yaratish maqsadiga erishgan",
+   "a": false
+  },
+  {
+   "q": "Yevropaga shamol tegirmonlari salib yurishlaridan keyin kirib kelgan",
+   "a": true
+  },
+  {
+   "q": "Sexlar hunarmandlarning kasbiy uyushmasi bo'lgan",
+   "a": true
+  },
+  {
+   "q": "O'rta asr Yevropa shaharlarida suv quvurlari va kanalizatsiya yaxshi rivojlangan",
+   "a": false
+  },
+  {
+   "q": "Marko Polo Xubilay saroyida 17 yil xizmat qilgan",
+   "a": true
+  },
+  {
+   "q": "Samarqand va Buxoro Osiyoning yirik shaharlari qatorida bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Xitoy shaharlarida chiqindilarni tozalash va o't o'chirish yo'lga qo'yilgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 756,
+   "event": "Italiyada Rim papalari davlati (Papa viloyati) tashkil topdi"
+  },
+  {
+   "year": 1054,
+   "event": "Xristian cherkovi katolik va pravoslav qismlarga bo'lindi"
+  },
+  {
+   "year": 1095,
+   "event": "Papa Urban II Klermonda salib yurishiga chaqirdi"
+  },
+  {
+   "year": 1099,
+   "event": "Salibchilar Quddusni egalladi"
+  },
+  {
+   "year": 1147,
+   "event": "Ikkinchi salib yurishi boshlandi"
+  },
+  {
+   "year": 1187,
+   "event": "Salohiddin Quddusni salibchilardan qaytarib oldi"
+  },
+  {
+   "year": 1202,
+   "event": "To'rtinchi salib yurishi boshlandi"
+  },
+  {
+   "year": 1212,
+   "event": "Bolalar salib yurishi bo'lib o'tdi"
+  },
+  {
+   "year": 1270,
+   "event": "Lyudovik IX ning so'nggi salib yurishi"
+  }
+ ]
+}

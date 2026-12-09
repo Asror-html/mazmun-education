@@ -1,0 +1,308 @@
+{
+ "id": "jahon-tarixi-7-6",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: O'rta asrlar madaniyati",
+ "quizbattle": {
+  "categories": [
+   "Yevropa va Vizantiya",
+   "Arab xalifaligi ilm-fani",
+   "Sharq xalqlari madaniyati",
+   "Arab me'morchiligi va adabiyoti"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Yevropa va Vizantiya-100": {
+    "q": "Buyuk Karl davridagi madaniy yuksalish qanday nomlangan?",
+    "a": "«Karolinglar uyg'onishi»"
+   },
+   "Yevropa va Vizantiya-200": {
+    "q": "Yevropadagi dastlabki ikki universitetni ayting.",
+    "a": "Italiyadagi Boloniya va Fransiyadagi Parij universitetlari"
+   },
+   "Yevropa va Vizantiya-300": {
+    "q": "Ayo Sofiya ibodatxonasi Konstantinopolda qaysi yillarda qurilgan va gumbazining diametri qancha?",
+    "a": "532–537-yillarda; 31,5 metr"
+   },
+   "Arab xalifaligi ilm-fani-100": {
+    "q": "Bag'doddagi «Bayt ul-hikma» nima degani va u nimani birlashtirgan?",
+    "a": "«Donishmandlik uyi» — olimlarni birlashtirgan ilmiy muassasa (kutubxonasi bilan)"
+   },
+   "Arab xalifaligi ilm-fani-200": {
+    "q": "Ibn Sinoning mashhur tibbiyotga oid shoh asari qaysi va u G'arbda qanday nom bilan mashhur?",
+    "a": "«Al-qonun fit-tib»; Avitsenna"
+   },
+   "Arab xalifaligi ilm-fani-300": {
+    "q": "Ahmad Farg'oniy Misrda qanday asbob qurgan va Beruniy qaysi yillarda yashagan?",
+    "a": "Nilometr; Beruniy 973–1048-yillarda"
+   },
+   "Sharq xalqlari madaniyati-100": {
+    "q": "Xitoyda qaysi asrdayoq bo'rtma iyeroglifli kitob bosmadan chiqarilgan?",
+    "a": "IX asrda"
+   },
+   "Sharq xalqlari madaniyati-200": {
+    "q": "Yaponiyada yapon alifbosi qaysi asr o'rtalarida kashf qilingan?",
+    "a": "IX asr o'rtalarida"
+   },
+   "Sharq xalqlari madaniyati-300": {
+    "q": "Hindistondagi qoyalarga o'yib ishlangan 29 xonali mashhur buddaviylik ibodatxonasi qaysi?",
+    "a": "Ajanta"
+   },
+   "Arab me'morchiligi va adabiyoti-100": {
+    "q": "Arab adabiyotining mashhur durdonasi qaysi?",
+    "a": "«Ming bir kecha»"
+   },
+   "Arab me'morchiligi va adabiyoti-200": {
+    "q": "Ispaniyaning Granada shahridagi mashhur saroy qanday nomlanadi?",
+    "a": "Al-Hamro saroyi"
+   },
+   "Arab me'morchiligi va adabiyoti-300": {
+    "q": "Islom nima uchun masjid-madrasa devorlarini jonzotlar suratlari bilan emas, harflar bilan bezatgan?",
+    "a": "Inson va jonivorlar suratini chizish taqiqlangan; devorlar Qur'on oyatlari yozilgan arab harflari bilan bezatilgan"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Buyuk Karl xalq maktablarini kimga topshirgan?",
+   "a": "Anglosaks olimi, rohib Alkuinga"
+  },
+  {
+   "q": "Buyuk Karl hayoti haqida ma'lumot bergan tarixchi kim?",
+   "a": "Eyngard («mehnatsevar chumoli»)"
+  },
+  {
+   "q": "Vizantiyada IX asrda ochilgan oliy maktab qanday nomlangan?",
+   "a": "Magnavr oliy maktabi"
+  },
+  {
+   "q": "Vizantiyaning VII asrda ixtiro qilingan dengiz janglari quroli qanday nomlangan?",
+   "a": "«Yunon olovi»"
+  },
+  {
+   "q": "Vizantiya tarixchilaridan ikkitasini ayting.",
+   "a": "Kesariyalik Prokopiy (VI asr), Lev Diakon (X asr)"
+  },
+  {
+   "q": "«Yetti erkin san'at»ga qaysi fanlar kirgan (4 tasi)?",
+   "a": "Grammatika, ritorika, dialektika, arifmetika, geometriya, astronomiya, musiqa"
+  },
+  {
+   "q": "Yevropada birinchi universitetlar qaysi asrlarda paydo bo'lgan?",
+   "a": "XI–XII asrlarda"
+  },
+  {
+   "q": "O'rta asr universitetlari odatda nechta fakultetdan iborat bo'lgan?",
+   "a": "To'rtta: san'at, tibbiyot, huquqshunoslik, ilohiyot"
+  },
+  {
+   "q": "Xorazmiy qaysi fanga asos solgan?",
+   "a": "Algebraga"
+  },
+  {
+   "q": "Beruniy Yerning shakli va Quyoshga nisbatan holati haqida qanday fikr bildirgan?",
+   "a": "Yer dumaloq; koinot markazi Quyosh, Yer uning atrofida aylanadi"
+  },
+  {
+   "q": "Arab sayyohlaridan ikkitasini ayting.",
+   "a": "Al-Ma'sudiy, ibn Dast, ibn Fadlan, ibn Batuta"
+  },
+  {
+   "q": "Arablar hindlardan nimalarni o'rganganlar?",
+   "a": "Raqamlar, shakarqamishdan shakar olish, apelsin va limon yetishtirish"
+  },
+  {
+   "q": "«Bayt ul-hikma» kutubxonasida qancha jild qo'lyozma saqlangan?",
+   "a": "400 ming jild"
+  },
+  {
+   "q": "Xitoyda IX asrda nima chop etilgan?",
+   "a": "Ilk bo'rtma iyeroglifli kitob; ilk gazeta"
+  },
+  {
+   "q": "Xitoyning eng katta bayrami qaysi?",
+   "a": "Yangi yil"
+  },
+  {
+   "q": "Hindistonlik buyuk dramaturg kim?",
+   "a": "Kalidasa"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Karolinglar uyg'onishi",
+   "def": "Buyuk Karl davridagi madaniy yuksalish"
+  },
+  {
+   "term": "Alkuin",
+   "def": "Karl maktablarini boshqargan, ilk darsliklarni yozgan anglosaks rohib"
+  },
+  {
+   "term": "Eyngard",
+   "def": "Buyuk Karl hayotini yozgan «mehnatsevar chumoli» laqabli tarixchi"
+  },
+  {
+   "term": "Magnavr",
+   "def": "Konstantinopoldagi IX asr oliy maktabi"
+  },
+  {
+   "term": "Yunon olovi",
+   "def": "Vizantiyaning dengiz janglarida ishlatilgan yonuvchi aralashmasi"
+  },
+  {
+   "term": "Mozaika",
+   "def": "Rangli tosh va shishadan ishlangan naqsh yoki tasvir"
+  },
+  {
+   "term": "Freska",
+   "def": "Nam suvoq ustiga tushirilgan rangli tasvir"
+  },
+  {
+   "term": "Ikona",
+   "def": "Yog'ochga ishlangan avliyo va Injil sahnalari tasviri"
+  },
+  {
+   "term": "Yetti erkin san'at",
+   "def": "O'rta asr maktablarida o'qitilgan yetti fan"
+  },
+  {
+   "term": "Universitet",
+   "def": "XI–XII asrlarda paydo bo'lgan oliy o'quv yurti"
+  },
+  {
+   "term": "Bayt ul-hikma",
+   "def": "Bag'doddagi «Donishmandlik uyi» ilmiy muassasasi"
+  },
+  {
+   "term": "Algebra",
+   "def": "Xorazmiy asos solgan matematika sohasi"
+  },
+  {
+   "term": "Avitsenna",
+   "def": "Ibn Sinoning G'arbdagi nomi"
+  },
+  {
+   "term": "Ming bir kecha",
+   "def": "Arab xalqlarining ertak va rivoyatlari to'plami"
+  },
+  {
+   "term": "Al-Hamro",
+   "def": "Granadadagi arab me'morchiligi saroyi"
+  },
+  {
+   "term": "Ajanta",
+   "def": "Hindistondagi qoyaga o'yib ishlangan buddaviylik ibodatxonasi"
+  },
+  {
+   "term": "Sanskrit",
+   "def": "Hindistonning qadimgi va o'rta asrlar adabiy tili"
+  },
+  {
+   "term": "Kalidasa",
+   "def": "Hindistonning buyuk dramaturgi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Buyuk Karl davrida «Karolinglar uyg'onishi» deb nomlangan madaniy yuksalish boshlangan",
+   "a": true
+  },
+  {
+   "q": "Alkuin Buyuk Karlning maktablarini boshqargan",
+   "a": true
+  },
+  {
+   "q": "Vizantiyada madaniyat G'arbiy Yevropadagidek chuqur inqirozga uchragan",
+   "a": false
+  },
+  {
+   "q": "Ayo Sofiya ibodatxonasi Yustinian davrida qurilgan",
+   "a": true
+  },
+  {
+   "q": "«Yunon olovi» Vizantiyada VII asrda ixtiro qilingan",
+   "a": true
+  },
+  {
+   "q": "O'rta asr G'arbiy Yevropa maktablarida o'qitish milliy tillarda olib borilgan",
+   "a": false
+  },
+  {
+   "q": "Yevropada Boloniya va Parij dastlabki universitetlar qatorida bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Arablar Aristotel va Yevklid asarlarini arab tiliga tarjima qilgan",
+   "a": true
+  },
+  {
+   "q": "Xorazmiy geometriyaga asos solgan",
+   "a": false
+  },
+  {
+   "q": "Beruniy Yerning dumaloqligini aniqlagan",
+   "a": true
+  },
+  {
+   "q": "Ibn Sinoni Yevropada Avitsenna deb atashgan",
+   "a": true
+  },
+  {
+   "q": "«Bayt ul-hikma» Bag'dodda tashkil etilgan",
+   "a": true
+  },
+  {
+   "q": "Arab xalifaligida masjid devorlari odamlar suratlari bilan bezatilgan",
+   "a": false
+  },
+  {
+   "q": "Xitoyda IX asrda ilk bo'rtma iyeroglifli kitob bosmadan chiqarilgan",
+   "a": true
+  },
+  {
+   "q": "Xitoyliklar kompas va seysmografni ixtiro qilgan",
+   "a": true
+  },
+  {
+   "q": "Yapon alifbosi IX asr o'rtalarida kashf qilingan",
+   "a": true
+  },
+  {
+   "q": "Koreyada buddizm IV asr oxirlarida tarqala boshlagan",
+   "a": true
+  },
+  {
+   "q": "Hindlar o'nlik hisob tizimini yaratgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 532,
+   "event": "Konstantinopolda Ayo Sofiya ibodatxonasi qurilishi boshlandi (532–537)"
+  },
+  {
+   "year": 783,
+   "event": "Muhammad al-Xorazmiy tug'ildi"
+  },
+  {
+   "year": 973,
+   "event": "Abu Rayhon Beruniy tug'ildi"
+  },
+  {
+   "year": 980,
+   "event": "Abu Ali ibn Sino tug'ildi"
+  },
+  {
+   "year": 1037,
+   "event": "Ibn Sino vafot etdi"
+  },
+  {
+   "year": 1048,
+   "event": "Beruniy vafot etdi"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "jahon-tarixi-7-3",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: Saljuqiylar, Mo'g'ullar, Hindiston va Xitoy",
+ "quizbattle": {
+  "categories": [
+   "Saljuqiylar",
+   "Mo'g'ullar",
+   "Hindiston",
+   "Xitoy"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Saljuqiylar-100": {
+    "q": "Saljuqiylar davlatiga kim va qaysi yili asos solgan?",
+    "a": "Sulton To'g'rulbek, 1038-yilda"
+   },
+   "Saljuqiylar-200": {
+    "q": "Saljuqiylar qaysi jangda vizantiyaliklarni yengib, Kichik Osiyoga yo'l ochgan va qaysi yili?",
+    "a": "Mansikert jangida, 1071-yilda"
+   },
+   "Saljuqiylar-300": {
+    "q": "Saljuqiylarning eng yuksalgan davri qaysi sulton davriga to'g'ri keladi va u qaysi yillarda hukmronlik qilgan?",
+    "a": "Malikshoh; 1072–1092-yillar"
+   },
+   "Mo'g'ullar-100": {
+    "q": "Temuchin qaysi yili va qayerda ulug' xon deb e'lon qilingan?",
+    "a": "1206-yilda Onon daryosi bo'yidagi qurultoyda; unvoni — Chingizxon"
+   },
+   "Mo'g'ullar-200": {
+    "q": "Chingizxon davlatining poytaxti qaysi shahar edi?",
+    "a": "Qoraqurum"
+   },
+   "Mo'g'ullar-300": {
+    "q": "1260-yilda mo'g'ullarni Ayn-Jalutda yengib, ularni to'xtatgan Misr sultoni kim?",
+    "a": "Sayfiddin Qutuz («Mo'g'ullar g'olibi»)"
+   },
+   "Hindiston-100": {
+    "q": "Hindistonda Guptalar sulolasiga kim asos solgan?",
+    "a": "Chandragupta"
+   },
+   "Hindiston-200": {
+    "q": "Hindistondagi to'rt asosiy tabaqa (kasta)ni ayting.",
+    "a": "Brahmanlar, kshatriylar, vayshilar, shudralar"
+   },
+   "Hindiston-300": {
+    "q": "G'azna hukmdori Mahmud XI asr boshida Hindistonga necha marta yurish qilgan va XIII asr boshida qaysi sultonlik tuzilgan?",
+    "a": "17 marta; Dehli sultonligi"
+   },
+   "Xitoy-100": {
+    "q": "Xitoy imperatorlari qanday nom bilan atalgan?",
+    "a": "Osmon o'g'li"
+   },
+   "Xitoy-200": {
+    "q": "Osmonosti imperiyasini boshqargan to'rt sulolani ayting (Suydan Sungacha).",
+    "a": "Suy, Tan, U Day, Sun"
+   },
+   "Xitoy-300": {
+    "q": "Xitoy qaysi yili va kim tomonidan to'liq bosib olingan?",
+    "a": "1279-yilda mo'g'ul hukmdori Xubilay tomonidan"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Saljuqiylar sulolasi nomi qaysi shaxs ismidan olingan?",
+   "a": "O'g'uz boshlig'i Saljuqbek ibn Do'kak"
+  },
+  {
+   "q": "Saljuqiylar qaysi yili Xurosonga ko'chib o'tgan?",
+   "a": "1025-yilda"
+  },
+  {
+   "q": "Alp Arslon qaysi yillarda hukmronlik qilgan?",
+   "a": "1063–1072-yillarda"
+  },
+  {
+   "q": "Malikshoh 1074-yilda qaysi shaharlarni egallagan?",
+   "a": "Buxoro va Samarqandni"
+  },
+  {
+   "q": "Anatoliyada o'g'uzlar qaysi sultonlikni tuzgan?",
+   "a": "Ko'niya sultonligini"
+  },
+  {
+   "q": "Kichik Osiyoda turk millati qaysi asr oxiridan shakllana boshlagan?",
+   "a": "XI asr oxiridan"
+  },
+  {
+   "q": "Mo'g'ullarda urug' boshliqlari qanday atalgan?",
+   "a": "No'yonlar"
+  },
+  {
+   "q": "Chingiz so'zi qanday ma'nolarni anglatadi?",
+   "a": "«Kuchli», «qudratli», «toza»"
+  },
+  {
+   "q": "Chingizxonning maxsus gvardiyasi qanday atalgan?",
+   "a": "Keshik"
+  },
+  {
+   "q": "Chingizxon 1224-yilda yerlarni qaysi o'g'illariga bo'lib bergan?",
+   "a": "Jo'ji, Chig'atoy, O'qtoy va Tuluga"
+  },
+  {
+   "q": "Botuxon 1237–1242-yillarda qaysi davlatga asos solgan?",
+   "a": "Oltin O'rda"
+  },
+  {
+   "q": "Hindistonda Xarsha imperiyasi qaysi yillarda hukmronlik qilgan?",
+   "a": "606–647-yillarda"
+  },
+  {
+   "q": "Rajputlar so'zi nimani anglatadi?",
+   "a": "«Podsholar o'g'illari»"
+  },
+  {
+   "q": "Xitoyda Konfutsiy va Lao-szi ta'limotlari qaysi asrda qaror topgan?",
+   "a": "Mil. avv. V asrda"
+  },
+  {
+   "q": "Xitoyda amaldorlar qanday tanlab olingan?",
+   "a": "Davlat imtihonlari orqali"
+  },
+  {
+   "q": "Xitoyda mil. avv. IV asrdan 1644-yilgacha qurilgan va ta'mirlangan inshoot qaysi?",
+   "a": "Buyuk Xitoy devori"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Saljuqbek",
+   "def": "Saljuqiylar sulolasiga nom bergan o'g'uz boshlig'i"
+  },
+  {
+   "term": "To'g'rulbek",
+   "def": "1038-yilda Saljuqiylar davlatiga asos solgan sulton"
+  },
+  {
+   "term": "Malikshoh",
+   "def": "1072–1092-yillarda Saljuqiylarni eng yuksak cho'qqiga olib chiqqan sulton"
+  },
+  {
+   "term": "Mansikert",
+   "def": "1071-yilda saljuqiylar vizantiyaliklarni yengan jang"
+  },
+  {
+   "term": "Ko'niya sultonligi",
+   "def": "Anatoliyadagi turk sultonligi, markazi Ko'niya"
+  },
+  {
+   "term": "Nizomulmulk",
+   "def": "Saljuqiylarning eng mashhur bosh vaziri, «Siyosatnoma» muallifi"
+  },
+  {
+   "term": "No'yon",
+   "def": "Mo'g'ul urug' boshlig'i"
+  },
+  {
+   "term": "Qurultoy",
+   "def": "Mo'g'ul qabilalarining oliy yig'ini"
+  },
+  {
+   "term": "Keshik",
+   "def": "Chingizxonning maxsus gvardiyasi"
+  },
+  {
+   "term": "Ulus",
+   "def": "Chingizxon farzandlariga bo'lib berilgan mo'g'ul hududlari"
+  },
+  {
+   "term": "Oltin O'rda",
+   "def": "Botuxon Sharqiy Yevropada asos solgan davlat"
+  },
+  {
+   "term": "Ayn-Jalut",
+   "def": "1260-yilda Qutuz mo'g'ullarni yengib, ularni to'xtatgan jang joyi"
+  },
+  {
+   "term": "Kasta",
+   "def": "Hindistondagi irsiy, kasbga asoslangan tabaqa"
+  },
+  {
+   "term": "Brahmanlar",
+   "def": "Hind kohinlari, o'qituvchilari va shifokorlari tabaqasi"
+  },
+  {
+   "term": "Rajputlar",
+   "def": "Hind ritsarlari, «podsholar o'g'illari»"
+  },
+  {
+   "term": "Osmon o'g'li",
+   "def": "Xitoy imperatorining unvoni"
+  },
+  {
+   "term": "Konfutsiylik",
+   "def": "Insoniylik va odob qoidalariga asoslangan xitoy ta'limoti"
+  },
+  {
+   "term": "Dehli sultonligi",
+   "def": "XIII asr boshida Hindistonning shimolida tuzilgan musulmon davlati"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Saljuqiylar davlatiga 1038-yilda To'g'rulbek asos solgan",
+   "a": true
+  },
+  {
+   "q": "Saljuqiylar Bag'dodni 1055-yilda egallagan",
+   "a": true
+  },
+  {
+   "q": "Malikshoh 1074-yilda Buxoro va Samarqandni egallagan",
+   "a": true
+  },
+  {
+   "q": "Mansikert jangida saljuqiylar vizantiyaliklardan mag'lub bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Saljuqiylar davlat boshqaruvini sharqdagi musulmon davlatlardan qabul qilgan",
+   "a": true
+  },
+  {
+   "q": "Saljuqiylarning mashhur vaziri Nizomulmulk «Siyosatnoma» asarini yozgan",
+   "a": true
+  },
+  {
+   "q": "Temuchin 1206-yilda Chingizxon unvonini olgan",
+   "a": true
+  },
+  {
+   "q": "Mo'g'ullar asosan o'troq dehqonchilik bilan shug'ullangan",
+   "a": false
+  },
+  {
+   "q": "Mo'g'ullar qo'shini o'nlik tizimga asoslangan",
+   "a": true
+  },
+  {
+   "q": "Botuxon Oltin O'rdaga asos solgan",
+   "a": true
+  },
+  {
+   "q": "Xuloku 1258-yilda Bag'dodni egallagan",
+   "a": true
+  },
+  {
+   "q": "Mo'g'ullarni Ayn-Jalutda Qutuz mag'lub etgan",
+   "a": true
+  },
+  {
+   "q": "Hindistonda kasta tuzumi qadimgi an'analarini saqlagan",
+   "a": true
+  },
+  {
+   "q": "Xarsha buddaviylik dinini qabul qilgan",
+   "a": true
+  },
+  {
+   "q": "Rajputlar o'tochar qurollarni qo'rqoqlar quroli hisoblagan",
+   "a": true
+  },
+  {
+   "q": "Xitoyda amaldorlar merosxo'rlik asosida tayinlangan",
+   "a": false
+  },
+  {
+   "q": "Xitoyliklar porox va kitob bosishni kashf etgan",
+   "a": true
+  },
+  {
+   "q": "Xitoy 1279-yilda mo'g'ullar tomonidan bosib olingan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1025,
+   "event": "Saljuqiylar Xurosonga ko'chib o'tdi"
+  },
+  {
+   "year": 1038,
+   "event": "To'g'rulbek Saljuqiylar davlatiga asos soldi"
+  },
+  {
+   "year": 1055,
+   "event": "Saljuqiylar Bag'dodni egalladi"
+  },
+  {
+   "year": 1071,
+   "event": "Mansikert jangi: saljuqiylar vizantiyaliklarni yengdi"
+  },
+  {
+   "year": 1074,
+   "event": "Malikshoh Buxoro va Samarqandni egalladi"
+  },
+  {
+   "year": 1206,
+   "event": "Temuchin Chingizxon unvonini oldi"
+  },
+  {
+   "year": 1219,
+   "event": "Mo'g'ullar Xorazmshohlar davlatiga bostirib kirdi"
+  },
+  {
+   "year": 1237,
+   "event": "Botuxon Sharqiy Yevropaga yurish boshladi"
+  },
+  {
+   "year": 1258,
+   "event": "Xuloku Bag'dodni egalladi"
+  },
+  {
+   "year": 1260,
+   "event": "Ayn-Jalut jangi: Qutuz mo'g'ullarni yengdi"
+  },
+  {
+   "year": 1279,
+   "event": "Xubilay Xitoyni to'liq bosib oldi"
+  },
+  {
+   "year": 1308,
+   "event": "Ko'niya sultonligi beyliklarga bo'linib ketdi"
+  }
+ ]
+}

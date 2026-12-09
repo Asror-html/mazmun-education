@@ -1,0 +1,328 @@
+{
+ "id": "jahon-tarixi-7-1",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: German qirolliklari, Franklar, Angliya, Muqaddas Rim",
+ "quizbattle": {
+  "categories": [
+   "German qabilalari",
+   "Franklar davlati",
+   "Anglosakslar",
+   "Muqaddas Rim imperiyasi"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "German qabilalari-100": {
+    "q": "Qaysi ikki muallif german qabilalari haqida ilk yozma ma'lumot qoldirgan?",
+    "a": "Yuliy Sezar («Galliya urushi haqida xotiralar») va Korneliy Tatsit («Germaniya»)"
+   },
+   "German qabilalari-200": {
+    "q": "G'arbiy Rim imperiyasining so'nggi imperatorini 476-yilda kim taxtdan ag'dargan?",
+    "a": "Sarkarda Odoakr (imperator Romul Avgustulni)"
+   },
+   "German qabilalari-300": {
+    "q": "410-yilda vestgotlar Rimni qaysi sarkarda boshchiligida egallab, necha kun talagan?",
+    "a": "Alarix boshchiligida; uch kun"
+   },
+   "Franklar davlati-100": {
+    "q": "Franklar qirolligiga asos solgan, Merovinglar sulolasi vakili qirol kim?",
+    "a": "Xlodvig"
+   },
+   "Franklar davlati-200": {
+    "q": "Karl Martell arablar hujumini qaysi jangda to'xtatdi va qaysi yili?",
+    "a": "Puate jangida, 732-yilda"
+   },
+   "Franklar davlati-300": {
+    "q": "Buyuk Karlga qaysi yili va kim imperatorlik tojini kiygizdi?",
+    "a": "800-yil dekabrida Rim papasi Lev III"
+   },
+   "Anglosakslar-100": {
+    "q": "Normannlarga qarshi kurashgan va «Anglosakson solnomasi» tuzdirgan qirol kim?",
+    "a": "Buyuk Alfred (871–900)"
+   },
+   "Anglosakslar-200": {
+    "q": "Normandiya gersogi Vilgelm I Angliyani qaysi yili va qaysi jangda zabt etdi?",
+    "a": "1066-yilda, Gastings jangida"
+   },
+   "Anglosakslar-300": {
+    "q": "829-yilda anglosaks qirolliklarini yagona davlatga birlashtirgan Uesseks hukmdori kim?",
+    "a": "Ekbert"
+   },
+   "Muqaddas Rim imperiyasi-100": {
+    "q": "Muqaddas Rim imperiyasining asoschisi kim va u qaysi yili imperator deb e'lon qilingan?",
+    "a": "Otton I; 962-yilda"
+   },
+   "Muqaddas Rim imperiyasi-200": {
+    "q": "Otton I vengerlarni qaysi daryo sohilidagi jangda va qaysi yili yengdi?",
+    "a": "Lex daryosi sohilida, 955-yilda"
+   },
+   "Muqaddas Rim imperiyasi-300": {
+    "q": "Shtaufenlar sulolasining eng taniqli vakili va 1176-yilda Lenyano jangida mag'lub bo'lgan imperator kim?",
+    "a": "Fridrix I Barbarossa"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "German qabilalari qaysi hududlarda yashagan?",
+   "a": "Yevropaning shimolida, Reyndan Elba daryosigacha"
+  },
+  {
+   "q": "German qabilalarining siyosiy hayotida oliy hokimiyat organi qaysi edi?",
+   "a": "Qurollangan erkin vakillarning xalq majlisi"
+  },
+  {
+   "q": "Qadimgi germanlar nimani ilohiylashtirganlar?",
+   "a": "Tabiat kuchlarini: osmon, momaqaldiroq, shamol va yerni"
+  },
+  {
+   "q": "Rim imperiyasi qaysi yili G'arbiy va Sharqiy qismlarga bo'lingan?",
+   "a": "395-yilda"
+  },
+  {
+   "q": "Vestgotlar 418-yilda qaerda ilk varvar qirolligini tuzgan?",
+   "a": "Janubi-g'arbiy Galliyada"
+  },
+  {
+   "q": "Ostgotlar Italiyada qanday qirollik tuzgan va poytaxti qaysi shahar?",
+   "a": "Ostgot qirolligi; Ravenna"
+  },
+  {
+   "q": "Xlodvig qaysi yili xristian dinini qabul qilgan?",
+   "a": "496-yilda"
+  },
+  {
+   "q": "Sali franklarining qonunlari to'plami qanday nomlanadi?",
+   "a": "«Sali haqiqati»"
+  },
+  {
+   "q": "Karolinglar sulolasi qaysi yildan rasman hukmronlik qila boshlagan?",
+   "a": "751-yildan (Pipin Pakana)"
+  },
+  {
+   "q": "Buyuk Karl necha yil hukmronlik qilgan?",
+   "a": "46 yil (768–814)"
+  },
+  {
+   "q": "Buyuk Karlning «Yangi Rim imperiyasi» markazi qaysi shahar edi?",
+   "a": "Axen"
+  },
+  {
+   "q": "Fransiyada Kapetinglar sulolasiga qaysi yili va kim asos solgan?",
+   "a": "987-yilda graf Gugo Kapet"
+  },
+  {
+   "q": "Brittlar anglosakslardan yordam so'ragan qabilalar qaysilar?",
+   "a": "Angl, saks, yut va friz qabilalari"
+  },
+  {
+   "q": "Vikinglarni G'arbiy Yevropada va Rusda qanday atashgan?",
+   "a": "G'arbiy Yevropada normannlar, Rusda varyaglar"
+  },
+  {
+   "q": "Alfred davrida normannlarga qarshi kurash uchun qanday soliq joriy qilingan?",
+   "a": "«Daniyaliklar puli»"
+  },
+  {
+   "q": "Genrix II (1154–1189) baronlarga harbiy xizmat o'rniga qanday soliq to'lashga ruxsat bergan?",
+   "a": "«Qalqon puli»"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Konung",
+   "def": "German qabilasining boshlig'i"
+  },
+  {
+   "term": "Odoakr",
+   "def": "476-yilda so'nggi G'arbiy Rim imperatorini taxtdan ag'dargan sarkarda"
+  },
+  {
+   "term": "Alarix",
+   "def": "410-yilda Rimni egallagan vestgotlar sarkardasi"
+  },
+  {
+   "term": "Xlodvig",
+   "def": "Franklar qirolligining asoschisi, 496-yilda xristianlikni qabul qilgan"
+  },
+  {
+   "term": "Sali haqiqati",
+   "def": "Sali franklari odat-qonunlari to'plami"
+  },
+  {
+   "term": "Karl Martell",
+   "def": "732-yilda Puate jangida arablarni to'xtatgan; laqabi «Bolg'a»"
+  },
+  {
+   "term": "Benefitsiy",
+   "def": "Harbiy xizmat evaziga berilgan yer; keyinchalik feodga aylangan"
+  },
+  {
+   "term": "Pipin Pakana",
+   "def": "Karolinglar sulolasi birinchi qiroli, papaga Vatikan hududini bergan"
+  },
+  {
+   "term": "Buyuk Karl",
+   "def": "800-yilda imperator bo'lgan frank hukmdori"
+  },
+  {
+   "term": "Verden shartnomasi",
+   "def": "843-yilda Karolinglar imperiyasini uchga bo'lgan kelishuv"
+  },
+  {
+   "term": "Kapetinglar",
+   "def": "987-yilda Fransiyada hokimiyatga kelgan sulola"
+  },
+  {
+   "term": "Dumaloq stol",
+   "def": "Qirol Artur ritsarlarining teng o'tirish stoli (afsona)"
+  },
+  {
+   "term": "Vikinglar",
+   "def": "Skandinaviyalik dengizchi savdogar va bosqinchilar"
+  },
+  {
+   "term": "Buyuk Alfred",
+   "def": "Normannlarni to'xtatgan, ilm-fanga homiylik qilgan ingliz qiroli"
+  },
+  {
+   "term": "Vilgelm I",
+   "def": "1066-yilda Angliyani zabt etgan Normandiya gersogi"
+  },
+  {
+   "term": "Otton I",
+   "def": "962-yilda Muqaddas Rim imperiyasiga asos solgan"
+  },
+  {
+   "term": "Fridrix Barbarossa",
+   "def": "Muqaddas Rim imperiyasini eng qudratli qilgan Shtaufen imperatori"
+  },
+  {
+   "term": "Lenyano jangi",
+   "def": "1176-yilda Lombardiya shaharlari Fridrix I ni yengan jang"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "German qabilalari haqida ilk yozma ma'lumot Tatsitning «Germaniya» asarida keltirilgan",
+   "a": true
+  },
+  {
+   "q": "Germanlar mustahkam, zich qurilgan qishloqlarda yashagan",
+   "a": false
+  },
+  {
+   "q": "G'arbiy Rim imperiyasi 476-yilda tugagan",
+   "a": true
+  },
+  {
+   "q": "Vestgotlar 410-yilda Rimni egallab, uch kun talagan",
+   "a": true
+  },
+  {
+   "q": "Xlodvig xristianlikni 396-yilda qabul qilgan",
+   "a": false
+  },
+  {
+   "q": "Franklar davlati dastlab Shimoliy Galliyada tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Karl Martellning laqabi «Bolg'a» bo'lib, Puate jangi sharafiga berilgan",
+   "a": true
+  },
+  {
+   "q": "Pipin Pakana Meroving sulolasidan chiqqan",
+   "a": false
+  },
+  {
+   "q": "Papa Lev III Buyuk Karlga imperatorlik tojini kiygizgan",
+   "a": true
+  },
+  {
+   "q": "Verden shartnomasi 843-yilda tuzilgan",
+   "a": true
+  },
+  {
+   "q": "Rim legioni Britaniyadan 407-yilda qaytgan",
+   "a": true
+  },
+  {
+   "q": "Qirol Artur haqidagi rivoyatning tarixiy asosi sifatida Amvrosiy Avrelian ko'rsatiladi",
+   "a": true
+  },
+  {
+   "q": "Buyuk Alfred Angliyada doimiy soliqni birinchi marta joriy qilgan",
+   "a": true
+  },
+  {
+   "q": "Vilgelm I Angliyani 1066-yilda Gastings jangidan so'ng zabt etgan",
+   "a": true
+  },
+  {
+   "q": "Otton I vengerlarni 955-yilda Lex daryosi sohilida mag'lub etgan",
+   "a": true
+  },
+  {
+   "q": "Muqaddas Rim imperiyasining doimiy bitta poytaxti bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Imperatorlar va papalar o'rtasidagi kurash imperiyani zaiflashtirgan",
+   "a": true
+  },
+  {
+   "q": "Fridrix I Barbarossa Lenyano jangida g'alaba qozongan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 395,
+   "event": "Rim imperiyasi G'arbiy va Sharqiy qismlarga bo'lindi"
+  },
+  {
+   "year": 410,
+   "event": "Vestgotlar Alarix boshchiligida Rimni egalladi"
+  },
+  {
+   "year": 476,
+   "event": "Odoakr so'nggi G'arbiy Rim imperatorini taxtdan ag'dardi"
+  },
+  {
+   "year": 496,
+   "event": "Xlodvig xristian dinini qabul qildi"
+  },
+  {
+   "year": 732,
+   "event": "Karl Martell Puate jangida arablarni to'xtatdi"
+  },
+  {
+   "year": 751,
+   "event": "Pipin Pakana qirol bo'ldi, Karolinglar sulolasi boshlandi"
+  },
+  {
+   "year": 800,
+   "event": "Buyuk Karl imperator deb e'lon qilindi"
+  },
+  {
+   "year": 843,
+   "event": "Verden shartnomasi: imperiya uchga bo'lindi"
+  },
+  {
+   "year": 962,
+   "event": "Otton I imperator bo'ldi, Muqaddas Rim imperiyasi tashkil topdi"
+  },
+  {
+   "year": 1066,
+   "event": "Vilgelm I Gastings jangida Angliyani zabt etdi"
+  },
+  {
+   "year": 1176,
+   "event": "Lenyano jangida Fridrix I italiyaliklardan yengildi"
+  }
+ ]
+}

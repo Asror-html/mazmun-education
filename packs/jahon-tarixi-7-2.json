@@ -1,0 +1,340 @@
+{
+ "id": "jahon-tarixi-7-2",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: Vizantiya, slavyanlar, Islom va Arab xalifaligi",
+ "quizbattle": {
+  "categories": [
+   "Vizantiya",
+   "Slavyanlar",
+   "Islom dini",
+   "Arab xalifaligi"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Vizantiya-100": {
+    "q": "Sharqiy Rim imperiyasining (Vizantiyaning) poytaxti qaysi shahar edi?",
+    "a": "Konstantinopol"
+   },
+   "Vizantiya-200": {
+    "q": "Vizantiya o'z qudrati cho'qqisiga qaysi imperator davrida erishgan?",
+    "a": "Yustinian I (527–565)"
+   },
+   "Vizantiya-300": {
+    "q": "Yustinian davrida Konstantinopolda qaysi mashhur ibodatxona bunyod etilgan va Vizantiya hukmdori qanday atalgan?",
+    "a": "Ayo Sofiya (Avliyo Sofiya); hukmdor — vasilevs"
+   },
+   "Slavyanlar-100": {
+    "q": "Slavyan yozuvini yaratgan ikki rohib kimlar va ular Moraviyaga qaysi yili kelgan?",
+    "a": "Kirill va Mefodiy; 863-yilda"
+   },
+   "Slavyanlar-200": {
+    "q": "Kiyev Rusi davlatiga kim va qaysi yili asos solgan?",
+    "a": "Oleg, 882-yilda Kiyevni egallab"
+   },
+   "Slavyanlar-300": {
+    "q": "Knyaz Vladimir Rusda xristianlikni qaysi yili va qaysi cherkov udumlari bo'yicha qabul qilgan?",
+    "a": "988-yilda Vizantiya provaslav cherkovi udumlariga binoan"
+   },
+   "Islom dini-100": {
+    "q": "Payg'ambar Muhammad (s.a.v.) qaysi yili va qaysi shaharda tug'ilgan?",
+    "a": "570-yilda Makkada"
+   },
+   "Islom dini-200": {
+    "q": "Hijrat qaysi yili bo'lgan va Yasrib shahriga qanday nom berilgan?",
+    "a": "622-yilda; Madina (payg'ambarlik shahri)"
+   },
+   "Islom dini-300": {
+    "q": "Islom dinining beshta arkonini sanang.",
+    "a": "Iymon (shahodat), namoz, ro'za, zakot va haj"
+   },
+   "Arab xalifaligi-100": {
+    "q": "Xulafoi roshidinlarning birinchi xalifasi kim?",
+    "a": "Abu Bakr (632–634)"
+   },
+   "Arab xalifaligi-200": {
+    "q": "Abbosiylar poytaxtini qaysi shaharga ko'chirgan va eng mashhur xalifasi kim?",
+    "a": "Bag'dod; Horun ar-Rashid (786–809)"
+   },
+   "Arab xalifaligi-300": {
+    "q": "Arab xalifaligi qaysi yili va kim tomonidan Bag'dodning egallanishi bilan barham topdi?",
+    "a": "1258-yilda mo'g'ul xoni Xuloku tomonidan"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Vizantiya aholisi o'zlarini qanday atashgan?",
+   "a": "Romeylar (rimliklar)"
+  },
+  {
+   "q": "Vizantiya oltin tangasi qanday atalgan?",
+   "a": "Numisma"
+  },
+  {
+   "q": "Vizantiya imperiyasida lotin tilining o'rnini qaysi til egallagan?",
+   "a": "Yunon tili"
+  },
+  {
+   "q": "Imperator Irakliy I Eronning qaysi shohini mag'lub etgan?",
+   "a": "Xusrav II ni"
+  },
+  {
+   "q": "G'arbiy slavyanlarga qaysi xalqlar kiradi?",
+   "a": "Polyaklar, chexlar va slovaklar"
+  },
+  {
+   "q": "Ilk slavyan davlati bo'lgan Bulg'or podsholigiga kim va qaysi yili asos solgan?",
+   "a": "Podsho Asparux, 681-yilda"
+  },
+  {
+   "q": "Polsha knyazi Meshko I xristianlikni qaysi yili qabul qilgan?",
+   "a": "966-yilda"
+  },
+  {
+   "q": "Kiyev Rusida Rus haqiqati qonunlarini tuzdirgan knyaz kim?",
+   "a": "Yaroslav Donishmand (1019–1054)"
+  },
+  {
+   "q": "Arabistonning yuksak rivojlangan viloyatlari qaysilar?",
+   "a": "Yaman va Xijoz"
+  },
+  {
+   "q": "Qur'on necha sura va necha yil davomida nozil bo'lgan?",
+   "a": "114 sura; 23 yil"
+  },
+  {
+   "q": "Qur'on nozil bo'la boshlagan yil qaysi?",
+   "a": "610-yil"
+  },
+  {
+   "q": "Islomdagi ikki asosiy yo'nalish qaysilar?",
+   "a": "Sunniylik va shialik"
+  },
+  {
+   "q": "Xalifa Usmon davrida nima qilingan?",
+   "a": "Qur'on matni to'planib, bir kitob shakliga keltirilgan"
+  },
+  {
+   "q": "Jabal at-Tariq qo'shini 711–714-yillarda qaysi davlatni bo'ysundirgan?",
+   "a": "Pireney yarimorolidagi Vestgot qirolligini"
+  },
+  {
+   "q": "Xalifalikdan ilk mustaqil amirlik qaysi yili va qayerda ajralib chiqqan?",
+   "a": "756-yilda Ispaniyada (Qurdoba amirligi)"
+  },
+  {
+   "q": "«Choryorlar» so'zi nimani anglatadi?",
+   "a": "Forscha «to'rt do'st» — dastlabki to'rt xalifa"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Vasilevs",
+   "def": "Vizantiya imperatorining yunoncha unvoni"
+  },
+  {
+   "term": "Romeylar",
+   "def": "Vizantiya aholisining o'zlarini atashi"
+  },
+  {
+   "term": "Ayo Sofiya",
+   "def": "Yustinian davrida Konstantinopolda qurilgan ibodatxona"
+  },
+  {
+   "term": "Numisma",
+   "def": "Asrlar davomida xalqaro pul bo'lgan Vizantiya oltin tangasi"
+  },
+  {
+   "term": "Kirill yozuvi",
+   "def": "Yunon yozuvi asosida yaratilgan slavyan alifbosi"
+  },
+  {
+   "term": "Buyuk Moraviya",
+   "def": "IX asr boshida hozirgi Chexiya o'rnida paydo bo'lgan davlat"
+  },
+  {
+   "term": "Oleg",
+   "def": "882-yilda Kiyevni egallab, Kiyev Rusiga asos solgan knyaz"
+  },
+  {
+   "term": "Yaroslav Donishmand",
+   "def": "Rus haqiqatini tuzdirgan, Avliyo Sofiya ibodatxonasini qurdirgan knyaz"
+  },
+  {
+   "term": "Badaviylar",
+   "def": "Ko'chmanchi arablar (sahroyilar)"
+  },
+  {
+   "term": "Ka'ba",
+   "def": "Makkadagi umumiy ziyoratgoh"
+  },
+  {
+   "term": "Hijrat",
+   "def": "Muhammad (s.a.v.)ning 622-yilda Makkadan Madinaga ko'chishi"
+  },
+  {
+   "term": "Qur'on",
+   "def": "Musulmonlarning muqaddas kitobi, 114 suradan iborat"
+  },
+  {
+   "term": "Mazhab",
+   "def": "Islomda biror ulamo fikriga ergashish yo'nalishi"
+  },
+  {
+   "term": "Xulafoi roshidinlar",
+   "def": "«To'g'ri yo'ldan boruvchi xalifalar» davri"
+  },
+  {
+   "term": "Umaviylar",
+   "def": "661–750-yillarda xalifalikni boshqargan, poytaxti Damashq bo'lgan sulola"
+  },
+  {
+   "term": "Abbosiylar",
+   "def": "750–1258-yillarda xalifalikni Bag'doddan boshqargan sulola"
+  },
+  {
+   "term": "Horun ar-Rashid",
+   "def": "Abbosiylarning eng mashhur xalifasi (786–809)"
+  },
+  {
+   "term": "Xuloku",
+   "def": "1258-yilda Bag'dodni egallagan mo'g'ul xoni"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Sharqiy Rim imperiyasi Vizantiya deb ham atalgan",
+   "a": true
+  },
+  {
+   "q": "Yustinian I Vizantiyaning eng zaif imperatori bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Konstantinopol Yevropaning eng yirik shahri bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Kirill va Mefodiy slavyan alifbosini yaratgan",
+   "a": true
+  },
+  {
+   "q": "Bulg'or podsholigiga 681-yilda Asparux asos solgan",
+   "a": true
+  },
+  {
+   "q": "Oleg 882-yilda Kiyevni egallagan",
+   "a": true
+  },
+  {
+   "q": "Rusda xristianlik Rimdan qabul qilingan",
+   "a": false
+  },
+  {
+   "q": "Yaroslav Donishmand Kiyevda Avliyo Sofiya ibodatxonasini bunyod ettirgan",
+   "a": true
+  },
+  {
+   "q": "Chexiya, Polsha va Xorvatiyada lotin yozuvi ustun bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Muhammad (s.a.v.) 570-yilda Madinada tug'ilgan",
+   "a": false
+  },
+  {
+   "q": "Hijrat musulmon yil hisobining boshlanishi deb qabul qilinadi",
+   "a": true
+  },
+  {
+   "q": "Qur'on 114 suradan iborat",
+   "a": true
+  },
+  {
+   "q": "Abu Bakr xulafoi roshidinlarning ikkinchi xalifasi bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Umaviylar davrida arab tili davlat tili deb e'lon qilingan",
+   "a": true
+  },
+  {
+   "q": "Puate jangi 732-yilda arablarning shimolga siljishini to'xtatgan",
+   "a": true
+  },
+  {
+   "q": "Abbosiylar poytaxti Damashq bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Horun ar-Rashid Abbosiylarning mashhur xalifasi bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Arab xalifaligi 1258-yilda Bag'dod egallanishi bilan barham topgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 395,
+   "event": "Rim imperiyasi bo'linib, Sharqiy Rim (Vizantiya) tashkil topdi"
+  },
+  {
+   "year": 527,
+   "event": "Yustinian I Vizantiyada hukmronlik qila boshladi"
+  },
+  {
+   "year": 570,
+   "event": "Muhammad (s.a.v.) Makkada tug'ildi"
+  },
+  {
+   "year": 610,
+   "event": "Qur'on oyatlari nozil bo'la boshladi"
+  },
+  {
+   "year": 622,
+   "event": "Hijrat: Makkadan Madinaga ko'chish, musulmon yil hisobi boshlandi"
+  },
+  {
+   "year": 632,
+   "event": "Muhammad (s.a.v.) vafot etdi, Abu Bakr xalifa bo'ldi"
+  },
+  {
+   "year": 661,
+   "event": "Umaviylar sulolasi hokimiyatga keldi"
+  },
+  {
+   "year": 681,
+   "event": "Asparux Bulg'or podsholigiga asos soldi"
+  },
+  {
+   "year": 750,
+   "event": "Abbosiylar hokimiyatga keldi"
+  },
+  {
+   "year": 863,
+   "event": "Kirill va Mefodiy Moraviyaga keldi"
+  },
+  {
+   "year": 882,
+   "event": "Oleg Kiyevni egallab, Kiyev Rusiga asos soldi"
+  },
+  {
+   "year": 988,
+   "event": "Knyaz Vladimir Rusda xristianlikni qabul qildi"
+  },
+  {
+   "year": 1055,
+   "event": "Saljuqiylar Bag'dodni egalladi"
+  },
+  {
+   "year": 1258,
+   "event": "Xuloku Bag'dodni egalladi, Arab xalifaligi barham topdi"
+  }
+ ]
+}

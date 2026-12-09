@@ -1,0 +1,300 @@
+{
+ "id": "jahon-tarixi-7-4",
+ "subject": "tarix",
+ "title": "7-sinf · Jahon tarixi: Koreya, Yaponiya va Amerika xalqlari",
+ "quizbattle": {
+  "categories": [
+   "Koreya",
+   "Yaponiya",
+   "Mayya va Astek",
+   "Inklar"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Koreya-100": {
+    "q": "Ilk koreys davlati Choson qirolligining afsonaviy asoschisi kim?",
+    "a": "Tangun"
+   },
+   "Koreya-200": {
+    "q": "«Uch qirollik» davrida Koreyada qaysi uchta qirollik bo'lgan?",
+    "a": "Koguryo, Pekche va Silla"
+   },
+   "Koreya-300": {
+    "q": "Koryo qirolligiga kim asos solgan, u qaysi yillarda hukmronlik qilgan va mo'g'ullar uni qaysi yili bosib olgan?",
+    "a": "Van Gon; 918–1392-yillarda; mo'g'ullar 1231-yilda"
+   },
+   "Yaponiya-100": {
+    "q": "«Nippon» so'zi nimani anglatadi?",
+    "a": "«Kunchiqar mamlakat»"
+   },
+   "Yaponiya-200": {
+    "q": "Yaponiyada XII asrdan oliy harbiy hukmdorlar qanday unvon olgan?",
+    "a": "Syogun"
+   },
+   "Yaponiya-300": {
+    "q": "Samuraylar hayotini belgilagan yozilmagan qonun qoidalari qanday nomlanadi?",
+    "a": "Busido"
+   },
+   "Mayya va Astek-100": {
+    "q": "Mayyalar qaysi yarimorolda (hozirgi Meksika) yashagan?",
+    "a": "Yukatan yarimorolida"
+   },
+   "Mayya va Astek-200": {
+    "q": "Asteklar XII asrda qaysi shaharga asos solgan?",
+    "a": "Tenochtitlan"
+   },
+   "Mayya va Astek-300": {
+    "q": "Asteklar yer taqchilligini bartaraf etish uchun nimalar yaratgan?",
+    "a": "«Suzuvchi dalalar» (ko'l tagidan loy va suv o'simliklari bilan solga yasalgan ekinzorlar)"
+   },
+   "Inklar-100": {
+    "q": "Inklar davlatining poytaxti qaysi shahar edi?",
+    "a": "Kusko"
+   },
+   "Inklar-200": {
+    "q": "Inklar davlatini boshqargan hukmdor qanday atalgan?",
+    "a": "Oliy Inka («Quyoshning o'g'li»)"
+   },
+   "Inklar-300": {
+    "q": "Inklarning «tugunli xati» qanday nomlanadi?",
+    "a": "Kipu"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Choson so'zi koreyscha nimani anglatadi?",
+   "a": "«Tong tarovati»"
+  },
+  {
+   "q": "Koreyslar Tangun davrini nima deb hisoblaydi?",
+   "a": "Koreys xalqining tashkil topish davri"
+  },
+  {
+   "q": "Koguryo qirolligiga asos solgan shaxs kim?",
+   "a": "Jumong (Tonmyon)"
+  },
+  {
+   "q": "Koguryo qaysi yili Tan sulolasi tomonidan bosib olingan?",
+   "a": "668-yilda"
+  },
+  {
+   "q": "Pekchelik olim Van In Yaponiyada kimga ustozlik qilgan?",
+   "a": "Taxt vorisi bo'lgan shahzodaga"
+  },
+  {
+   "q": "Silla qirolligi Koreyani qaysi davlat bilan ittifoq tuzib birlashtirgan?",
+   "a": "Xitoydagi Tan sulolasi bilan (668-yilda)"
+  },
+  {
+   "q": "Yapon imperatori qanday atalgan?",
+   "a": "Mikado (imperator)"
+  },
+  {
+   "q": "Yaponiyada qaysi bog' san'ati yuksalgan va mashhur pavilion qaysi?",
+   "a": "Bog' yaratish san'ati; «Oltin pavilion»"
+  },
+  {
+   "q": "Yaponiya qaysi xalqning yerlaridan ajdodlarini surib chiqargan (shimolda Xokkaydoda)?",
+   "a": "Aynlar"
+  },
+  {
+   "q": "XIII asr oxirida Yaponiyaga hujum qilgan va mag'lub bo'lgan kuch kim?",
+   "a": "Mo'g'ullar (Xitoy floti ko'magida)"
+  },
+  {
+   "q": "Amerikaga ilk odamlar qaysi bo'g'oz orqali va qachon o'ta boshlagan?",
+   "a": "Bering bo'g'ozi orqali, taxminan 40 ming yil avval"
+  },
+  {
+   "q": "Amerikaning tub aholisi qaysi qimmatli ekinlarni yetishtirgan (3 tasini ayting)?",
+   "a": "Makkajo'xori, kartoshka, kungaboqar, pomidor, kakao, tamaki"
+  },
+  {
+   "q": "Amerikada qaysi uy hayvonlari bo'lgan?",
+   "a": "Shimolda it, janubda lama; parrandalardan kurka va o'rdak"
+  },
+  {
+   "q": "Mayyalarning rasadxonasi qaysi shaharda qurilgan?",
+   "a": "Chichen-Itsa"
+  },
+  {
+   "q": "Astek hukmdori qanday atalgan?",
+   "a": "Tlatoani (lashkarboshi va bosh kohin)"
+  },
+  {
+   "q": "Inklar Kusko shahriga qaysi asrlarda asos solgan?",
+   "a": "XII–XIII asrlarda"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Tangun",
+   "def": "Choson davlatining afsonaviy asoschisi"
+  },
+  {
+   "term": "Uch qirollik",
+   "def": "Koguryo, Pekche va Silla davlatlari"
+  },
+  {
+   "term": "Van Gon",
+   "def": "Koryo qirolligining asoschisi"
+  },
+  {
+   "term": "Nippon",
+   "def": "Yaponiyaning «kunchiqar mamlakat» degan nomi"
+  },
+  {
+   "term": "Mikado",
+   "def": "Yapon imperatori, iloh hisoblangan hukmdor"
+  },
+  {
+   "term": "Syogun",
+   "def": "XII asrdan Yaponiyaning oliy harbiy hukmdori"
+  },
+  {
+   "term": "Samuray",
+   "def": "Yapon knyazlarining jangchi harbiylari, ritsarlarga o'xshash toifa"
+  },
+  {
+   "term": "Busido",
+   "def": "Samuraylarning yozilmagan sharaf qonuni"
+  },
+  {
+   "term": "Ikebana",
+   "def": "Gullardan guldasta tayyorlash san'ati"
+  },
+  {
+   "term": "Mayyalar",
+   "def": "Yukatanda yashagan, aniq taqvim yaratgan xalq"
+  },
+  {
+   "term": "Chichen-Itsa",
+   "def": "Mayyalar poytaxti, rasadxona qurilgan shahar"
+  },
+  {
+   "term": "Asteklar",
+   "def": "Tenochtitlan shahriga asos solgan xalq"
+  },
+  {
+   "term": "Suzuvchi dalalar",
+   "def": "Asteklarning ko'l ustidagi sun'iy ekinzorlari"
+  },
+  {
+   "term": "Piktografik yozuv",
+   "def": "Rasmlar orqali ma'lumot yozish usuli"
+  },
+  {
+   "term": "Inklar",
+   "def": "And tog'larida Kusko poytaxtli davlat qurgan xalq"
+  },
+  {
+   "term": "Oliy Inka",
+   "def": "Inklar hukmdori, «Quyoshning o'g'li»"
+  },
+  {
+   "term": "Kipu",
+   "def": "Inklarning tugunli xati"
+  },
+  {
+   "term": "Machu-Pikchu",
+   "def": "Peruda joylashgan inklarning yo'qolgan shahri"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Choson davlatiga afsonaviy Tangun asos solgan",
+   "a": true
+  },
+  {
+   "q": "Koguryo qirolligi 668-yilda Tan sulolasi tomonidan bosib olingan",
+   "a": true
+  },
+  {
+   "q": "Buddaviylik va xitoy yozuvi Koreyaga Pekche orqali kirib kelgan",
+   "a": true
+  },
+  {
+   "q": "Silla qirolligi Uch qirollikning eng kuchlisi bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Koryo qirolligini Van Gon asos solgan",
+   "a": true
+  },
+  {
+   "q": "Yaponiya qit'ada joylashgan",
+   "a": false
+  },
+  {
+   "q": "Yaponiya VII asrdan Nippon deb ataladi",
+   "a": true
+  },
+  {
+   "q": "Yapon imperatorlari real hokimiyatga ega bo'lmagan",
+   "a": true
+  },
+  {
+   "q": "Samuraylar yozilmagan busido qoidalariga rioya qilgan",
+   "a": true
+  },
+  {
+   "q": "Mo'g'ullar XIII asr oxirida Yaponiyani bosib olgan",
+   "a": false
+  },
+  {
+   "q": "Amerikaga ilk odamlar Bering bo'g'ozi orqali o'tgan",
+   "a": true
+  },
+  {
+   "q": "Amerikada ot va sigir yevropaliklar kelguniga qadar ham bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Mayyalar yozuv va aniq taqvim yaratgan",
+   "a": true
+  },
+  {
+   "q": "Asteklar Tenochtitlan shahriga asos solgan",
+   "a": true
+  },
+  {
+   "q": "Asteklar temir ma'danini bilgan",
+   "a": false
+  },
+  {
+   "q": "Inklar davlatining poytaxti Kusko bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Inklarda tugunli xat — kipu mavjud bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Inklar jamoalari hosilning 2/3 qismini davlatga topshirgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 668,
+   "event": "Tan va Silla Koguryoni bosib oldi, Silla Koreyani birlashtirdi"
+  },
+  {
+   "year": 918,
+   "event": "Van Gon Koryo qirolligiga asos soldi"
+  },
+  {
+   "year": 1231,
+   "event": "Mo'g'ullar Koryo qirolligini bosib oldi"
+  },
+  {
+   "year": 1392,
+   "event": "Koryo sulolasi hukmronligi tugadi"
+  }
+ ]
+}
