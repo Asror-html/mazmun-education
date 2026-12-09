@@ -1231,6 +1231,7 @@ function shell(inner){
   </div>`;
 }
 function crumbs(parts){
+  if(!String(parts[0]).includes('goHome()')) parts = [`<button type="button" onclick="goHome()">${t('nav_home')}</button>`, ...parts];
   return `<div class="crumbs">${parts.map((p,i)=> (i? '<span aria-hidden="true">/</span>':'') + p).join('')}</div>`;
 }
 function togglePresent(){
