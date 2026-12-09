@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>O'yinli Ta'lim</title>
-<script>try{var __t=localStorage.getItem('otp_theme');document.documentElement.dataset.theme=(__t==='light'||__t==='dark')?__t:'dark';}catch(e){document.documentElement.dataset.theme='dark';}</script>
+<script>try{var __t=localStorage.getItem('otp_theme');document.documentElement.dataset.theme=(__t==='light'||__t==='dark')?__t:'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<meta name="theme-color" content="#013183">
+<meta name="theme-color" content="#fff7ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <style>
@@ -28,8 +28,8 @@
     background-attachment:fixed;-webkit-font-smoothing:antialiased;}
   button,input,textarea,select{font-family:inherit;}
   a{color:#fff;}
-  h1,h2,h3,h4{margin:0;}
-  #app{min-height:100vh;position:relative;z-index:1;}
+  h1,h2,h3,h4{margin:0;font-family:'Manrope','Inter',system-ui,sans-serif;letter-spacing:-.015em;}
+  #app{min-height:100vh;min-height:100dvh;position:relative;z-index:1;}
   .bg-mark{position:fixed;left:24vw;bottom:-5vh;width:min(30vw,430px);aspect-ratio:246/311;z-index:0;pointer-events:none;
     -webkit-mask:url(assets/logo-mark.png) center/contain no-repeat;mask:url(assets/logo-mark.png) center/contain no-repeat;
     background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.12) 58%,rgba(253,125,0,.5) 61%,rgba(253,125,0,.3) 100%);
@@ -37,8 +37,8 @@
   .glass,.side,.panel,.card,.modal,.auth-card{background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:var(--shine),var(--shadow);}
 
   /* ---------- Layout ---------- */
-  .shell{display:flex;min-height:100vh;}
-  .side{width:236px;flex:none;margin:20px;border-radius:32px;padding:24px 18px;display:flex;flex-direction:column;gap:26px;position:sticky;top:20px;height:calc(100vh - 40px);}
+  .shell{display:flex;min-height:100vh;min-height:100dvh;}
+  .side{width:236px;flex:none;margin:20px;border-radius:32px;padding:24px 18px;display:flex;flex-direction:column;gap:26px;position:sticky;top:20px;height:calc(100vh - 40px);height:calc(100dvh - 40px);}
   .logo{display:flex;align-items:center;gap:10px;cursor:pointer;}
   .logo-tile{width:46px;height:46px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:inset 0 1px 0 #fff,0 10px 20px -8px rgba(0,0,0,.5);}
   .logo-tile img{display:block;height:28px;width:auto;}
@@ -54,7 +54,7 @@
   .user-mail{font-size:12px;opacity:.75;overflow-wrap:anywhere;}
   .lang{position:relative;display:flex;gap:0;padding:3px;border-radius:999px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.4);}
   .lang::before{content:'';position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px) / var(--n,3));border-radius:999px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.28),inset 0 1px 0 #fff;transform:translateX(calc(var(--i,0) * 100%));transition:transform .4s cubic-bezier(.3,1.25,.5,1);}
-  .lang button{position:relative;z-index:1;flex:1;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:rgba(255,255,255,.82);font-weight:700;font-size:13px;cursor:pointer;transition:color .25s;display:flex;align-items:center;justify-content:center;}
+  .lang button{position:relative;z-index:1;flex:1;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:rgba(255,255,255,.82);font-weight:700;font-size:13px;cursor:pointer;transition:color .25s;display:flex;align-items:center;justify-content:center;}
   .lang button.on{color:#0a2a7a;}
   .btn-out{min-height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:var(--glass-soft);color:#fff;font-weight:700;font-size:14px;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);}
   .main{flex:1;min-width:0;padding:32px 36px 56px 12px;display:flex;flex-direction:column;gap:24px;}
@@ -67,8 +67,8 @@
 
   /* ---------- Buttons / forms ---------- */
   .btn{min-height:46px;padding:0 24px;border-radius:999px;border:0;background:linear-gradient(180deg,#ffa24d,#fd7d00);color:#0a1f5c;font-weight:800;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 10px 22px -8px rgba(253,125,0,.85);transition:transform .25s cubic-bezier(.3,1.4,.5,1),filter .2s;-webkit-tap-highlight-color:transparent;}
-  .btn:hover{filter:brightness(1.06);}
-  .btn:active{transform:scale(.95);filter:brightness(.95);}
+  @media(hover:hover){.btn:hover{filter:brightness(1.06);}}
+  .btn:active{transform:scale(.97);filter:brightness(.95);}
   .btn.ghost{color:#fff;background:var(--glass-soft);border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 24px -10px rgba(0,8,40,.5);}
   .btn.ok{background:linear-gradient(180deg,#34e0cc,#0e9f95);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 10px 22px -8px rgba(14,160,150,.8);}
   .btn.gold{background:linear-gradient(180deg,#ffa24d,#fd7d00);color:#0a1f5c;}
@@ -84,7 +84,7 @@
   .panel h4{font-size:18px;margin-bottom:16px;}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
   .card{border-radius:30px;padding:22px;display:flex;align-items:center;gap:18px;cursor:pointer;text-align:left;color:#fff;font:inherit;transition:transform .25s,background .25s;background:rgba(255,255,255,.15);}
-  .card:hover{transform:translateY(-4px);background:rgba(255,255,255,.26);}
+  @media(hover:hover){.card:hover{transform:translateY(-4px);background:rgba(255,255,255,.26);}}
   .grid.subjects{grid-template-columns:repeat(3,minmax(0,1fr));}
   .ico-wrap{flex:none;display:block;filter:drop-shadow(0 4px 10px rgba(0,8,40,.45));}
   .ico{display:block;width:100%;height:100%;background:var(--icon,#fff);}
@@ -98,7 +98,7 @@
   .msg-ok{color:#7ff0e0;}
 
   /* ---------- Auth ---------- */
-  .auth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;position:relative;}
+  .auth{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px;position:relative;}
   .auth-top{position:absolute;top:28px;right:36px;display:flex;gap:10px;align-items:center;}
   .auth-top .lang{width:170px;}
   .auth-top .lang:first-child{width:96px;}
@@ -116,7 +116,7 @@
   .cell{min-height:104px;border-radius:28px;color:#fff;font-size:34px;font-weight:800;border:1px solid rgba(255,255,255,.3);cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(60,130,255,.5);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 14px 28px -12px rgba(0,8,40,.6);transition:transform .2s,filter .2s;}
   .board-row .cell:nth-child(3n+2){background:rgba(253,125,0,.5);}
   .board-row .cell:nth-child(3n){background:rgba(190,215,255,.32);}
-  .cell:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.12);}
+  @media(hover:hover){.cell:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.12);}}
   .cell.used{background:rgba(255,255,255,.05)!important;border:1px dashed rgba(255,255,255,.2);box-shadow:none;cursor:default;-webkit-backdrop-filter:none;backdrop-filter:none;}
   .cell.used:hover{transform:none;filter:none;}
   .cell.head{background:transparent!important;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff;font-size:18px;min-height:0;padding:6px 0;cursor:default;}
@@ -150,6 +150,13 @@
   .feedback{font-size:20px;font-weight:800;min-height:34px;margin-top:16px;text-align:center;}
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
   .sec-h{font-size:20px;font-weight:800;margin-bottom:14px;}
+  .hero{display:flex;align-items:center;gap:22px;padding:28px 32px;border-radius:36px;color:#fff;text-align:left;font:inherit;cursor:pointer;border:1px solid rgba(255,255,255,.5);background:linear-gradient(120deg,var(--hc,#fd7d00),color-mix(in srgb,var(--hc,#fd7d00) 55%,#7a2ee6));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),0 24px 44px -20px var(--hc,#fd7d00);transition:transform .25s cubic-bezier(.3,1.4,.5,1);-webkit-tap-highlight-color:transparent;}
+  .hero:active{transform:scale(.99);}
+  .hero small{display:block;font-size:13px;font-weight:700;opacity:.9;text-transform:uppercase;letter-spacing:.06em;}
+  .hero h2{font-size:30px;font-weight:800;margin:4px 0 2px;}
+  .hero p{margin:0;font-size:16px;opacity:.92;}
+  .hero .hero-go{margin-left:auto;flex:none;min-height:50px;padding:0 28px;border-radius:999px;background:#fff;color:#0a1f5c;font-weight:800;font-size:16px;display:inline-flex;align-items:center;}
+  @media(max-width:640px){.hero{flex-direction:column;align-items:flex-start;padding:22px}.hero .hero-go{margin:6px 0 0;width:100%;justify-content:center}}
 
   /* ---------- HANGMAN (So'zni top) ---------- */
   .hangman-wrap{display:flex;flex-direction:column;align-items:center;gap:18px;padding:10px 0 4px;}
@@ -160,7 +167,7 @@
   .hm-sp{width:18px;}
   .hm-kb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:620px;}
   .hm-key{min-width:38px;height:40px;padding:0 4px;border-radius:10px;border:0;font-weight:800;font-size:15px;cursor:pointer;background:var(--glass-soft);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3);transition:transform .15s,filter .15s;}
-  .hm-key:hover:not(:disabled){filter:brightness(1.15);transform:translateY(-2px);}
+  @media(hover:hover){.hm-key:hover:not(:disabled){filter:brightness(1.15);transform:translateY(-2px);}}
   .hm-key:disabled{opacity:.35;cursor:default;}
   html[data-theme="light"] .hm-key{color:var(--text);background:rgba(1,49,131,.08);}
 
@@ -179,13 +186,13 @@
   .mq-badge{padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);}
   .mq-lifelines{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;}
   .mq-life{padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:var(--glass-soft);color:#fff;font-weight:800;font-size:13px;cursor:pointer;transition:transform .15s,opacity .2s;}
-  .mq-life:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.12);}
+  @media(hover:hover){.mq-life:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.12);}}
   .mq-life:disabled{opacity:.32;cursor:default;text-decoration:line-through;}
   .mq-q{font-size:clamp(19px,2.4vw,24px);font-weight:800;text-align:center;max-width:680px;margin:0 auto 18px;line-height:1.35;}
   .mq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:680px;margin:0 auto;}
   @media (max-width:600px){.mq-opts{grid-template-columns:1fr;}}
   .mq-opt{display:flex;align-items:center;gap:12px;text-align:left;padding:15px 18px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:var(--glass-soft);color:#fff;font-size:16px;font-weight:700;cursor:pointer;transition:transform .15s,background .2s,border-color .2s;}
-  .mq-opt:hover:not(:disabled){transform:translateY(-2px);border-color:rgba(255,179,71,.7);background:rgba(255,255,255,.14);}
+  @media(hover:hover){.mq-opt:hover:not(:disabled){transform:translateY(-2px);border-color:rgba(255,179,71,.7);background:rgba(255,255,255,.14);}}
   .mq-opt:disabled{cursor:default;}
   .mq-opt b{flex:none;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.14);font-size:14px;}
   .mq-opt.right{background:rgba(16,185,129,.28);border-color:#34d399;}
@@ -207,7 +214,7 @@
   .sc-slot.locked{border-color:#34d399;background:rgba(16,185,129,.24);cursor:default;}
   .sc-tiles{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:640px;}
   .sc-tile{min-width:42px;height:44px;padding:0 10px;border-radius:12px;border:0;background:var(--glass-soft);color:#fff;font-size:20px;font-weight:800;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.3);transition:transform .15s,opacity .2s;}
-  .sc-tile:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.15);}
+  @media(hover:hover){.sc-tile:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.15);}}
   .sc-tile:disabled{opacity:.25;cursor:default;}
   .sc-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
   html[data-theme="light"] .sc-slot{color:var(--text);border-color:rgba(1,49,131,.28);background:rgba(1,49,131,.05);}
@@ -289,7 +296,7 @@
   @keyframes confettiFall{to{transform:translateY(110vh) translateX(var(--dx,0)) rotate(var(--rot,360deg));opacity:.15;}}
   .win-screen{text-align:center;padding:18px 0 6px;}
   .win-trophy{font-size:64px;display:inline-block;animation:trophyPop .55s cubic-bezier(.3,1.6,.4,1);}
-  @keyframes trophyPop{0%{transform:scale(0) rotate(-20deg);opacity:0;}60%{transform:scale(1.18) rotate(6deg);opacity:1;}100%{transform:scale(1) rotate(0);}}
+  @keyframes trophyPop{0%{transform:scale(.8) rotate(-20deg);opacity:0;}60%{transform:scale(1.18) rotate(6deg);opacity:1;}100%{transform:scale(1) rotate(0);}}
   .win-title{font-size:26px;font-weight:800;margin:10px 0 4px;}
   .win-sub{font-size:16px;opacity:.8;margin-bottom:18px;}
   @media (prefers-reduced-motion:reduce){.pop-correct,.shake-wrong,.win-trophy,.confetti-piece{animation:none !important;}}
@@ -427,7 +434,7 @@
     color-scheme:light;
   }
   html[data-theme="light"] body{color:var(--text);
-    background:radial-gradient(900px 640px at 6% 0%,#cfe0ff 0%,transparent 62%),radial-gradient(760px 600px at 100% 6%,#e3ecff 0%,transparent 60%),radial-gradient(900px 700px at 90% 100%,#ffd9b0 0%,transparent 62%),radial-gradient(700px 520px at 0% 100%,#d7e5ff 0%,transparent 62%),#f1f5ff;background-attachment:fixed;}
+    background:radial-gradient(900px 640px at 4% 0%,#ffe3c7 0%,transparent 62%),radial-gradient(760px 600px at 100% 4%,#ffd0dc 0%,transparent 60%),radial-gradient(900px 700px at 92% 100%,#ffe9a8 0%,transparent 62%),radial-gradient(700px 520px at 0% 100%,#cfe6ff 0%,transparent 62%),#fff7ef;background-attachment:fixed;}
   html[data-theme="light"] a,html[data-theme="light"] .crumbs a,html[data-theme="light"] .crumbs button,html[data-theme="light"] .side nav button,html[data-theme="light"] .btn-out,html[data-theme="light"] .btn.ghost,html[data-theme="light"] .card,html[data-theme="light"] .empty h3,html[data-theme="light"] .cell.head,html[data-theme="light"] .modal{color:var(--text);}
   html[data-theme="light"] .ico-wrap{filter:none;}
   html[data-theme="light"] .tabbar button.on{background:rgba(1,49,131,.12);}
@@ -577,6 +584,13 @@
   @media (prefers-reduced-motion:reduce){
     .ocean-rays,.ocean-caustics,.ocean-fish,.ocean-bubble{animation:none !important;}
   }
+  /* ---------- Unified game chrome ---------- */
+  .scoreboard{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border-radius:999px;background:var(--glass-soft);border:1px solid var(--glass-line);box-shadow:var(--shine);font-size:16px;font-weight:800;}
+  .mq-badge{padding:8px 16px;font-weight:800;background:var(--glass-soft);border:1px solid var(--glass-line);box-shadow:var(--shine);}
+  .win-screen{max-width:460px;margin:8px auto 4px;padding:28px 24px 22px;border-radius:32px;background:var(--glass);border:1px solid var(--glass-line);box-shadow:var(--shine),var(--shadow);}
+  .win-trophy{width:104px;height:104px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:56px;background:radial-gradient(circle at 35% 28%,#ffe08a,#fd7d00);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 16px 30px -12px rgba(253,125,0,.9);}
+  .win-title{font-family:'Manrope','Inter',sans-serif;font-size:30px;letter-spacing:-.02em;}
+  .win-sub{display:inline-block;padding:6px 18px;border-radius:999px;background:rgba(253,125,0,.18);font-weight:800;opacity:1;}
 </style>
 </head>
 <body>
@@ -644,7 +658,7 @@ const I18N = {
     tab_students:"O'quvchilar", st_all:"Hammasi", st_search:"Ism bo'yicha qidirish", st_import:"Excel'dan yuklash", st_export:"Excel'ga yuklab olish", st_export_class:"Sinfni yuklab olish", st_count:"{0} ta o'quvchi", st_none:"O'quvchilar hali yuklanmagan. Excel faylini yuklang.",
     st_name:"F.I.SH.", st_class:"Sinf", st_birth:"Tug'ilgan sana", st_gender:"Jins", st_m:"Erkak", st_f:"Ayol", st_add:"O'quvchi qo'shish", st_del_confirm:"O'quvchini o'chirasizmi?",
     imp_title:"Yuklashni tasdiqlang", imp_found:"Topildi: {0} ta o'quvchi, {1} ta sinf", imp_errors:"Xato qatorlar: {0}", imp_confirm:"Yuklash", imp_cancel:"Bekor qilish", imp_done:"Qo'shildi: {0}, takrorlanganlar o'tkazib yuborildi: {1}", imp_bad_file:"Faylni o'qib bo'lmadi yoki ustunlar topilmadi (F.I.SH., Sinf)", imp_working:"Yuklanmoqda...",
-    nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", subjects_h:"Fanlar",
+    nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", cont_btn:"Davom ettirish", cont_lbl:"Davom eting", subjects_h:"Fanlar",
     hub_title:"Qaysi o'yinni o'ynaymiz?", hub_sub:"O'yinni tanlang, keyin fanni belgilang.", hub_pick_subject:"Fanni tanlang", allbooks_title:"Barcha kitoblar", allbooks_sub:"Fanlar bo'yicha guruhlangan kitob va mavzular.", allbooks_empty:"Hali kitob qo'shilmagan", allbooks_empty_sub:"Kitobni fan sahifasidan qo'shing: Bosh sahifa → fan.", books_n:"{0} ta",
     dlg_ok:"Tushunarli", dlg_yes:"Ha, o'chirish", dlg_no:"Bekor qilish", dlg_notice:"Diqqat",
     pack_label:"Tayyor savollar to'plami", pack_none:"— Yo'q (umumiy savollar)", pack_badge:"Tayyor savollar",
@@ -696,7 +710,7 @@ const I18N = {
     tab_students:"Ученики", st_all:"Все", st_search:"Поиск по ФИО", st_import:"Загрузить из Excel", st_export:"Скачать в Excel", st_export_class:"Скачать класс", st_count:"Учеников: {0}", st_none:"Ученики ещё не загружены. Загрузите файл Excel.",
     st_name:"ФИО", st_class:"Класс", st_birth:"Дата рождения", st_gender:"Пол", st_m:"Мужской", st_f:"Женский", st_add:"Добавить ученика", st_del_confirm:"Удалить ученика?",
     imp_title:"Подтвердите загрузку", imp_found:"Найдено: {0} учеников, {1} классов", imp_errors:"Строк с ошибками: {0}", imp_confirm:"Загрузить", imp_cancel:"Отмена", imp_done:"Добавлено: {0}, дубликатов пропущено: {1}", imp_bad_file:"Не удалось прочитать файл или не найдены колонки (ФИО, Класс)", imp_working:"Загрузка...",
-    nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", subjects_h:"Предметы",
+    nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", cont_btn:"Продолжить", cont_lbl:"Продолжайте", subjects_h:"Предметы",
     hub_title:"Во что играем?", hub_sub:"Выберите игру, затем предмет.", hub_pick_subject:"Выберите предмет", allbooks_title:"Все книги", allbooks_sub:"Книги и темы, сгруппированные по предметам.", allbooks_empty:"Книги ещё не добавлены", allbooks_empty_sub:"Добавьте книгу на странице предмета: Главная → предмет.", books_n:"{0} шт.",
     dlg_ok:"Понятно", dlg_yes:"Да, удалить", dlg_no:"Отмена", dlg_notice:"Внимание",
     pack_label:"Готовый набор вопросов", pack_none:"— Нет (общие вопросы)", pack_badge:"Готовые вопросы",
@@ -748,7 +762,7 @@ const I18N = {
     tab_students:"Students", st_all:"All", st_search:"Search by name", st_import:"Import from Excel", st_export:"Download as Excel", st_export_class:"Download class", st_count:"{0} students", st_none:"No students yet. Import an Excel file.",
     st_name:"Full name", st_class:"Class", st_birth:"Date of birth", st_gender:"Gender", st_m:"Male", st_f:"Female", st_add:"Add student", st_del_confirm:"Delete this student?",
     imp_title:"Confirm import", imp_found:"Found: {0} students, {1} classes", imp_errors:"Rows with errors: {0}", imp_confirm:"Import", imp_cancel:"Cancel", imp_done:"Added: {0}, duplicates skipped: {1}", imp_bad_file:"Could not read the file or find the columns (Full name, Class)", imp_working:"Importing...",
-    nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", subjects_h:"Subjects",
+    nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", cont_btn:"Continue", cont_lbl:"Pick up where you left off", subjects_h:"Subjects",
     hub_title:"What shall we play?", hub_sub:"Choose a game, then a subject.", hub_pick_subject:"Choose a subject", allbooks_title:"All books", allbooks_sub:"Books and topics grouped by subject.", allbooks_empty:"No books added yet", allbooks_empty_sub:"Add a book on a subject page: Home → subject.", books_n:"{0}",
     dlg_ok:"Got it", dlg_yes:"Yes, delete", dlg_no:"Cancel", dlg_notice:"Notice",
     pack_label:"Ready-made question set", pack_none:"— None (general questions)", pack_badge:"Ready questions",
@@ -1593,10 +1607,12 @@ async function deleteBook(id){
 /* ---------------- HOME ---------------- */
 function renderHome(){
   const recent = getRecent();
+  const hero = recent[0], more = recent.slice(1);
   app.innerHTML = shell(`
     <div><h1 style="font-size:36px;font-weight:800">${t('home_title')}</h1><p class="sub" style="margin-top:8px">${t('home_sub')}</p></div>
-    ${recent.length ? `<section><h2 class="sec-h">${t('recent_title')}</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
-      ${recent.map((r,i)=>`<button type="button" class="card" onclick="playRecent(${i})">${gem(r.game,56)}<span><h3 style="font-size:18px">${t('g_'+r.game)}</h3><p>${esc(subjTitle(r.subject))}</p></span></button>`).join('')}
+    ${hero ? `<button type="button" class="hero" style="--hc:${(CONTENT.subjects.find(x=>x.id===hero.subject)||{}).color||'#fd7d00'}" onclick="playRecent(0)">${gem(hero.game,72)}<span><small>${t('cont_lbl')}</small><h2>${t('g_'+hero.game)}</h2><p>${esc(subjTitle(hero.subject))}</p></span><span class="hero-go">${t('cont_btn')} →</span></button>` : ''}
+    ${more.length ? `<section><h2 class="sec-h">${t('recent_title')}</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
+      ${more.map((r,j)=>{const i=j+1; return `<button type="button" class="card" onclick="playRecent(${i})">${gem(r.game,56)}<span><h3 style="font-size:18px">${t('g_'+r.game)}</h3><p>${esc(subjTitle(r.subject))}</p></span></button>`;}).join('')}
     </div></section>` : ''}
     <section><h2 class="sec-h">${t('subjects_h')}</h2>
     <div class="grid subjects">
