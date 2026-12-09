@@ -1,0 +1,324 @@
+{
+ "id": "jahon-tarixi-8-5",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Hindiston, Xitoy, Yaponiya va Koreya",
+ "quizbattle": {
+  "categories": [
+   "Hindiston",
+   "Xitoy",
+   "Yaponiya",
+   "Koreya"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Hindiston-100": {
+    "q": "Dehli sultonligi kim tomonidan va qaysi yili tashkil etilgan?",
+    "a": "Qutbiddin Oyboq, 1206-yil"
+   },
+   "Hindiston-200": {
+    "q": "Dehli sultonligining yagona musulmon ayol hukmdori kim?",
+    "a": "Roziya (1236-yil taxtga o'tirgan)"
+   },
+   "Hindiston-300": {
+    "q": "Amir Temur Dehlini qaysi yili egallagan va sultonlikni kim tugatgan?",
+    "a": "1398-yil; Bobur 1526-yilda Ibrohim Lo'diyni yengib"
+   },
+   "Xitoy-100": {
+    "q": "Yuan sulolasiga kim asos solgan va poytaxti qaysi shahar?",
+    "a": "Xubilay; Xonbaliq (Pekin)"
+   },
+   "Xitoy-200": {
+    "q": "Min sulolasi asoschisi kim va qaysi yili hokimiyatga kelgan?",
+    "a": "Chju Yuan Chjan, 1368-yil"
+   },
+   "Xitoy-300": {
+    "q": "Admiral Chjan Xe qaysi yillarda dengiz ekspeditsiyalari qilgan?",
+    "a": "1405–1433-yillarda (Yongle buyrug'i)"
+   },
+   "Yaponiya-100": {
+    "q": "Syogun nima degani va qaysi yili Minamoto Yoritomo bu unvonni olgan?",
+    "a": "Harbiy qo'mondon; 1192-yil"
+   },
+   "Yaponiya-200": {
+    "q": "Mo'g'ul flotini yo'q qilgan tayfun yaponlar tilida nima deyilgan?",
+    "a": "Kamikadze — «ilohiy shamol»"
+   },
+   "Yaponiya-300": {
+    "q": "Kioto syogunligi qaysi yillarda va qaysi sulola davrida bo'lgan?",
+    "a": "1338–1573-yillarda, Asikaga sulolasi"
+   },
+   "Koreya-100": {
+    "q": "Choson qirolligiga kim asos solgan va qaysi yili?",
+    "a": "Li Son Ge (Taejo), 1392-yil"
+   },
+   "Koreya-200": {
+    "q": "Choson poytaxti qaysi shahar edi (hozirgi Seul)?",
+    "a": "Xanson"
+   },
+   "Koreya-300": {
+    "q": "Koreyada iqtisodiy va madaniy yuksalish qaysi qirol nomi bilan bog'liq?",
+    "a": "Buyuk Sejong (1418–1450)"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Eltutmish qaysi yillarda sulton bo'lgan?",
+   "a": "1211–1236-yillarda"
+  },
+  {
+   "q": "Alouddin Xiljiy bozorda nima o'rnatgan?",
+   "a": "Narx-navo nazorati (narxlar belgilangan)"
+  },
+  {
+   "q": "Iqto nima?",
+   "a": "Musulmon feodalga harbiy xizmat evaziga berilgan yer"
+  },
+  {
+   "q": "Musulmon bo'lmaganlardan olingan jon solig'i nima deyilgan?",
+   "a": "Jizya"
+  },
+  {
+   "q": "Lo'diylar sulolasi asoschisi kim?",
+   "a": "Bahlul Lo'diy (1451)"
+  },
+  {
+   "q": "Bobur Ibrohim Lo'diyni qaysi yili yengdi?",
+   "a": "1526-yil 21-aprel"
+  },
+  {
+   "q": "Yuan imperiyasi nechta viloyatga bo'lingan?",
+   "a": "O'n ikkita"
+  },
+  {
+   "q": "Xubilay saroyida xizmat qilgan venetsiyalik kim?",
+   "a": "Marko Polo"
+  },
+  {
+   "q": "Min sulolasi davrida Xitoy poytaxti Pekinga kim ko'chirgan?",
+   "a": "Yongle"
+  },
+  {
+   "q": "Chjan Xening asl ismi nima edi?",
+   "a": "Mahmud (buxorolik ajdodlar)"
+  },
+  {
+   "q": "Min davrida Buyuk Xitoy devorini kim tiklashni buyurgan?",
+   "a": "Imperator Cheng Xua"
+  },
+  {
+   "q": "Tayra va Minamoto o'rtasidagi urush qachon boshlangan?",
+   "a": "1156-yilda"
+  },
+  {
+   "q": "Mo'g'ullar Yaponiyaga qaysi yillarda hujum qilgan?",
+   "a": "1274 va 1281-yillarda"
+  },
+  {
+   "q": "Daymyo kim edi?",
+   "a": "Viloyatdagi yirik mulkdor"
+  },
+  {
+   "q": "Onin urushi qaysi yillarda bo'lgan?",
+   "a": "1467–1477-yillarda"
+  },
+  {
+   "q": "Koryo hukmdori Konmin qaysi yili mo'g'ul tarafdorlarini chetlatgan?",
+   "a": "1356-yilda"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Qutbiddin Oyboq",
+   "def": "1206-yilda Dehli sultonligiga asos solgan"
+  },
+  {
+   "term": "Eltutmish",
+   "def": "Dehli sultoni, Roziyaning otasi"
+  },
+  {
+   "term": "Roziya",
+   "def": "Dehlining yagona musulmon ayol hukmdori"
+  },
+  {
+   "term": "Alouddin Xiljiy",
+   "def": "Narxlarni nazorat qilgan Dehli sultoni"
+  },
+  {
+   "term": "Iqto",
+   "def": "Harbiy xizmat evaziga berilgan yer"
+  },
+  {
+   "term": "Bobur",
+   "def": "1526-yilda Dehli sultonligiga barham bergan hukmdor"
+  },
+  {
+   "term": "Xubilay",
+   "def": "Yuan sulolasi asoschisi, Xonbaliq poytaxti"
+  },
+  {
+   "term": "Marko Polo",
+   "def": "Xubilay saroyida xizmat qilgan venetsiyalik sayyoh"
+  },
+  {
+   "term": "Chju Yuan Chjan",
+   "def": "Min sulolasiga asos solgan sobiq rohib"
+  },
+  {
+   "term": "Yongle",
+   "def": "Pekinga poytaxtni ko'chirgan, ensiklopediya yozdirgan imperator"
+  },
+  {
+   "term": "Chjan Xe",
+   "def": "1405–1433-yillarda dengiz ekspeditsiyalari admirali"
+  },
+  {
+   "term": "Mikado",
+   "def": "Yaponiya imperatorining nomi"
+  },
+  {
+   "term": "Syogun",
+   "def": "Yaponiyaning haqiqiy hukmdori, harbiy qo'mondon"
+  },
+  {
+   "term": "Minamoto Yoritomo",
+   "def": "Birinchi syogun, Kamakura syogunligi asoschisi"
+  },
+  {
+   "term": "Kamikadze",
+   "def": "Mo'g'ul flotini cho'ktirgan «ilohiy shamol»"
+  },
+  {
+   "term": "Daymyo",
+   "def": "Yaponiyada viloyat boshqargan yirik mulkdor"
+  },
+  {
+   "term": "Li Son Ge",
+   "def": "1392-yilda Choson qirolligiga asos solgan sarkarda"
+  },
+  {
+   "term": "Sejong",
+   "def": "Choson qirolligini yuksaltirgan buyuk qirol"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Dehli sultonligi 1206-yilda tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Roziya Dehli sultonligining ayol hukmdori bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Alouddin Xiljiy bozor narxlarini nazorat qilgan",
+   "a": true
+  },
+  {
+   "q": "Amir Temur Hindistonga 1398-yilda yurish qilgan",
+   "a": true
+  },
+  {
+   "q": "Bobur 1526-yilda Ibrohim Lo'diyni yengdi",
+   "a": true
+  },
+  {
+   "q": "Xubilay Min sulolasiga asos solgan",
+   "a": false
+  },
+  {
+   "q": "Yuan sulolasi poytaxti Xonbaliq bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Min sulolasi 1368-yilda Nankinda e'lon qilingan",
+   "a": true
+  },
+  {
+   "q": "Yongle davrida poytaxt Nankindan Pekinga ko'chirilgan",
+   "a": true
+  },
+  {
+   "q": "Chjan Xe ekspeditsiyalari 1405–1433-yillarda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Yapon imperatori amalda butun hokimiyatni boshqargan",
+   "a": false
+  },
+  {
+   "q": "Syogun unvonini 1192-yilda Minamoto Yoritomo olgan",
+   "a": true
+  },
+  {
+   "q": "Mo'g'ullar Yaponiyani to'liq bosib olgan",
+   "a": false
+  },
+  {
+   "q": "Mo'g'ul flotini tayfun cho'ktirgan",
+   "a": true
+  },
+  {
+   "q": "Kioto syogunligiga Asikaga asos solgan",
+   "a": true
+  },
+  {
+   "q": "Choson qirolligi 1392-yilda tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Choson poytaxti Xanson (Seul) bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Sejong davrida Koreyada iqtisodiy tanazzul bo'lgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1156,
+   "event": "Tayra va Minamoto o'rtasida urush boshlandi"
+  },
+  {
+   "year": 1192,
+   "event": "Minamoto Yoritomo syogun bo'ldi"
+  },
+  {
+   "year": 1206,
+   "event": "Dehli sultonligi tashkil topdi"
+  },
+  {
+   "year": 1279,
+   "event": "Xubilay Xitoyni to'liq egalladi, Yuan sulolasi"
+  },
+  {
+   "year": 1333,
+   "event": "Kamakura syogunligi ag'darildi"
+  },
+  {
+   "year": 1368,
+   "event": "Chju Yuan Chjan Min sulolasini o'rnatdi"
+  },
+  {
+   "year": 1392,
+   "event": "Li Son Ge Choson qirolligiga asos soldi"
+  },
+  {
+   "year": 1398,
+   "event": "Amir Temur Dehlini egalladi"
+  },
+  {
+   "year": 1405,
+   "event": "Chjan Xe dengiz ekspeditsiyalari boshlandi"
+  },
+  {
+   "year": 1526,
+   "event": "Bobur Dehli sultonligini tugatdi"
+  }
+ ]
+}

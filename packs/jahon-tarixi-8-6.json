@@ -1,0 +1,324 @@
+{
+ "id": "jahon-tarixi-8-6",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Afrika va Amerika xalqlari",
+ "quizbattle": {
+  "categories": [
+   "Shimoliy Afrika",
+   "G'arbiy Sudan",
+   "Amerika hindulari",
+   "Atstek va Inklar"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Shimoliy Afrika-100": {
+    "q": "Mamluklar davlatiga qaysi yili asos solingan?",
+    "a": "1250-yilda"
+   },
+   "Shimoliy Afrika-200": {
+    "q": "Mamluklar mo'g'ullarni qaysi yili, kim boshchiligida to'xtatgan?",
+    "a": "1260-yil, Sayfiddin Qutuz"
+   },
+   "Shimoliy Afrika-300": {
+    "q": "Ayyubiylar sulolasiga kim asos solgan?",
+    "a": "Salohiddin Ayyubiy"
+   },
+   "G'arbiy Sudan-100": {
+    "q": "G'arbiy Sudandagi uchta yirik davlatni ayting.",
+    "a": "Gana, Mali, Songay"
+   },
+   "G'arbiy Sudan-200": {
+    "q": "Mali davlati qaysi hukmdor davrida eng yuksak cho'qqiga chiqqan?",
+    "a": "Mansa Muso (1312–1337)"
+   },
+   "G'arbiy Sudan-300": {
+    "q": "Gana qaysi yili va kim tomonidan bosib olingan?",
+    "a": "1076-yil, Marokash sultoni Abu Bakr"
+   },
+   "Amerika hindulari-100": {
+    "q": "Eskimoslar asosan nima bilan shug'ullangan?",
+    "a": "Ovchilik va baliq ovlash (kit, morj)"
+   },
+   "Amerika hindulari-200": {
+    "q": "Irokezlar ittifoqi qanday nomlangan?",
+    "a": "«Irokezlar ligasi» (Besh qabila ittifoqi)"
+   },
+   "Amerika hindulari-300": {
+    "q": "Mayyalar davlati ispanlar tomonidan qaysi yilda to'liq bo'ysundirilgan?",
+    "a": "1697-yilda"
+   },
+   "Atstek va Inklar-100": {
+    "q": "Atsteklar poytaxti qaysi shahar va qachon asos solingan?",
+    "a": "Tenochtitlan, 1325-yil"
+   },
+   "Atstek va Inklar-200": {
+    "q": "Ernan Kortes Tenochtitlanni qaysi yilda egallagan?",
+    "a": "1521-yilda"
+   },
+   "Atstek va Inklar-300": {
+    "q": "Inklar markazi qaysi shahar va ularning tili qaysi?",
+    "a": "Kusko («Quyosh shahri»); kechua tili"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Afrika kattaligi bo'yicha dunyoda nechanchi qit'a?",
+   "a": "Ikkinchi"
+  },
+  {
+   "q": "Qadimgi sivilizatsiya Afrikaning qaysi vodiysida paydo bo'lgan?",
+   "a": "Nil vodiysida"
+  },
+  {
+   "q": "Bushmenlar qanday xalq edi?",
+   "a": "Ovchi va terimchi qabila"
+  },
+  {
+   "q": "«Sudan» arabcha nima degani?",
+   "a": "«Qora tanlilar mamlakati»"
+  },
+  {
+   "q": "Gana hukmdori qanday ta'riflangan?",
+   "a": "«Oltinlarning egasi»"
+  },
+  {
+   "q": "Mali XIII asrda kim davrida yuksalgan?",
+   "a": "Sundiata Keyta"
+  },
+  {
+   "q": "Songay qaysi shahar atrofida shakllangan?",
+   "a": "Gao"
+  },
+  {
+   "q": "Songayning yuksalgan hukmdorlari kimlar?",
+   "a": "Sunni Ali va Muhammad I"
+  },
+  {
+   "q": "Monomotapaning poytaxti qaysi?",
+   "a": "Buyuk Zimbabve"
+  },
+  {
+   "q": "Afrika taraqqiyotdan orqada qolishining sabablaridan biri nima?",
+   "a": "Boshqa qit'alardan ajralib qolgani (Sahroyi Kabir, okean)"
+  },
+  {
+   "q": "Amerika qaysi okeanlar orasida joylashgan?",
+   "a": "Atlantika va Tinch okeanlari"
+  },
+  {
+   "q": "Pueblo va Pima qabilalari nima bilan shug'ullangan?",
+   "a": "Sug'orma dehqonchilik"
+  },
+  {
+   "q": "Aleutlar qayerda yashagan?",
+   "a": "Aleut orollari va Alyaska yarimorolida"
+  },
+  {
+   "q": "Mayyalar qaysi shaharlarni barpo etgan (2 tasi)?",
+   "a": "Tikal, Kopan, Chichen itsa, Uxmal, Mayyapan"
+  },
+  {
+   "q": "Atsteklar mustaqillikka qachon erishgan?",
+   "a": "1429-yilda"
+  },
+  {
+   "q": "Inka Pachakutek nimaga asos soldi?",
+   "a": "Inklar imperiyasini kengaytirdi"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Salohiddin Ayyubiy",
+   "def": "Salibchilarga qarshi kurashgan, Ayyubiylar sulolasi asoschisi"
+  },
+  {
+   "term": "Mamluklar",
+   "def": "1250-yilda Misrda Ayyubiylarni ag'dargan harbiy qatlam"
+  },
+  {
+   "term": "Qutuz",
+   "def": "1260-yilda mo'g'ullarni to'xtatgan mamluk sarkardasi"
+  },
+  {
+   "term": "Gana",
+   "def": "G'arbiy Sudandagi oltin va tuz savdosi bilan boy davlat"
+  },
+  {
+   "term": "Mali",
+   "def": "Sundiata va Mansa Muso davrida yuksalgan davlat"
+  },
+  {
+   "term": "Mansa Muso",
+   "def": "Mali eng qudratli bo'lgan hukmdor (1312–1337)"
+  },
+  {
+   "term": "Songay",
+   "def": "Gao markazli davlat, Sunni Ali va Muhammad I davrida kuchaygan"
+  },
+  {
+   "term": "Tombuktu",
+   "def": "G'arbiy Afrikadagi yirik savdo va hunarmandchilik shahri"
+  },
+  {
+   "term": "Monomotapa",
+   "def": "Zimbabve va Limpopo bo'yidagi janubiy Afrika davlati"
+  },
+  {
+   "term": "Bantu",
+   "def": "Markaziy va Janubiy Afrikadagi dehqon qabilalari"
+  },
+  {
+   "term": "Irokezlar",
+   "def": "Buyuk ko'llar yaqinidagi, qabila ittifoqi tuzgan hindular"
+  },
+  {
+   "term": "Eskimoslar",
+   "def": "Shimoliy Amerikaning shimoliy qirg'oq ovchilari"
+  },
+  {
+   "term": "Mayyalar",
+   "def": "Shahar-davlatlar va iyerogliflar yaratgan xalq"
+  },
+  {
+   "term": "Tenochtitlan",
+   "def": "1325-yilda asos solingan atsteklar poytaxti"
+  },
+  {
+   "term": "Montezuma",
+   "def": "Atsteklarning mashhur hukmdori (I va II)"
+  },
+  {
+   "term": "Kortes",
+   "def": "1521-yilda atsteklarni yengan ispan konkistador"
+  },
+  {
+   "term": "Inklar",
+   "def": "Kusko markazli Janubiy Amerikaning eng yirik hind davlati"
+  },
+  {
+   "term": "Kechua",
+   "def": "Inklar majburlagan til"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Mamluklar davlati 1250-yilda tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Mamluklar mo'g'ullarni 1260-yilda to'xtatgan",
+   "a": true
+  },
+  {
+   "q": "Gana hukmdori «oltinlarning egasi» deb atalgan",
+   "a": true
+  },
+  {
+   "q": "Mali davlati Niger daryosi yuqori oqimida paydo bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Mansa Muso XV asrda hukmronlik qilgan",
+   "a": false
+  },
+  {
+   "q": "Songay Mali hududlarini o'ziga qo'shib olgan",
+   "a": true
+  },
+  {
+   "q": "Monomotapa poytaxti Buyuk Zimbabve bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Afrikaning Qora qit'a qismi tashqi dunyo bilan faol aloqada bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Shimoliy Amerika hindulari yirik shaharlar barpo qilgan",
+   "a": false
+  },
+  {
+   "q": "Irokezlar qabila ittifoqi tuzgan",
+   "a": true
+  },
+  {
+   "q": "Eskimoslar kit va morj ovlagan",
+   "a": true
+  },
+  {
+   "q": "Mayyalar «Yangi dunyo yunonlari» deb atalgan",
+   "a": true
+  },
+  {
+   "q": "Mayyapan shahriga 1263-yilda asos solingan",
+   "a": true
+  },
+  {
+   "q": "Atsteklar 1429-yilda mustaqillikka erishgan",
+   "a": true
+  },
+  {
+   "q": "Tenochtitlanni 1521-yilda Pisarro egallagan",
+   "a": false
+  },
+  {
+   "q": "Inklar markazi Kusko edi",
+   "a": true
+  },
+  {
+   "q": "Inklarda yagona til kechua tili bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Inklar davlati 1532-yilda butunlay tugagan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1076,
+   "event": "Marokash sultoni Abu Bakr Ganani bosib oldi"
+  },
+  {
+   "year": 1250,
+   "event": "Mamluklar davlatiga asos solindi"
+  },
+  {
+   "year": 1260,
+   "event": "Qutuz mo'g'ullarni to'xtatdi"
+  },
+  {
+   "year": 1263,
+   "event": "Mayyapan shahriga asos solindi"
+  },
+  {
+   "year": 1312,
+   "event": "Mansa Muso hukmronligi boshlandi (Mali)"
+  },
+  {
+   "year": 1325,
+   "event": "Atsteklar Tenochtitlanga asos soldi"
+  },
+  {
+   "year": 1429,
+   "event": "Atsteklar mustaqillikka erishdi"
+  },
+  {
+   "year": 1521,
+   "event": "Kortes Tenochtitlanni egalladi"
+  },
+  {
+   "year": 1532,
+   "event": "Konkistadorlar inklar qo'shinini mag'lub etdi"
+  },
+  {
+   "year": 1697,
+   "event": "Mayyalar davlati to'liq bo'ysundirildi"
+  }
+ ]
+}

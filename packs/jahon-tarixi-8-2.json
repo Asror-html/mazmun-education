@@ -1,0 +1,324 @@
+{
+ "id": "jahon-tarixi-8-2",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Germaniya, Italiya, Ispaniya va Portugaliya",
+ "quizbattle": {
+  "categories": [
+   "Germaniya",
+   "Italiya",
+   "Pireney yarimoroli",
+   "Portugaliya va Kortes"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Germaniya-100": {
+    "q": "Shtaufenlar sulolasining eng ko'zga ko'ringan vakili kim edi?",
+    "a": "Fridrix II (1194–1250)"
+   },
+   "Germaniya-200": {
+    "q": "Shimoliy Germaniya shaharlarining savdo ittifoqi qanday nomlangan?",
+    "a": "Ganza ittifoqi (Lyubek, Gamburg, Bremen...)"
+   },
+   "Germaniya-300": {
+    "q": "Imperatorni saylaydigan oliy saylovchilar nima deb atalgan va nechta bo'lgan?",
+    "a": "Kurfyurstlar; yettita (4 dunyoviy, 3 ruhoniy)"
+   },
+   "Italiya-100": {
+    "q": "Venetsiya respublikasi qanday laqab bilan atalgan?",
+    "a": "«Adriatika malikasi»"
+   },
+   "Italiya-200": {
+    "q": "Florensiya qanday nom bilan ta'riflangan va qaysi daryo bo'yida joylashgan?",
+    "a": "«Italiya Afinasi»; Arno daryosi"
+   },
+   "Italiya-300": {
+    "q": "«Buyuk bo'linish» davrida katolik cherkovida nechta papa bo'lgan va u qachon tugagan?",
+    "a": "Uchta; 1418-yilda Martin V saylanishi bilan"
+   },
+   "Pireney yarimoroli-100": {
+    "q": "Yevropadagi so'nggi arab davlati qaysi va u qachon qulagan?",
+    "a": "Granada amirligi, 1492-yil"
+   },
+   "Pireney yarimoroli-200": {
+    "q": "Ispaniya qaysi nikoh orqali birlashishga yo'l ochgan va qachon?",
+    "a": "Ferdinand (Aragon) va Izabella (Kastiliya), 1469-yil"
+   },
+   "Pireney yarimoroli-300": {
+    "q": "Amir Temur huzuriga kelgan Kastiliya elchisi kim va uning asari qanday nomlanadi?",
+    "a": "Rui Gonsales de Klavixo; «Esdaliklar»"
+   },
+   "Portugaliya va Kortes-100": {
+    "q": "Vasko da Gama Hindistonni qaysi yilda kashf etgan?",
+    "a": "1498-yilda"
+   },
+   "Portugaliya va Kortes-200": {
+    "q": "Yevropada toifa vakillarining ilk yig'ini qaysi davlatda va qachon chaqirilgan?",
+    "a": "Kastiliyada kortes, 1137-yil"
+   },
+   "Portugaliya va Kortes-300": {
+    "q": "Alfonso X yaratgan qonunlar to'plami va Toledo maktabining ahamiyati nimada?",
+    "a": "«Huquqning yetti bo'limi»; Toledo — Yevropa tarjimashunosligining beshigi"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Fridrix II qanday laqab olgan?",
+   "a": "«Jahon hayrati»"
+  },
+  {
+   "q": "Fridrix II qaysi universitetga asos solgan?",
+   "a": "Neapol universitetiga"
+  },
+  {
+   "q": "Shtaufenlar sulolasi qaysi yilda tugagan?",
+   "a": "Fridrix II vafotidan keyin (1250)"
+  },
+  {
+   "q": "Rudolf Gabsburg qaysi yili imperator saylangan?",
+   "a": "1273-yilda"
+  },
+  {
+   "q": "Ganza ittifoqi 1370-yilda qaysi davlatga zarba bergan?",
+   "a": "Daniyaga"
+  },
+  {
+   "q": "Reyn savdo-sanoat ittifoqi qachon tashkil topgan?",
+   "a": "1254-yilda"
+  },
+  {
+   "q": "Venetsiya oltin tangasi nima deb atalgan?",
+   "a": "Dukat"
+  },
+  {
+   "q": "Venetsiya respublikasi rahbari kim bo'lgan?",
+   "a": "Saylanadigan doj"
+  },
+  {
+   "q": "«Sitsiliya oqshomi» qachon bo'lgan?",
+   "a": "1282-yilda"
+  },
+  {
+   "q": "Florensiya birinchi marta qachon oltin tanga zarb qilgan?",
+   "a": "1252-yilda"
+  },
+  {
+   "q": "Florensiyaning asosiy sanoati qaysi edi?",
+   "a": "Movut ishlab chiqarish"
+  },
+  {
+   "q": "Italiyada dehqonlar qaramligi shimolda qachon bekor bo'lgan?",
+   "a": "XIII asrda"
+  },
+  {
+   "q": "Papa Grigoriy XI Rimga qaysi yili qaytgan?",
+   "a": "1377-yilda"
+  },
+  {
+   "q": "Arablar Pireney yarimorolini qaysi yillarda bosib olgan?",
+   "a": "711–714-yillarda"
+  },
+  {
+   "q": "Navarrani Ferdinand qachon bosib olgan?",
+   "a": "1512-yilda"
+  },
+  {
+   "q": "Pedro Kabral qaysi mamlakatni kashf etgan?",
+   "a": "Braziliyani (1500)"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Fridrix II",
+   "def": "Shtaufenlarning so'nggi buyuk imperatori, «Jahon hayrati»"
+  },
+  {
+   "term": "Kurfyurstlar",
+   "def": "Germaniyada imperatorni saylagan yetti oliy saylovchi"
+  },
+  {
+   "term": "Ganza",
+   "def": "Shimoliy Germaniya shaharlarining savdo-siyosiy ittifoqi"
+  },
+  {
+   "term": "Venetsiya",
+   "def": "«Adriatika malikasi», dojlar boshqargan dengiz respublikasi"
+  },
+  {
+   "term": "Doj",
+   "def": "Venetsiya respublikasining saylangan rahbari"
+  },
+  {
+   "term": "Dukat",
+   "def": "Venetsiyaning xalqaro pul vazifasini bajargan oltin tangasi"
+  },
+  {
+   "term": "Genuya",
+   "def": "Venetsiyaning asosiy raqibi bo'lgan dengiz respublikasi"
+  },
+  {
+   "term": "Florensiya",
+   "def": "«Italiya Afinasi», movut va bank markazi"
+  },
+  {
+   "term": "Sinyoriya",
+   "def": "Florensiya respublikasining oliy organi"
+  },
+  {
+   "term": "Marko Polo",
+   "def": "Osiyo bo'ylab sayohat qilgan venetsiyalik savdogar"
+  },
+  {
+   "term": "Buyuk bo'linish",
+   "def": "Katolik cherkovida uch papa bo'lgan davr"
+  },
+  {
+   "term": "Rekonkista",
+   "def": "Ispaniyaning arablardan qaytarib olinishi jarayoni"
+  },
+  {
+   "term": "Granada",
+   "def": "1238–1492-yillardagi Yevropadagi so'nggi arab amirligi"
+  },
+  {
+   "term": "Kortes",
+   "def": "Kastiliyada 1137-yilda paydo bo'lgan toifa vakillari yig'ini"
+  },
+  {
+   "term": "Alfonso X",
+   "def": "«Huquqning yetti bo'limi» muallifi, Toledo maktabi homiysi"
+  },
+  {
+   "term": "Ferdinand va Izabella",
+   "def": "1469-yilda turmush qurib Ispaniyani birlashtirgan juftlik"
+  },
+  {
+   "term": "Vasko da Gama",
+   "def": "1498-yilda Hindistonga dengiz yo'lini ochgan portugal"
+  },
+  {
+   "term": "Klavixo",
+   "def": "Amir Temur huzuriga kelgan ispan elchisi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Fridrix II ning saroyi Palermoda bo'lib, sharqona uslubda bezatilgan",
+   "a": true
+  },
+  {
+   "q": "Germaniyada 1254–1273-yillarda imperator saylanmagan",
+   "a": true
+  },
+  {
+   "q": "Imperatorni saylovchi kurfyurstlar o'n ikkita bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Ganza ittifoqi XV asr boshlarida 160 ga yaqin shaharni birlashtirgan",
+   "a": true
+  },
+  {
+   "q": "Germaniyada Fransiya va Angliyadagidek kuchli markaziy hokimiyat bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Venetsiya Adriatika dengizidagi dengiz davlati edi",
+   "a": true
+  },
+  {
+   "q": "Papa davlati Italiyaning eng rivojlangan hududi edi",
+   "a": false
+  },
+  {
+   "q": "Florensiyada papalar boyliklarini saqlagan banklar bo'lgan",
+   "a": true
+  },
+  {
+   "q": "1380-yilda Venetsiya Genuyani mag'lub qilgan",
+   "a": true
+  },
+  {
+   "q": "Italiyada dehqonlar qaramligi boshqa mamlakatlardan sekinroq bekor bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Buyuk bo'linishda ikki papa Rimda va Avinyonda turgan",
+   "a": true
+  },
+  {
+   "q": "Granada amirligi 1492-yilda qulagan",
+   "a": true
+  },
+  {
+   "q": "Navarra poytaxti Pamplona bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Kortesning birinchi yig'ilishi Aragonda bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Toledo maktabida asarlar arab tilidan lotin tiliga tarjima qilingan",
+   "a": true
+  },
+  {
+   "q": "Ferdinand va Izabella nikohi 1469-yilda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Portugaliya Ispaniya tarkibiga qo'shilgan",
+   "a": false
+  },
+  {
+   "q": "Klavixo Amir Temur saroyiga elchi bo'lib kelgan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1137,
+   "event": "Kastiliyada birinchi kortes chaqirildi"
+  },
+  {
+   "year": 1139,
+   "event": "Portugaliya mustaqilligi e'lon qilindi"
+  },
+  {
+   "year": 1250,
+   "event": "Fridrix II vafot etdi"
+  },
+  {
+   "year": 1273,
+   "event": "Rudolf Gabsburg imperator saylandi"
+  },
+  {
+   "year": 1282,
+   "event": "«Sitsiliya oqshomi» qo'zg'oloni"
+  },
+  {
+   "year": 1380,
+   "event": "Venetsiya Genuya flotini mag'lub etdi"
+  },
+  {
+   "year": 1418,
+   "event": "Martin V saylanib, «Buyuk bo'linish» tugadi"
+  },
+  {
+   "year": 1469,
+   "event": "Ferdinand va Izabella nikohi"
+  },
+  {
+   "year": 1492,
+   "event": "Granada qulab, rekonkista tugadi"
+  },
+  {
+   "year": 1498,
+   "event": "Vasko da Gama Hindistonga yetdi"
+  }
+ ]
+}

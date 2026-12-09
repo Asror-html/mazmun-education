@@ -1,0 +1,324 @@
+{
+ "id": "jahon-tarixi-8-3",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Rus knyazliklari, Bolqon va Markaziy Yevropa",
+ "quizbattle": {
+  "categories": [
+   "Rus yerlari",
+   "Bolqon",
+   "Markaziy Yevropa",
+   "Moskva va Oltin O'rda"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Rus yerlari-100": {
+    "q": "Novgorod respublikasida oliy hokimiyatni qaysi organ boshqargan?",
+    "a": "Xalq vechesi"
+   },
+   "Rus yerlari-200": {
+    "q": "Aleksandr Nevskiy Chud ko'li ustidagi jangda kimni yengdi va qachon?",
+    "a": "Nemis Livoniya ritsarlarini, 1242-yil 5-aprel («Muz ustidagi jang»)"
+   },
+   "Rus yerlari-300": {
+    "q": "Kulikovo jangi qachon bo'lgan va Dmitriy qanday laqab olgan?",
+    "a": "1380-yil; Donskoy"
+   },
+   "Bolqon-100": {
+    "q": "Ikkinchi Bolgariya podshohligining birinchi hukmdori kim?",
+    "a": "Asen (1187-yil)"
+   },
+   "Bolqon-200": {
+    "q": "Serbiyaning qudratli qiroli Stefan Dushan qaysi yillarda hukmronlik qilgan?",
+    "a": "1331–1355-yillarda"
+   },
+   "Bolqon-300": {
+    "q": "Kosovo maydonidagi jang qachon bo'lgan va unda kim halok bo'lgan?",
+    "a": "1389-yil; turk sultoni Murod I"
+   },
+   "Markaziy Yevropa-100": {
+    "q": "Yan Gus qachon gulxanda yoqilgan?",
+    "a": "1415-yilda"
+   },
+   "Markaziy Yevropa-200": {
+    "q": "Chexiya Germaniya imperiyasidan qaysi yili ajralib chiqqan?",
+    "a": "1419-yilda (guschilar qo'zg'oloni)"
+   },
+   "Markaziy Yevropa-300": {
+    "q": "Vengriyada «Erkinlikning buyuk xartiyasi»ga qiyoslanadigan hujjat qanday nomlangan?",
+    "a": "Oltin bulla (Andrash II)"
+   },
+   "Moskva va Oltin O'rda-100": {
+    "q": "Mo'g'ullar rus yerlariga kimning boshchiligida hujum qilgan?",
+    "a": "Botuxon (1237)"
+   },
+   "Moskva va Oltin O'rda-200": {
+    "q": "Novgorod mustaqilligi qaysi yili tugatilgan?",
+    "a": "1478-yilda (Ivan III)"
+   },
+   "Moskva va Oltin O'rda-300": {
+    "q": "Ruslar Oltin O'rdaga soliq to'lashni qaysi yili to'xtatgan?",
+    "a": "1480-yilda"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Kiyev Rusi qaysi asrda 10 dan ortiq knyazlikka bo'lingan?",
+   "a": "XII asrda"
+  },
+  {
+   "q": "Novgorodda knyazni kim taklif qilgan?",
+   "a": "Veche"
+  },
+  {
+   "q": "Moskva shahriga kim asos solgan va qachon?",
+   "a": "Yuriy Dolgorukiy, 1147-yil"
+  },
+  {
+   "q": "Mo'g'ullar Kiyevni qachon egallagan?",
+   "a": "1240-yilda"
+  },
+  {
+   "q": "Mo'g'ullar bosib olgan rus yerlari qaysi davlatga bo'ysungan?",
+   "a": "Oltin O'rdaga"
+  },
+  {
+   "q": "Aleksandr Nevskiy shvedlarni qaysi daryo bo'yida yengdi?",
+   "a": "Neva daryosi bo'yida (1240)"
+  },
+  {
+   "q": "Oltin O'rdaning tumanboshisi kim edi (1380)?",
+   "a": "Mamay"
+  },
+  {
+   "q": "To'xtamishxon Moskvani qaysi yili bosib olgan?",
+   "a": "1382-yilda"
+  },
+  {
+   "q": "Ikkinchi Bolgariya podshohligi qachon tugatilgan?",
+   "a": "1396-yilda"
+  },
+  {
+   "q": "Serbiyada hukmron sulola qaysi?",
+   "a": "Nemanya sulolasi"
+  },
+  {
+   "q": "Serbiyaning oxirgi hududi turklar tomonidan qachon bosib olingan?",
+   "a": "1459-yilda"
+  },
+  {
+   "q": "Chexiyada seym kim davrida muntazam chaqirilgan?",
+   "a": "Yan Lyuksemburg"
+  },
+  {
+   "q": "Yan Gus qaysi universitetda professor va rektor bo'lgan?",
+   "a": "Praga universitetida"
+  },
+  {
+   "q": "Yan Gus qaysi tilda ibodat qilishni talab qilgan?",
+   "a": "Chex tilida"
+  },
+  {
+   "q": "Vengriyaning birinchi qiroli kim?",
+   "a": "Ishtvan (Stefan) Buyuk"
+  },
+  {
+   "q": "Polshani qaysi qirol markazlashtirgan va qudratli qilgan?",
+   "a": "Kazimir III"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Novgorod",
+   "def": "Veche boshqargan zodagonlar respublikasi"
+  },
+  {
+   "term": "Veche",
+   "def": "Novgorodda xalq yig'ini; qo'ng'iroq bilan chaqirilgan"
+  },
+  {
+   "term": "Yuriy Dolgorukiy",
+   "def": "1147-yilda Moskvaga asos solgan knyaz"
+  },
+  {
+   "term": "Botuxon",
+   "def": "1237-yilda rus yerlariga hujum qilgan mo'g'ul xoni"
+  },
+  {
+   "term": "Aleksandr Nevskiy",
+   "def": "Nevada shvedlarni, Chud ko'lida nemislarni yengan knyaz"
+  },
+  {
+   "term": "Dmitriy Donskoy",
+   "def": "1380-yilda Kulikovoda g'alaba qozongan Moskva knyazi"
+  },
+  {
+   "term": "Ivan III",
+   "def": "1478-yilda Novgorodni Moskvaga qo'shgan knyaz"
+  },
+  {
+   "term": "Asen",
+   "def": "Ikkinchi Bolgariya podshohligining asoschisi"
+  },
+  {
+   "term": "Stefan Dushan",
+   "def": "Serbiyani eng qudratli qilgan qirol"
+  },
+  {
+   "term": "Kosovo jangi",
+   "def": "1389-yilda serblar turklarga qarshi jang qilgan joy"
+  },
+  {
+   "term": "Yan Gus",
+   "def": "Katolik cherkovini tanqid qilgan chex professori"
+  },
+  {
+   "term": "Guschilar",
+   "def": "Yan Gus izdoshlari, 1419-yilgi qo'zg'olonchilar"
+  },
+  {
+   "term": "Oltin bulla",
+   "def": "Vengriyaning muhim huquqiy hujjati (Andrash II)"
+  },
+  {
+   "term": "Seym",
+   "def": "Chexiya va Polshadagi vakillik yig'ini"
+  },
+  {
+   "term": "Pan",
+   "def": "Chexiya va Polshada yer egasi, janob"
+  },
+  {
+   "term": "Kazimir III",
+   "def": "Polshani markazlashtirgan qudratli qirol"
+  },
+  {
+   "term": "Piastlar",
+   "def": "960–1385-yillarda Polshani boshqargan sulola"
+  },
+  {
+   "term": "Arpad",
+   "def": "Vengriyaning birinchi hukmdorlar sulolasi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Kiyev Rusi XII asrda 10 dan ortiq knyazlikka bo'linib ketgan",
+   "a": true
+  },
+  {
+   "q": "Novgorod respublikasida veche hal qiluvchi rolga ega edi",
+   "a": true
+  },
+  {
+   "q": "Moskva shahriga 1147-yilda Yuriy Dolgorukiy asos solgan",
+   "a": true
+  },
+  {
+   "q": "Mo'g'ullar rus yerlariga 1237-yilda hujum qilgan",
+   "a": true
+  },
+  {
+   "q": "Aleksandr Nevskiy Neva daryosida nemislarni yengdi",
+   "a": false
+  },
+  {
+   "q": "Chud ko'li ustidagi jang 1242-yilda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Kulikovo jangida Oltin O'rda g'alaba qozongan",
+   "a": false
+  },
+  {
+   "q": "To'xtamishxon 1382-yilda Moskvani bosib olgan",
+   "a": true
+  },
+  {
+   "q": "Ruslar Oltin O'rda qaramligidan 1480-yilda xalos bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Ikkinchi Bolgariya podshohligi 1187-yilda tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Stefan Dushan davrida Serbiya Bolqondagi eng kuchsiz davlat bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Kosovo jangi 1389-yilda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Yan Gus papa bergan himoya yorlig'iga qaramay qamoqqa olingan",
+   "a": true
+  },
+  {
+   "q": "Guschilar 1419-yilda Pragada qo'zg'olon ko'targan",
+   "a": true
+  },
+  {
+   "q": "Oltin bulla Fransiyada qabul qilingan",
+   "a": false
+  },
+  {
+   "q": "Vengriya 1240-yilda Botuxon tomonidan ishg'ol etilgan",
+   "a": true
+  },
+  {
+   "q": "Polshani Piastlar sulolasi boshqargan",
+   "a": true
+  },
+  {
+   "q": "Kazimir III davrida Polsha yana parchalanib ketgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1136,
+   "event": "Novgorodda respublika boshqaruvi o'rnatildi"
+  },
+  {
+   "year": 1147,
+   "event": "Moskva shahriga asos solindi"
+  },
+  {
+   "year": 1187,
+   "event": "Ikkinchi Bolgariya podshohligi tashkil topdi"
+  },
+  {
+   "year": 1237,
+   "event": "Mo'g'ullar rus yerlariga hujum qildi"
+  },
+  {
+   "year": 1242,
+   "event": "Chud ko'li ustidagi jang"
+  },
+  {
+   "year": 1380,
+   "event": "Kulikovo jangi"
+  },
+  {
+   "year": 1389,
+   "event": "Kosovo maydonidagi jang"
+  },
+  {
+   "year": 1415,
+   "event": "Yan Gus gulxanda yoqildi"
+  },
+  {
+   "year": 1419,
+   "event": "Guschilar qo'zg'oloni, Chexiya mustaqil bo'ldi"
+  },
+  {
+   "year": 1480,
+   "event": "Rus yerlari Oltin O'rda qaramligidan xalos bo'ldi"
+  }
+ ]
+}

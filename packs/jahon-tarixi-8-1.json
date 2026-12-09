@@ -1,0 +1,324 @@
+{
+ "id": "jahon-tarixi-8-1",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Fransiya va Angliya (XIII–XV asrlar)",
+ "quizbattle": {
+  "categories": [
+   "Fransiya",
+   "Yuz yillik urush",
+   "Jakeriya va Janna",
+   "Angliya"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Fransiya-100": {
+    "q": "1302-yilda qirol Filipp IV qaysi vakillik muassasasini chaqirgan?",
+    "a": "General shtatlarni"
+   },
+   "Fransiya-200": {
+    "q": "Fransiya aholisi qanday uch toifaga bo'lingan?",
+    "a": "Ruhoniylar, zodagonlar, boy shaharliklar/dehqonlar/hunarmandlar (III toifa)"
+   },
+   "Fransiya-300": {
+    "q": "«Papalarning Avinyon tutqunligi» qaysi yillarni qamrab olgan?",
+    "a": "1309–1377-yillar"
+   },
+   "Yuz yillik urush-100": {
+    "q": "Yuz yillik urush qaysi yillarda bo'lib o'tgan?",
+    "a": "1337–1453-yillarda"
+   },
+   "Yuz yillik urush-200": {
+    "q": "Ingliz g'alabasini ta'minlagan asosiy omil nima edi?",
+    "a": "Intizomli kamonchilar (yomenlarning uzun kamoni)"
+   },
+   "Yuz yillik urush-300": {
+    "q": "Urush qaysi voqea bilan yakunlandi?",
+    "a": "1453-yilda inglizlarning Bordoda taslim bo'lishi va sulh"
+   },
+   "Jakeriya va Janna-100": {
+    "q": "Orlean qamaldan qaysi yilda ozod qilingan?",
+    "a": "1429-yilda"
+   },
+   "Jakeriya va Janna-200": {
+    "q": "Jakeriya qo'zg'oloniga kim rahbarlik qilgan va u qachon bo'lgan?",
+    "a": "Gilyom Kal; 1358-yil"
+   },
+   "Jakeriya va Janna-300": {
+    "q": "Janna d'Ark qaysi yil, qayerda yoqib o'ldirilgan?",
+    "a": "1431-yil 30-may, Ruan shahrida"
+   },
+   "Angliya-100": {
+    "q": "«Erkinlikning buyuk xartiyasi»ni qaysi qirol imzolagan va qachon?",
+    "a": "Qirol Ioann, 1215-yil"
+   },
+   "Angliya-200": {
+    "q": "Dastlabki parlamentni kim chaqirgan va qaysi yilda?",
+    "a": "Simon de Monfor, 1265-yilda"
+   },
+   "Angliya-300": {
+    "q": "«Oq va qizil gullar urushi» qanday yakunlandi va qaysi sulola boshlandi?",
+    "a": "1485-yil Bosvort jangi; Tyudorlar sulolasi (Genrix VII)"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Verden shartnomasi qaysi yilda tuzilgan?",
+   "a": "843-yilda"
+  },
+  {
+   "q": "Kapetinglar sulolasining birinchi vakili kim?",
+   "a": "Gugo Kapet (987)"
+  },
+  {
+   "q": "Filipp II Avgust viloyatlar sonini nechtaga bo'lgan?",
+   "a": "20 ta viloyat"
+  },
+  {
+   "q": "Filipp IV bilan to'qnashgan papa kim?",
+   "a": "Bonifatsiy VIII"
+  },
+  {
+   "q": "1346-yilda qaysi jang bo'lgan?",
+   "a": "Kresi jangi"
+  },
+  {
+   "q": "1356-yilgi jang qayerda bo'lgan?",
+   "a": "Puatye yonida"
+  },
+  {
+   "q": "Fransiya qiroli Ioann Saxiy Puatyeda nima bo'lgan?",
+   "a": "Inglizlarga asir tushgan"
+  },
+  {
+   "q": "Trua shartnomasi qaysi yil imzolangan?",
+   "a": "1420-yilda"
+  },
+  {
+   "q": "Janna d'Arkni kim inglizlarga sotgan?",
+   "a": "Burgundlar"
+  },
+  {
+   "q": "Janna d'Ark qaysi yilda oqlangan?",
+   "a": "1456-yilda"
+  },
+  {
+   "q": "Frank-Burgund urushlari kimlar o'rtasida bo'lgan?",
+   "a": "Lyudovik XI va Karl Jasur"
+  },
+  {
+   "q": "Lyudovik XI davrida Fransiya qanday monarxiyaga aylangan?",
+   "a": "Mutlaq monarxiyaga"
+  },
+  {
+   "q": "Angliya so'zining ma'nosi nima?",
+   "a": "«Angllar yeri»"
+  },
+  {
+   "q": "Xartiya nechta moddadan iborat bo'lgan?",
+   "a": "63 ta modda"
+  },
+  {
+   "q": "Parlament qachon ikki palataga bo'lingan?",
+   "a": "1343-yilda"
+  },
+  {
+   "q": "Qo'zg'olonchilar qirolga qaysi dasturlarni qo'ygan?",
+   "a": "«Mayl End» va «Smitfild»"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Gugo Kapet",
+   "def": "987-yilda Kapetinglar sulolasiga asos solgan qirol"
+  },
+  {
+   "term": "General shtatlar",
+   "def": "Fransiyadagi 1302–1789-yillardagi tabaqaviy vakillik muassasasi"
+  },
+  {
+   "term": "Filipp IV",
+   "def": "General shtatlarni chaqirgan, papaga qarshi kurashgan qirol"
+  },
+  {
+   "term": "Avinyon tutqunligi",
+   "def": "1309–1377-yillarda papalarning Avinyonda turishi"
+  },
+  {
+   "term": "Kresi",
+   "def": "1346-yilda ingliz qo'shini g'alaba qozongan jang"
+  },
+  {
+   "term": "Puatye",
+   "def": "1356-yilda fransuzlar mag'lub bo'lgan, qirol asir tushgan jang"
+  },
+  {
+   "term": "Jakeriya",
+   "def": "1358-yildagi Fransiya dehqonlari qo'zg'oloni"
+  },
+  {
+   "term": "Gilyom Kal",
+   "def": "Jakeriya qo'zg'oloni rahbari"
+  },
+  {
+   "term": "Janna d'Ark",
+   "def": "Orlean qizi, Fransiya xalq qahramoni"
+  },
+  {
+   "term": "Orlean",
+   "def": "1429-yilda qamaldan ozod qilingan shahar"
+  },
+  {
+   "term": "Karl VII",
+   "def": "Reymsda taxtga o'tirgan fransuz qiroli"
+  },
+  {
+   "term": "Lyudovik XI",
+   "def": "Feodallarga qarshi kurashib Fransiyani birlashtirgan qirol"
+  },
+  {
+   "term": "Karl Jasur",
+   "def": "Burgundiya gersogi, Lyudovik XI ning asosiy raqibi"
+  },
+  {
+   "term": "Ioann",
+   "def": "1215-yilda xartiyani imzolagan ingliz qiroli"
+  },
+  {
+   "term": "Simon de Monfor",
+   "def": "1265-yilda parlament chaqirgan mulkdor"
+  },
+  {
+   "term": "Uot Tayler",
+   "def": "1381-yilgi ingliz dehqonlar qo'zg'oloni rahbari"
+  },
+  {
+   "term": "Jon Viklif",
+   "def": "Cherkovni isloh qilishni talab qilgan Oksford professori"
+  },
+  {
+   "term": "Genrix VII Tyudor",
+   "def": "1485-yilda Angliya taxtiga o'tirgan, Tyudorlar sulolasi asoschisi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Verden shartnomasi 843-yilda tuzilgan",
+   "a": true
+  },
+  {
+   "q": "Gugo Kapet Karolinglar sulolasining oxirgi vakili edi",
+   "a": false
+  },
+  {
+   "q": "General shtatlarda uch toifa bitta palatada birga o'tirgan",
+   "a": false
+  },
+  {
+   "q": "General shtatlar qonun qabul qilish huquqiga ega bo'lmagan",
+   "a": true
+  },
+  {
+   "q": "Yuz yillik urush 1337-yilda boshlangan",
+   "a": true
+  },
+  {
+   "q": "Kresi jangida fransuzlar g'alaba qozongan",
+   "a": false
+  },
+  {
+   "q": "Ingliz kamonchilari 600 qadamgacha o'q ota olgan",
+   "a": true
+  },
+  {
+   "q": "Puatye jangida Fransiya qiroli asir tushgan",
+   "a": true
+  },
+  {
+   "q": "Jakeriya qo'zg'oloni g'alaba bilan tugagan",
+   "a": false
+  },
+  {
+   "q": "Janna d'Ark Orleanni 1429-yilda ozod qilgan",
+   "a": true
+  },
+  {
+   "q": "Janna d'Arkni qirol Karl VII qutqargan",
+   "a": false
+  },
+  {
+   "q": "Yuz yillik urush 1453-yilda tugagan",
+   "a": true
+  },
+  {
+   "q": "Lyudovik XI Karl Jasurni yengib, uning yerlarini oldi",
+   "a": true
+  },
+  {
+   "q": "Lyudovik XI davrida Fransiya mutlaq monarxiyaga aylandi",
+   "a": true
+  },
+  {
+   "q": "«Erkinlikning buyuk xartiyasi» 1215-yilda imzolangan",
+   "a": true
+  },
+  {
+   "q": "Parlament 1265-yilda Simon de Monfor tomonidan chaqirilgan",
+   "a": true
+  },
+  {
+   "q": "Uot Tayler qo'zg'oloni 1381-yilda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Oq va qizil gullar urushini Lankasterlar yutqazgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 843,
+   "event": "Verden shartnomasi tuzildi"
+  },
+  {
+   "year": 987,
+   "event": "Gugo Kapet hokimiyatga keldi"
+  },
+  {
+   "year": 1215,
+   "event": "«Erkinlikning buyuk xartiyasi» imzolandi"
+  },
+  {
+   "year": 1302,
+   "event": "Fransiyada General shtatlar chaqirildi"
+  },
+  {
+   "year": 1337,
+   "event": "Yuz yillik urush boshlandi"
+  },
+  {
+   "year": 1358,
+   "event": "Jakeriya qo'zg'oloni"
+  },
+  {
+   "year": 1381,
+   "event": "Uot Tayler qo'zg'oloni"
+  },
+  {
+   "year": 1429,
+   "event": "Orlean ozod qilindi"
+  },
+  {
+   "year": 1453,
+   "event": "Yuz yillik urush tugadi"
+  },
+  {
+   "year": 1485,
+   "event": "Bosvort jangi, Tyudorlar sulolasi boshlandi"
+  }
+ ]
+}

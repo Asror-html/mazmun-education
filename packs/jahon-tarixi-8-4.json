@@ -1,0 +1,320 @@
+{
+ "id": "jahon-tarixi-8-4",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Usmoniylar, Eron va Oltin O'rda",
+ "quizbattle": {
+  "categories": [
+   "Usmoniylar",
+   "Amir Temur va Boyazid",
+   "Eron",
+   "Oltin O'rda"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Usmoniylar-100": {
+    "q": "Usmoniylar davlatiga kim va qaysi yili asos solgan?",
+    "a": "Usmon I, 1299-yilda"
+   },
+   "Usmoniylar-200": {
+    "q": "Yanichar qo'shini qaysi sulton davrida va qaysi yili tuzilgan?",
+    "a": "Murod I, 1365-yilda"
+   },
+   "Usmoniylar-300": {
+    "q": "Konstantinopolni kim va qachon egallagan, shahar qanday nom olgan?",
+    "a": "Mehmed II, 1453-yil 29-may; Istanbul"
+   },
+   "Amir Temur va Boyazid-100": {
+    "q": "Anqara jangi qaysi yili bo'lgan?",
+    "a": "1402-yilning iyulida"
+   },
+   "Amir Temur va Boyazid-200": {
+    "q": "Anqara jangida Boyazidning taqdiri nima bo'lgan?",
+    "a": "Yengilib, asir olingan"
+   },
+   "Amir Temur va Boyazid-300": {
+    "q": "Usmoniylar poytaxti Murod I davrida qaysi shahar edi?",
+    "a": "Edirna (Adrianopol), 1362-yil"
+   },
+   "Eron-100": {
+    "q": "Hulokuiylar davlatiga kim asos solgan va qaysi yili?",
+    "a": "Huloku, 1256-yil"
+   },
+   "Eron-200": {
+    "q": "Elxon G'ozonxon qaysi dinni davlat dini deb e'lon qilgan?",
+    "a": "Islomni (1295-yil)"
+   },
+   "Eron-300": {
+    "q": "Sarbadorlar nima degani va qo'zg'olon qachon boshlangan?",
+    "a": "«Boshini dorga tikkanlar»; 1337-yil"
+   },
+   "Oltin O'rda-100": {
+    "q": "Oltin O'rda qaysi ulus hududida tashkil topgan?",
+    "a": "Jo'ji ulusida (Botuxon)"
+   },
+   "Oltin O'rda-200": {
+    "q": "Oltin O'rdaning ikki poytaxtini ayting.",
+    "a": "Saroy Botu va Saroy Berka"
+   },
+   "Oltin O'rda-300": {
+    "q": "Amir Temur To'xtamishxonni qaysi yili mag'lub etgan va davlat qachon tugagan?",
+    "a": "1395-yil; 1502-yilda Mengli Garay mag'lub etdi"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Usmon beyligining ilk hukmdori kim?",
+   "a": "Ertug'rul"
+  },
+  {
+   "q": "Usmon I qaysi shaharni qarorgoh qilgan (1291)?",
+   "a": "Melangiya"
+  },
+  {
+   "q": "O'rxon davrida poytaxt qaysi shahar bo'lgan?",
+   "a": "Bursa"
+  },
+  {
+   "q": "Yanicharlar kimlardan tashkil etilgan?",
+   "a": "8–16 yoshli xristian bolalaridan"
+  },
+  {
+   "q": "Otliq qo'shin suvoriysiga berilgan yer nima deb atalgan?",
+   "a": "Tumor"
+  },
+  {
+   "q": "Sulton Boyazid qaysi yillarda hukmronlik qilgan?",
+   "a": "1389–1402-yillarda"
+  },
+  {
+   "q": "Ayo Sofiya Usmoniylar davrida nimaga aylantirilgan?",
+   "a": "Sultonning asosiy masjidiga"
+  },
+  {
+   "q": "Salim I Misrni bosib olgach, nimaga erishgan?",
+   "a": "Xalifalik unvoniga"
+  },
+  {
+   "q": "Elxon unvonining ma'nosi nima?",
+   "a": "Ulus xoni"
+  },
+  {
+   "q": "G'ozonxon qaysi yillarda hukmronlik qilgan?",
+   "a": "1295–1304-yillarda"
+  },
+  {
+   "q": "G'ozonxonning vaziri, qomusiy olim kim?",
+   "a": "Rashiduddin"
+  },
+  {
+   "q": "Jaloyiriylar davlatiga kim asos solgan?",
+   "a": "Shayx Hasan Buzurg, 1340-yil"
+  },
+  {
+   "q": "Oq qo'yunlilar davlati kim davrida kuchaygan?",
+   "a": "Uzun Hasan (1453–1478)"
+  },
+  {
+   "q": "Qora qo'yunlilar davlati qaysi yili tugagan?",
+   "a": "1468-yilda"
+  },
+  {
+   "q": "Oltin O'rdada xonni saylaydigan yig'in qanday atalgan?",
+   "a": "Qurultoy"
+  },
+  {
+   "q": "Oltin O'rda qo'shini eng ko'p qachon bo'lgan?",
+   "a": "O'zbekxon davrida (300 mingdan ortiq)"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Usmon I",
+   "def": "1299-yilda Usmoniylar davlatiga asos solgan hukmdor"
+  },
+  {
+   "term": "O'rxon",
+   "def": "Vazir lavozimini ta'sis etgan, doimiy qo'shin tuzgan sulton"
+  },
+  {
+   "term": "Yanichar",
+   "def": "Usmoniylarning «yangi qo'shin» zarbdor bo'linmasi"
+  },
+  {
+   "term": "Murod I",
+   "def": "Edirnani poytaxt qilgan, Kosovoda g'alaba qozongan sulton"
+  },
+  {
+   "term": "Boyazid",
+   "def": "1402-yilda Anqarada Amir Temurdan yengilgan sulton"
+  },
+  {
+   "term": "Mehmed II",
+   "def": "1453-yilda Konstantinopolni egallagan sulton"
+  },
+  {
+   "term": "Istanbul",
+   "def": "Konstantinopolga Usmoniylar bergan nom"
+  },
+  {
+   "term": "Tumor",
+   "def": "Otliq jangchiga berilgan daromadli yer-mulk"
+  },
+  {
+   "term": "Huloku",
+   "def": "1256-yilda Hulokuiylar davlatiga asos solgan mo'g'ul"
+  },
+  {
+   "term": "Elxon",
+   "def": "Hulokuiylar hukmdorining unvoni"
+  },
+  {
+   "term": "G'ozonxon",
+   "def": "Islomni davlat dini qilgan va islohotlar o'tkazgan elxon"
+  },
+  {
+   "term": "Sarbadorlar",
+   "def": "«Boshini dorga tikkanlar» — 1337-yilgi qo'zg'olonchilar"
+  },
+  {
+   "term": "Jaloyiriylar",
+   "def": "Bag'dodni poytaxt qilgan turkiy sulola"
+  },
+  {
+   "term": "Muzaffariylar",
+   "def": "Sheroz poytaxt bo'lgan davlat, Amir Temur tugatgan"
+  },
+  {
+   "term": "Uzun Hasan",
+   "def": "Oq qo'yunlilar davlati kuchaygan hukmdor"
+  },
+  {
+   "term": "Botuxon",
+   "def": "Oltin O'rda asoschisi"
+  },
+  {
+   "term": "Beklarbegi",
+   "def": "Oltin O'rdada ijro hokimiyati va qo'shin boshlig'i"
+  },
+  {
+   "term": "To'xtamishxon",
+   "def": "Amir Temur yordamida xon bo'lgan, 1395-yilda mag'lub etilgan"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Usmoniylar davlati 1299-yilda tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Yanichar qo'shini Mehmed II davrida tuzilgan",
+   "a": false
+  },
+  {
+   "q": "Konstantinopol 1453-yil 29-mayda egallangan",
+   "a": true
+  },
+  {
+   "q": "Anqara jangida Amir Temur mag'lub bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Murod I davridan boshlab hukmdorlar sulton deb atalgan",
+   "a": true
+  },
+  {
+   "q": "Hulokuiylar davlatiga Chingizxonning o'zi asos solgan",
+   "a": false
+  },
+  {
+   "q": "G'ozonxon islomni davlat dini deb e'lon qilgan",
+   "a": true
+  },
+  {
+   "q": "Sarbadorlar davlatini Amir Temur tugatgan",
+   "a": true
+  },
+  {
+   "q": "Jaloyiriylar poytaxti Sheroz bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Uzun Hasan Qora qo'yunlilarni mag'lub etgan",
+   "a": true
+  },
+  {
+   "q": "Oltin O'rda Jo'ji ulusi hududida tashkil topgan",
+   "a": true
+  },
+  {
+   "q": "Oltin O'rda xoni faqat Jo'ji avlodlaridan bo'lishi kerak edi",
+   "a": true
+  },
+  {
+   "q": "Saroy Berka Volga daryosi bo'yidagi shahar bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Rus knyazlari Oltin O'rdadan yorliq olmagan",
+   "a": false
+  },
+  {
+   "q": "To'xtamishxon Amir Temur yordamida xon bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Oltin O'rda 1480-yilda butunlay tugagan",
+   "a": false
+  },
+  {
+   "q": "Qrim xoni Mengli Garay 1502-yilda Oltin O'rdani tugatgan",
+   "a": true
+  },
+  {
+   "q": "Suyurg'ol yerlari meros bo'lib o'tmagan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1256,
+   "event": "Huloku Hulokuiylar davlatiga asos soldi"
+  },
+  {
+   "year": 1299,
+   "event": "Usmoniylar davlati tashkil topdi"
+  },
+  {
+   "year": 1337,
+   "event": "Sarbadorlar qo'zg'oloni boshlandi"
+  },
+  {
+   "year": 1365,
+   "event": "Yanichar qo'shini tuzildi"
+  },
+  {
+   "year": 1395,
+   "event": "Amir Temur To'xtamishxonni mag'lub etdi"
+  },
+  {
+   "year": 1402,
+   "event": "Anqara jangi: Boyazid yengildi"
+  },
+  {
+   "year": 1453,
+   "event": "Konstantinopol qulab, Vizantiya tugadi"
+  },
+  {
+   "year": 1468,
+   "event": "Qora qo'yunlilar davlati tugatildi"
+  },
+  {
+   "year": 1502,
+   "event": "Oltin O'rda butunlay parchalandi"
+  }
+ ]
+}

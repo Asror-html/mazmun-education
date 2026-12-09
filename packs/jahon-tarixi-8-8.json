@@ -1,0 +1,304 @@
+{
+ "id": "jahon-tarixi-8-8",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Ilm-fan, san'at va Uyg'onish davri",
+ "quizbattle": {
+  "categories": [
+   "Ilm-fan va maorif",
+   "Me'morchilik va san'at",
+   "Uyg'onish davri",
+   "Osiyo, Afrika, Amerika madaniyati"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Ilm-fan va maorif-100": {
+    "q": "Gutenberg kitob bosish dastgohini qaysi yili ixtiro qilgan?",
+    "a": "1445-yilda"
+   },
+   "Ilm-fan va maorif-200": {
+    "q": "«Yetti erkin san'at»ning ikki bosqichi qanday nomlanadi?",
+    "a": "Trivium (grammatika, ritorika, dialektika) va kvadrivium (arifmetika, geometriya, astronomiya, musiqa)"
+   },
+   "Ilm-fan va maorif-300": {
+    "q": "Yevropada kimyo bo'yicha birinchi asarlarni kimlar yozgan va alkimyogarlar nimani izlagan?",
+    "a": "Rojer Bekon va Buyuk Albert; metallni oltinga aylantiruvchi modda"
+   },
+   "Me'morchilik va san'at-100": {
+    "q": "X–XIII asrlarda cherkovlar qaysi uslubda qurilgan?",
+    "a": "Roman uslubida"
+   },
+   "Me'morchilik va san'at-200": {
+    "q": "Gotika uslubi qaysi asrda paydo bo'lgan va uning o'ziga xos belgisi nima?",
+    "a": "XII asr; uchli yoylar, vitrajli oynalar, baland minoralar"
+   },
+   "Me'morchilik va san'at-300": {
+    "q": "Fransiyadagi Kusi qal'asi markaziy minorasining balandligi va devor qalinligi qancha?",
+    "a": "64 m balandlik; 7 m devor qalinligi"
+   },
+   "Uyg'onish davri-100": {
+    "q": "Renessans so'zi nima degani?",
+    "a": "Uyg'onish, qayta tiklanish"
+   },
+   "Uyg'onish davri-200": {
+    "q": "Ilk Uyg'onish bosqichi qaysi yillarni qamrab olgan va uning me'mori kim?",
+    "a": "1420–1500-yillar; Filippo Brunelleski"
+   },
+   "Uyg'onish davri-300": {
+    "q": "Verrokkio ustaxonasida qaysi mashhur rassomlar o'rgangan?",
+    "a": "Bottichelli, Perujino va Leonardo da Vinchi"
+   },
+   "Osiyo, Afrika, Amerika madaniyati-100": {
+    "q": "«Marog'a inqilobi»ga kim boshchilik qilgan?",
+    "a": "Nosiriddin at-Tusiy maktabi (Yerning aylanishi)"
+   },
+   "Osiyo, Afrika, Amerika madaniyati-200": {
+    "q": "Koreyada Sejong davrida yaratilgan alifbo nechta harfdan iborat?",
+    "a": "28 harf (koreys fonetik alifbosi)"
+   },
+   "Osiyo, Afrika, Amerika madaniyati-300": {
+    "q": "Inklar yozuv o'rnida nimadan foydalangan?",
+    "a": "Kipu — tugunli xatlar"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "O'rta asrlarda eng muhim fan qaysi edi?",
+   "a": "Ilohiyot (teologiya)"
+  },
+  {
+   "q": "Cherkov Yer shaklini qanday tasavvur qilgan?",
+   "a": "Okean bilan o'ralgan g'ildirak shaklida"
+  },
+  {
+   "q": "Marko Polo yevropaliklarga qaysi yangiliklarni yetkazgan?",
+   "a": "Qog'oz pullar, ko'mir"
+  },
+  {
+   "q": "Universitetda o'qitish qaysi tilda bo'lgan?",
+   "a": "Lotin tilida"
+  },
+  {
+   "q": "Foma Akvinskiy nima bilan shug'ullangan?",
+   "a": "Arastu falsafasi va xristianlikni birlashtirib, ilohiyotni mustahkamlagan"
+  },
+  {
+   "q": "Luka Pacholi qanday asar yozgan?",
+   "a": "«Ilohiy nisbat to'g'risida»"
+  },
+  {
+   "q": "«Nibelunglar qo'shig'i» qaysi davlat eposi?",
+   "a": "Germaniya (XII asr)"
+  },
+  {
+   "q": "Fransiyada shahar adabiyoti janri qanday atalgan?",
+   "a": "Fablio"
+  },
+  {
+   "q": "Roman uslubidagi cherkovlar nega qorong'i bo'lgan?",
+   "a": "Qalin devorlar, derazalar kam"
+  },
+  {
+   "q": "Vitraj nima?",
+   "a": "Rangli shishadan ishlangan katta deraza"
+  },
+  {
+   "q": "Barbakan va mashikuli nima uchun ishlatilgan?",
+   "a": "Qal'a darvozasini himoya qilish va dushmanga o'q-tosh otish uchun"
+  },
+  {
+   "q": "Germaniyada sayyor aktyor nima deb atalgan?",
+   "a": "Shpilman"
+  },
+  {
+   "q": "Dante Aligyeri asarlarini qaysi tilda yozgan?",
+   "a": "Italyan tilida"
+  },
+  {
+   "q": "Ilk Uyg'onishning birinchi rassomi kim?",
+   "a": "Mazachcho"
+  },
+  {
+   "q": "Ulug'bek Samarqandda nima tashkil qilgan?",
+   "a": "Akademiya (rasadxona, madrasa, kutubxona)"
+  },
+  {
+   "q": "Tombuktudagi mashhur madrasa qanday nomlangan?",
+   "a": "Sankore madrasasi"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Marko Polo",
+   "def": "Xitoyga sayohat qilgan, «Marko Polo kitobi» muallifi"
+  },
+  {
+   "term": "Trivium",
+   "def": "Yetti erkin san'atning birinchi bosqichi: grammatika, ritorika, dialektika"
+  },
+  {
+   "term": "Kvadrivium",
+   "def": "Ikkinchi bosqich: arifmetika, geometriya, astronomiya, musiqa"
+  },
+  {
+   "term": "Sorbonna",
+   "def": "Yevropadagi eng katta universitet (ilohiyotchilar tayyorlagan)"
+  },
+  {
+   "term": "Alkimyo",
+   "def": "Metallni oltinga aylantirishga urinish, kimyoning asosi"
+  },
+  {
+   "term": "Gutenberg",
+   "def": "1445-yilda bosma dastgoh ixtiro qilgan nemis"
+  },
+  {
+   "term": "Roman uslubi",
+   "def": "Qalin devorli, arkali gumbazli qal'a ko'rinishidagi cherkovlar"
+  },
+  {
+   "term": "Gotika",
+   "def": "Uchli yoylar, vitraj va baland minoralar uslubi"
+  },
+  {
+   "term": "Vitraj",
+   "def": "Rangli shishali ulkan sobor derazasi"
+  },
+  {
+   "term": "Jonglyor",
+   "def": "Fransiyada sayyor tomoshabin-aktyor"
+  },
+  {
+   "term": "Renessans",
+   "def": "Uyg'onish davri madaniyati, Italiyada boshlangan"
+  },
+  {
+   "term": "Insonparvarlik",
+   "def": "Gumanizm — inson shaxsini birinchi o'ringa qo'yadigan g'oya"
+  },
+  {
+   "term": "Dante Aligyeri",
+   "def": "Asarlarini italyan tilida yozgan shoir"
+  },
+  {
+   "term": "Brunelleski",
+   "def": "Uyg'onish me'morchiligi asoschisi, Santa Mariya gumbazi muallifi"
+  },
+  {
+   "term": "Mazachcho",
+   "def": "Ilk Uyg'onishning birinchi rassomi"
+  },
+  {
+   "term": "Van Eyk",
+   "def": "Shimoliy Yevropa Uyg'onishining yirik rassomi"
+  },
+  {
+   "term": "Marog'a inqilobi",
+   "def": "At-Tusiy maktabining Yer aylanishini isbotlashi"
+  },
+  {
+   "term": "Kipu",
+   "def": "Inklarning tugunli yozuvi"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "O'rta asrlarda cherkov Yerni olam markazi deb hisoblagan",
+   "a": true
+  },
+  {
+   "q": "Marko Polo Xubilayxon xizmatida bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Universitetlarda o'qitish milliy tillarda olib borilgan",
+   "a": false
+  },
+  {
+   "q": "Trivium tarkibiga musiqa kirgan",
+   "a": false
+  },
+  {
+   "q": "Alkimyo zamonaviy kimyoning asosiga aylangan",
+   "a": true
+  },
+  {
+   "q": "Gutenberg bosma dastgohini 1445-yilda ixtiro qilgan",
+   "a": true
+  },
+  {
+   "q": "Roman uslubidagi cherkovlar yorug' va yengil bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Gotika uslubi XII asrda paydo bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Vitrajlar gotika soborlarini yoritgan",
+   "a": true
+  },
+  {
+   "q": "Renessans Italiyada boshlangan",
+   "a": true
+  },
+  {
+   "q": "Renessans davri e'tiborini diniy omillarga qaratgan",
+   "a": false
+  },
+  {
+   "q": "Dante asarlarini lotin tilida yozgan",
+   "a": false
+  },
+  {
+   "q": "Brunelleski Santa Mariya sobori gumbazini yaratgan",
+   "a": true
+  },
+  {
+   "q": "Yan van Eyk Shimoliy Yevropa Uyg'onishi vakili edi",
+   "a": true
+  },
+  {
+   "q": "Marog'a astronomlari Yer aylanishini Kopernikdan 300 yil oldin isbotlagan",
+   "a": true
+  },
+  {
+   "q": "Sejong davrida koreys alifbosi yaratilgan",
+   "a": true
+  },
+  {
+   "q": "Afrikada Sankore madrasasi Tombuktuda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Inklarning rasmiy yozuvi bo'lgan",
+   "a": false
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1397,
+   "event": "Yaponiyada Oltin pavilyon qurildi"
+  },
+  {
+   "year": 1420,
+   "event": "Ilk Uyg'onish bosqichi boshlandi"
+  },
+  {
+   "year": 1445,
+   "event": "Gutenberg bosma dastgohini ixtiro qildi"
+  },
+  {
+   "year": 1500,
+   "event": "Rivojlangan Uyg'onish bosqichi boshlandi"
+  },
+  {
+   "year": 1530,
+   "event": "So'nggi Uyg'onish bosqichi boshlandi"
+  }
+ ]
+}

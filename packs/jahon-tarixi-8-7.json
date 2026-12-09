@@ -1,0 +1,308 @@
+{
+ "id": "jahon-tarixi-8-7",
+ "subject": "tarix",
+ "title": "8-sinf · Jahon tarixi: Kundalik hayot va iqtisodiyot",
+ "quizbattle": {
+  "categories": [
+   "Kundalik hayot",
+   "Qora o'lat",
+   "Gildiya va savdo",
+   "Osiyo, Afrika, Amerika iqtisodiyoti"
+  ],
+  "points": [
+   100,
+   200,
+   300
+  ],
+  "cells": {
+   "Kundalik hayot-100": {
+    "q": "Zodagonlarning barcha mulklari va qasrlari jamlangan hudud nima deb atalgan?",
+    "a": "Manor"
+   },
+   "Kundalik hayot-200": {
+    "q": "Ritsarlarning musobaqalari nima deb atalgan va ritsarlik qoidalari qanday nomlangan?",
+    "a": "Turnirlar; ritsarlik kodeksi"
+   },
+   "Kundalik hayot-300": {
+    "q": "Karantin so'zi nima degani va u qachon, qayerda joriy qilingan?",
+    "a": "«Qirq kun»; XIV asrda Italiya port shaharlarida"
+   },
+   "Qora o'lat-100": {
+    "q": "Qora o'lat Yevropaga qaysi yili va qayerdan keltirilgan?",
+    "a": "1347-yil, Kaffa shahridan Sitsiliyaga"
+   },
+   "Qora o'lat-200": {
+    "q": "1347–1351-yillarda Yevropa aholisining qancha qismi vabodan qirilgan?",
+    "a": "Uchdan bir qismi (75 mln aholidan)"
+   },
+   "Qora o'lat-300": {
+    "q": "Vabo ish haqi va dehqonlar ahvoliga qanday ta'sir qilgan?",
+    "a": "Ishchi kuchi kamayib ish haqi oshgan, erkin dehqonlar ko'paygan, feodalizm zaiflashgan"
+   },
+   "Gildiya va savdo-100": {
+    "q": "Gildiya nima?",
+    "a": "Hunarmandlar yoki savdogarlar uyushmasi"
+   },
+   "Gildiya va savdo-200": {
+    "q": "Eng yirik o'rta asr yarmarkasi qaysi grafligida bo'lgan?",
+    "a": "Shampan yarmarkasi"
+   },
+   "Gildiya va savdo-300": {
+    "q": "Birja so'zi qayerdan kelib chiqqan va ilk birja qayerda bo'lgan?",
+    "a": "«Burse» (uchta hamyon gerbi); Bryugge, 1406-yil"
+   },
+   "Osiyo, Afrika, Amerika iqtisodiyoti-100": {
+    "q": "G'arbiy Afrikada «so'zsiz» ayirboshlashda nima almashilgan?",
+    "a": "Tuz va oltin"
+   },
+   "Osiyo, Afrika, Amerika iqtisodiyoti-200": {
+    "q": "Atsteklar «suzuvchi dalalar»ni qanday nomlagan?",
+    "a": "Chinampa"
+   },
+   "Osiyo, Afrika, Amerika iqtisodiyoti-300": {
+    "q": "Inklarda soliq o'rnini bosgan mehnat majburiyati tizimi qanday nomlangan?",
+    "a": "Mita"
+   }
+  }
+ },
+ "wheel": [
+  {
+   "q": "Zodagon urushga ketganda manorni kim boshqargan?",
+   "a": "Xotini yoki qizi"
+  },
+  {
+   "q": "Qal'aning birinchi qavatida nima bo'lgan?",
+   "a": "Oshxona va katta zal"
+  },
+  {
+   "q": "Frumentiy nima?",
+   "a": "Qaynatilgan bug'doydan tayyorlangan bazm taomi"
+  },
+  {
+   "q": "Dehqonlar nima qilib qishga go'sht saqlagan?",
+   "a": "Tuzlab qo'yishgan"
+  },
+  {
+   "q": "Birinchi Salerno tibbiyot maktabi qaysi asrda paydo bo'lgan?",
+   "a": "IX asrda"
+  },
+  {
+   "q": "Yevropa tibbiyotida qaysi Sharq allomalari asarlari ishlatilgan?",
+   "a": "Ibn Sino va ar-Roziy"
+  },
+  {
+   "q": "Lord kim edi?",
+   "a": "Yirik mulkdor, zodagon (gersog, graf)"
+  },
+  {
+   "q": "Yirik shaharlarda (Parij, Milan...) aholi qancha edi?",
+   "a": "80–100 ming dan ortiq"
+  },
+  {
+   "q": "Aholi tiklanishi uchun qancha yil kerak bo'lgan?",
+   "a": "Taxminan 250 yil"
+  },
+  {
+   "q": "XI asrdan hunarmandlar nimani tashkil qila boshlagan?",
+   "a": "Gildiyalarni"
+  },
+  {
+   "q": "Gildiyalar nima uchun inqirozga uchragan?",
+   "a": "Qat'iy nizomlar ishlab chiqarishni oshirishga to'sqinlik qilgan"
+  },
+  {
+   "q": "XVI asr boshlarida boylar nima tashkil qila boshlagan?",
+   "a": "Dastlabki fabrikalar"
+  },
+  {
+   "q": "Zamonaviy ko'rinishdagi dastlabki bank qaysi yili tashkil etilgan?",
+   "a": "1407-yilda Italiyada"
+  },
+  {
+   "q": "Mansa Muso hajga ketayotib nimani hadya qilgan?",
+   "a": "300 pud oltin (1324)"
+  },
+  {
+   "q": "Gana poytaxti qaysi shahar?",
+   "a": "Kumbi Sale"
+  },
+  {
+   "q": "Inklarda bozorlar bo'lganmi?",
+   "a": "Yo'q, mahsulotni hukumat taqsimlagan"
+  }
+ ],
+ "memory": [
+  {
+   "term": "Manor",
+   "def": "Zodagonning barcha mulklari jamlangan hudud"
+  },
+  {
+   "term": "Lord",
+   "def": "O'rta asr G'arbiy Yevropasida yirik mulkdor, zodagon"
+  },
+  {
+   "term": "Turnir",
+   "def": "Tinchlik davrida ritsarlar musobaqasi"
+  },
+  {
+   "term": "Ritsarlik kodeksi",
+   "def": "Ritsar halol, jasur bo'lishi shartligi qoidalari"
+  },
+  {
+   "term": "Frumentiy",
+   "def": "Qaynatilgan bug'doydan tayyorlangan bazm taomi"
+  },
+  {
+   "term": "Salerno",
+   "def": "Italiyadagi birinchi tibbiyot maktabi (IX asr)"
+  },
+  {
+   "term": "Karantin",
+   "def": "40 kunlik ushlab turish choralari"
+  },
+  {
+   "term": "Qora o'lat",
+   "def": "1347–1351-yillarda Yevropaning uchdan bir qismini qirgan vabo"
+  },
+  {
+   "term": "Gildiya",
+   "def": "Hunarmand yoki savdogarlar uyushmasi"
+  },
+  {
+   "term": "Shogird",
+   "def": "Maosh olmay, xo'jayinda o'qiydigan yosh hunarmand"
+  },
+  {
+   "term": "Xalfa",
+   "def": "Shogirdlikdan keyingi, usta bo'lishga intiluvchi hunarmand"
+  },
+  {
+   "term": "Yarmarka",
+   "def": "Yiliga bir necha marta o'tkaziladigan yirik savdo tadbiri"
+  },
+  {
+   "term": "Sarrof",
+   "def": "Pul almashtiruvchi va qarz beruvchi, dastlabki bankir"
+  },
+  {
+   "term": "Birja",
+   "def": "Burse oilasi gerbidan kelib chiqqan savdogarlar yig'ini"
+  },
+  {
+   "term": "Veksel",
+   "def": "Pulni o'tkazish uchun qarz hujjati"
+  },
+  {
+   "term": "Chinampa",
+   "def": "Atsteklarning «suzuvchi dalalari»"
+  },
+  {
+   "term": "Mita",
+   "def": "Inklarda soliq o'rnini bosgan mehnat majburiyati"
+  },
+  {
+   "term": "So'zsiz ayirboshlash",
+   "def": "Tuz va oltinni bevosita gaplashmay almashish usuli"
+  }
+ ],
+ "tfrush": [
+  {
+   "q": "Dehqonlarning uylari zodagonlar qasrlaridan sodda bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Qirollik sulolasi bo'lmaganlarga binafsha ipak kiyish ruxsat etilgan",
+   "a": false
+  },
+  {
+   "q": "Ritsarlar tinchlik davrida turnirlarda qatnashgan",
+   "a": true
+  },
+  {
+   "q": "Salerno tibbiyot maktabi IX asrda paydo bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Karantin birinchi marta XIV asrda Italiyada joriy qilingan",
+   "a": true
+  },
+  {
+   "q": "Qora o'lat Yevropaga 1347-yilda Kaffadan keltirilgan",
+   "a": true
+  },
+  {
+   "q": "Vabo Yevropa aholisining yarmini qirgan",
+   "a": false
+  },
+  {
+   "q": "Vabodan keyin ishchi kuchi ko'payib ish haqi tushib ketgan",
+   "a": false
+  },
+  {
+   "q": "Gildiyalar XI asrdan tashkil topa boshlagan",
+   "a": true
+  },
+  {
+   "q": "Gildiyalar ishlab chiqarish miqdori va narxni belgilagan",
+   "a": true
+  },
+  {
+   "q": "Shampan yarmarkasi eng yirik yarmarka bo'lgan",
+   "a": true
+  },
+  {
+   "q": "Birinchi birja Bryuggeda 1406-yilda tashkil etilgan",
+   "a": true
+  },
+  {
+   "q": "Sarroflar dastlabki bankirlarga aylangan",
+   "a": true
+  },
+  {
+   "q": "Mali iqtisodiy qudratini Mansa Muso davrida yo'qotgan",
+   "a": false
+  },
+  {
+   "q": "Mansa Muso 1324-yilda haj safarida oltin hadya qilgan",
+   "a": true
+  },
+  {
+   "q": "Tenochtitlan orolda joylashgan edi",
+   "a": true
+  },
+  {
+   "q": "Inklarda katta bozorlar mavjud bo'lgan",
+   "a": false
+  },
+  {
+   "q": "Inklarda aholi soliq o'rniga mehnat majburiyatini o'tagan",
+   "a": true
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1213,
+   "event": "Salerno maktabi universitet maqomini oldi"
+  },
+  {
+   "year": 1324,
+   "event": "Mansa Muso hajga ketdi, 300 pud oltin tarqatdi"
+  },
+  {
+   "year": 1347,
+   "event": "Qora o'lat Yevropaga keltirildi"
+  },
+  {
+   "year": 1351,
+   "event": "Vabo to'lqini tugadi, aholining 1/3 qismi qirildi"
+  },
+  {
+   "year": 1406,
+   "event": "Bryuggeda birinchi birja tashkil etildi"
+  },
+  {
+   "year": 1407,
+   "event": "Italiyada zamonaviy ko'rinishdagi dastlabki bank ochildi"
+  }
+ ]
+}
