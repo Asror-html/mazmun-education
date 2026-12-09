@@ -151,6 +151,7 @@
   .feedback.ok{color:#7ff0e0;} .feedback.bad{color:#ffb4bd;}
   .sec-h{font-size:20px;font-weight:800;margin-bottom:14px;}
   .hero{display:flex;align-items:center;gap:22px;padding:28px 32px;border-radius:36px;color:#fff;text-align:left;font:inherit;cursor:pointer;border:1px solid rgba(255,255,255,.5);background:linear-gradient(120deg,var(--hc,#fd7d00),color-mix(in srgb,var(--hc,#fd7d00) 55%,#7a2ee6));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),0 24px 44px -20px var(--hc,#fd7d00);transition:transform .25s cubic-bezier(.3,1.4,.5,1);-webkit-tap-highlight-color:transparent;}
+  .hero-wrap{position:relative}.hero-x{position:absolute;top:10px;right:14px;z-index:2;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.3);color:#fff;font-size:20px;line-height:1;cursor:pointer}
   .hero:active{transform:scale(.99);}
   .hero small{display:block;font-size:13px;font-weight:700;opacity:.9;text-transform:uppercase;letter-spacing:.06em;}
   .hero h2{font-size:30px;font-weight:800;margin:4px 0 2px;}
@@ -1279,7 +1280,7 @@ function goBookGames(){ state.view = state.book ? 'games' : 'home'; state.game=n
 function pushRecent(subject, game){
   try{
     const r = JSON.parse(localStorage.getItem('otp_recent') || '[]').filter(x => !(x.subject===subject && x.game===game));
-    r.unshift({subject, game}); localStorage.setItem('otp_recent', JSON.stringify(r.slice(0,4)));
+    r.unshift({subject, game}); localStorage.removeItem('hero_off'); localStorage.setItem('otp_recent', JSON.stringify(r.slice(0,4)));
   }catch(e){}
 }
 function getRecent(){ try{ return JSON.parse(localStorage.getItem('otp_recent') || '[]').filter(x=>CONTENT.subjects.some(s=>s.id===x.subject) && CONTENT.games.some(g=>g.id===x.game)); }catch(e){ return []; } }
@@ -1638,7 +1639,7 @@ function renderHome(){
   const hero = recent[0], more = recent.slice(1);
   app.innerHTML = shell(`
     <div><h1 style="font-size:36px;font-weight:800">${t('home_title')}</h1><p class="sub" style="margin-top:8px">${t('home_sub')}</p></div>
-    ${hero ? `<button type="button" class="hero" style="--hc:${(CONTENT.subjects.find(x=>x.id===hero.subject)||{}).color||'#fd7d00'}" onclick="playRecent(0)">${gem(hero.game,72)}<span><small>${t('cont_lbl')}</small><h2>${t('g_'+hero.game)}</h2><p>${esc(subjTitle(hero.subject))}</p></span><span class="hero-go">${t('cont_btn')} →</span></button>` : ''}
+    ${hero && !localStorage.getItem("hero_off") ? `<div class="hero-wrap"><button type="button" class="hero-x" aria-label="×" onclick="localStorage.setItem('hero_off','1');this.parentNode.remove()">×</button><button type="button" class="hero" style="--hc:${(CONTENT.subjects.find(x=>x.id===hero.subject)||{}).color||'#fd7d00'}" onclick="playRecent(0)">${gem(hero.game,72)}<span><small>${t('cont_lbl')}</small><h2>${t('g_'+hero.game)}</h2><p>${esc(subjTitle(hero.subject))}</p></span><span class="hero-go">${t('cont_btn')} →</span></button></div>` : ''}
     ${more.length ? `<section><h2 class="sec-h">${t('recent_title')}</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
       ${more.map((r,j)=>{const i=j+1; return `<button type="button" class="card" onclick="playRecent(${i})">${gem(r.game,56)}<span><h3 style="font-size:18px">${t('g_'+r.game)}</h3><p>${esc(subjTitle(r.subject))}</p></span></button>`;}).join('')}
     </div></section>` : ''}
