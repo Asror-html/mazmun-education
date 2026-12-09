@@ -597,6 +597,13 @@
   .form-row select option{background:#0b2466;color:#fff;padding:10px 14px;}
   html[data-theme="light"] .form-row select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%230a1f5c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E");}
   html[data-theme="light"] .form-row select option{background:#fff7ef;color:#0a1f5c;}
+  /* ---------- Inner pages: book cards, empty states ---------- */
+  .card.book{position:relative;overflow:hidden;padding-top:30px;gap:14px;}
+  .card.book::before{content:'';position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,var(--sc,#fd7d00),color-mix(in srgb,var(--sc,#fd7d00) 50%,#7a2ee6));}
+  .card.book h3{font-size:19px;line-height:1.25;}
+  .card.book .btn{width:100%;}
+  .card.book .chip{margin:0;}
+  .empty{border:1.5px dashed var(--glass-line);border-radius:28px;background:var(--glass-soft);}
 </style>
 </head>
 <body>
@@ -1661,7 +1668,7 @@ async function renderAllBooks(){
     const items = ALLBOOKS.map((b,i)=>({b,i})).filter(x=>x.b.subject===s.id);
     if(!items.length) return '';
     return `<section style="margin-bottom:28px"><h2 class="sec-h" style="display:flex;align-items:center;gap:12px">${gem(s.id,36)}${esc(subjTitle(s.id))} <span class="sec-n">${t('books_n', items.length)}</span></h2>
-      <div class="grid">${items.map(x=>`<div class="card book"><h3>${esc(x.b.title)}</h3>${packIdOf(x.b) ? `<span class="chip ok" style="align-self:flex-start">${t('pack_badge')}</span>` : ''}${x.b.pdf_path ? `<span class="chip ok" style="align-self:flex-start">${t('pdf_badge')}</span>` : ''}<button type="button" class="btn" onclick="openAnyBook(${x.i})">${t('open_games')}</button><button type="button" class="btn ghost sm" onclick="pickPdf(${x.i},true)">${x.b.pdf_path ? t('pdf_replace') : t('pdf_upload')}</button></div>`).join('')}</div></section>`;
+      <div class="grid">${items.map(x=>`<div class="card book" style="--sc:${s.color}"><h3>${esc(x.b.title)}</h3>${packIdOf(x.b) ? `<span class="chip ok" style="align-self:flex-start">${t('pack_badge')}</span>` : ''}${x.b.pdf_path ? `<span class="chip ok" style="align-self:flex-start">${t('pdf_badge')}</span>` : ''}<button type="button" class="btn" onclick="openAnyBook(${x.i})">${t('open_games')}</button><button type="button" class="btn ghost sm" onclick="pickPdf(${x.i},true)">${x.b.pdf_path ? t('pdf_replace') : t('pdf_upload')}</button></div>`).join('')}</div></section>`;
   }).join('');
 }
 
@@ -1690,8 +1697,9 @@ async function loadBooks(subjectId){
     grid.innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${t('no_books')}</h3><p>${t('no_books_sub')}</p></div>`;
     return;
   }
+  const sc = (CONTENT.subjects.find(x=>x.id===subjectId)||{}).color || '#fd7d00';
   grid.innerHTML = BOOKS.map((b,i)=>`
-    <div class="card book">
+    <div class="card book" style="--sc:${sc}">
       <h3>${esc(b.title)}</h3>
       ${packIdOf(b) ? `<span class="chip ok" style="align-self:flex-start">${t('pack_badge')}</span>` : ''}
       ${b.pdf_path ? `<span class="chip ok" style="align-self:flex-start">${t('pdf_badge')}</span>` : ''}
