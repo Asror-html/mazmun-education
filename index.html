@@ -267,6 +267,18 @@
   .tug-zone.right{right:0;background:#fd7d00;}
   .tug-pips{display:flex;justify-content:center;gap:6px;margin:-8px 0 16px;font-size:13px;font-weight:700;opacity:.8;}
 
+  /* ---------- BINGO (Dars bingosi) ---------- */
+  .bg-wrap{max-width:620px;margin:0 auto;text-align:center;}
+  .bg-clue{font-size:20px;font-weight:700;line-height:1.35;margin:10px 0 18px;padding:14px 20px;border-radius:18px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.18);}
+  html[data-theme="light"] .bg-clue{background:rgba(255,255,255,.72);border-color:rgba(1,49,131,.15);}
+  .bg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;}
+  .bg-cell{min-height:86px;padding:10px 12px;border-radius:18px;border:1px solid rgba(255,255,255,.22);background:var(--glass-soft);color:var(--text);font-size:16px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;transition:transform .12s,background .2s,border-color .2s;}
+  .bg-cell:hover:not(.hit){transform:translateY(-2px);border-color:#fd7d00;}
+  .bg-cell.hit{background:rgba(16,185,129,.28);border-color:#10b981;color:#fff;cursor:default;}
+  html[data-theme="light"] .bg-cell{background:rgba(255,255,255,.78);border-color:rgba(1,49,131,.18);}
+  html[data-theme="light"] .bg-cell.hit{background:rgba(16,185,129,.22);border-color:#059669;color:#065f46;}
+  .bg-cell.bad{background:rgba(239,68,68,.28);border-color:#ef4444;}
+
   /* ---------- KNOWLEDGE TOWER (Bilim minorasi) ---------- */
   .tw-wrap{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap;max-width:780px;margin:0 auto;}
   .tw-stack{width:170px;min-height:240px;display:flex;flex-direction:column-reverse;gap:6px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
@@ -683,6 +695,7 @@ const I18N = {
     g_clues:"4 imkoniyat", g_clues_d:"Kamroq yordam ochib, atamani toping", cl_len:"{0} ta harf", cl_open:"Yordamni ochish", cl_check:"Tekshirish", cl_found:"Topildi (+{0})", cl_ph:"Atamani yozing...",
     g_crossword:"Mini-krossvord", g_crossword_d:"Mavzu atamalaridan krossvord yeching", cw_across:"Gorizontal", cw_down:"Vertikal", cw_check:"Tekshirish", cw_hint:"Harf ochish", cw_done:"Krossvord yechildi! 🏆",
     g_tug:"Arqon tortish", g_tug_d:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi!", tug_t1:"Ko'k jamoa", tug_t2:"To'q sariq jamoa", tug_turn:"Navbat: {0}", tug_win:"{0} arqonni tortib yutdi! 🏆", tug_pos:"Pozitsiya: {0}",
+    g_bingo:"Dars bingosi", g_bingo_d:"Ta'rifga mos atamani 3×3 jadvaldan topib, bir qator yig'ing!", bg_win:"BINGO! G'alaba qozondingiz! 🏆", bg_left:"Qoldi: {0}",
     editor_reuses:"Bu o'yin mavjud savollardan avtomatik foydalanadi.",
     qb_cleared:"Barcha savollar tugadi!", qb_cleared_sub:"Doska tozalandi — zo'r o'ynadingiz!", mem_done:"Barcha juftliklar topildi!", restart_hint:"Yana bir bor urinib ko'ring",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
@@ -736,6 +749,7 @@ const I18N = {
     g_clues:"4 подсказки", g_clues_d:"Угадайте термин, открыв минимум подсказок", cl_len:"Букв: {0}", cl_open:"Открыть подсказку", cl_check:"Проверить", cl_found:"Угадано (+{0})", cl_ph:"Введите термин...",
     g_crossword:"Мини-кроссворд", g_crossword_d:"Решите кроссворд по терминам темы", cw_across:"По горизонтали", cw_down:"По вертикали", cw_check:"Проверить", cw_hint:"Открыть букву", cw_done:"Кроссворд решён! 🏆",
     g_tug:"Перетягивание каната", g_tug_d:"Битва 2 команд: верный ответ тянет канат на вашу сторону!", tug_t1:"Синяя команда", tug_t2:"Оранжевая команда", tug_turn:"Ход: {0}", tug_win:"{0} перетянула канат и победила! 🏆", tug_pos:"Позиция: {0}",
+    g_bingo:"Бинго урока", g_bingo_d:"Найдите термин по определению на сетке 3×3 и соберите линию!", bg_win:"БИНГО! Вы собрали линию! 🏆", bg_left:"Осталось: {0}",
     editor_reuses:"Эта игра автоматически использует вопросы из существующих наборов.",
     qb_cleared:"Все вопросы разобраны!", qb_cleared_sub:"Доска очищена — отличная игра!", mem_done:"Все пары найдены!", restart_hint:"Попробуйте ещё раз",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
@@ -789,6 +803,7 @@ const I18N = {
     g_clues:"4 Clues", g_clues_d:"Guess the term using as few clues as possible", cl_len:"{0} letters", cl_open:"Reveal clue", cl_check:"Check", cl_found:"Solved (+{0})", cl_ph:"Type the term...",
     g_crossword:"Mini Crossword", g_crossword_d:"Solve an auto-generated crossword from topic terms", cw_across:"Across", cw_down:"Down", cw_check:"Check", cw_hint:"Reveal letter", cw_done:"Crossword complete! 🏆",
     g_tug:"Tug of War", g_tug_d:"2-team battle: right answers pull the rope to your side!", tug_t1:"Blue team", tug_t2:"Orange team", tug_turn:"Turn: {0}", tug_win:"{0} pulled the rope and won! 🏆", tug_pos:"Position: {0}",
+    g_bingo:"Lesson Bingo", g_bingo_d:"Find the matching term on a 3×3 grid and get 3 in a row!", bg_win:"BINGO! You completed a line! 🏆", bg_left:"Left: {0}",
     editor_reuses:"This game automatically reuses questions from your existing sets.",
     qb_cleared:"All questions done!", qb_cleared_sub:"The board is cleared — great game!", mem_done:"All pairs found!", restart_hint:"Give it another try",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
@@ -884,7 +899,8 @@ const CONTENT = {
     { id:"tower", title:"Bilim minorasi", emoji:"🧱", desc:"Qavatma-qavat minora quring" },
     { id:"clues", title:"4 imkoniyat", emoji:"🔍", desc:"Kamroq yordam bilan atamani toping" },
     { id:"crossword", title:"Mini-krossvord", emoji:"🧩", desc:"Mavzu atamalaridan krossvord yeching" },
-    { id:"tug", title:"Arqon tortish", emoji:"🪢", desc:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi" }
+    { id:"tug", title:"Arqon tortish", emoji:"🪢", desc:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi" },
+    { id:"bingo", title:"Dars bingosi", emoji:"🎯", desc:"Ta'rifga mos atamani 3×3 jadvaldan topib, bir qator yig'ing" }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -1021,14 +1037,15 @@ const GEM_SVG = {
   tower:'<rect x="5" y="16" width="14" height="4" rx="1"/><rect x="6" y="10" width="12" height="4" rx="1"/><rect x="8" y="4" width="8" height="4" rx="1"/>',
   clues:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>',
   crossword:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="15" y="9" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/>',
-  tug:'<path d="M2 12h20"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M5 9l-3 3 3 3M19 9l3 3-3 3"/>'
+  tug:'<path d="M2 12h20"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M5 9l-3 3 3 3M19 9l3 3-3 3"/>',
+  bingo:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>'
 };
 function gem(id, size){
   if(GEM_SVG[id]) return `<span class="ico-wrap" style="width:${size}px;height:${size}px;display:inline-flex;align-items:center;justify-content:center"><svg width="${Math.round(size*.72)}" height="${Math.round(size*.72)}" viewBox="0 0 24 24" fill="none" stroke="var(--icon,#fff)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GEM_SVG[id]}</svg></span>`;
   const u = `url(icons/${id}.png)`;
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
-const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16', tug:'#dc2626' };
+const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16', tug:'#dc2626', bingo:'#059669' };
 const subjTitle = id => t('s_'+id);
 /* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
 const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
@@ -1875,7 +1892,7 @@ function renderGame(){
     <div id="editor-root"></div>`);
   refreshGame();
 }
-const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword, tug:renderTug };
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword, tug:renderTug, bingo:renderBingo };
 function refreshGame(){
   const root = document.getElementById('game-root'); if(!root) return;
   GAME_RENDER[state.game](root, state.subject);
@@ -2802,6 +2819,58 @@ function snAnswer(subjectId, choice){
   }
   SN.roll = null; SN.idx++;
   snTimer = setTimeout(()=>drawSnakes(subjectId), 1100);
+}
+
+/* ================= BINGO (Dars bingosi) ================= */
+let BG = null;
+const BG_LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function renderBingo(root, subjectId){
+  const pairs = getGameData(subjectId, 'memory');
+  const pool = (pairs || []).filter(p=>p && p.term && p.def).sort(()=>Math.random()-0.5).slice(0, 9);
+  if(pool.length < 3){ root.innerHTML = emptyState(); return; }
+  const order = pool.map((_,i)=>i).sort(()=>Math.random()-0.5);
+  BG = { cells: pool.map(p=>({...p, hit:false})), order, idx:0, won:false };
+  drawBingo(subjectId);
+}
+function drawBingo(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !BG) return;
+  const full = BG.cells.length === 9;
+  const lineWon = full && BG_LINES.some(l=>l.every(i=>BG.cells[i].hit));
+  const allWon = BG.cells.every(c=>c.hit);
+  if(lineWon || allWon){
+    award(150);
+    root.innerHTML = `<div class="bg-wrap">
+      <div class="bg-grid">${BG.cells.map(c=>`<div class="bg-cell ${c.hit?'hit':''}">${c.hit?'✓ ':''}${esc(c.term)}</div>`).join('')}</div>
+      ${winScreen(t('bg_win'), '')}
+      <div style="text-align:center"><button type="button" class="btn" onclick="renderBingo(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>
+    </div>`;
+    return;
+  }
+  const curIdx = BG.order[BG.idx];
+  const cur = BG.cells[curIdx];
+  const left = BG.order.length - BG.idx;
+  root.innerHTML = `<div class="bg-wrap">
+    <div style="font-size:13px;font-weight:700;opacity:.75">${t('bg_left', left)}</div>
+    <div class="bg-clue">${esc(cur.def)}</div>
+    <div class="bg-grid" style="${full?'':'grid-template-columns:repeat(auto-fit,minmax(140px,1fr))'}">
+      ${BG.cells.map((c,i)=>`<button type="button" class="bg-cell ${c.hit?'hit':''}" data-bi="${i}" ${c.hit?'disabled':''} onclick="bingoTap('${subjectId}',${i})">${c.hit?'✓ ':''}${esc(c.term)}</button>`).join('')}
+    </div>
+    <div class="feedback" id="bg-fb" aria-live="polite"></div>
+  </div>`;
+}
+function bingoTap(subjectId, i){
+  if(!BG) return;
+  const curIdx = BG.order[BG.idx];
+  const btn = document.querySelector(`.bg-cell[data-bi="${i}"]`);
+  if(i === curIdx){
+    sfxCorrect();
+    BG.cells[i].hit = true;
+    BG.idx++;
+    drawBingo(subjectId);
+  } else {
+    sfxWrong();
+    if(btn){ btn.classList.add('bad'); setTimeout(()=>btn.classList.remove('bad'), 450); }
+  }
 }
 
 /* ================= TUG OF WAR (Arqon tortish) ================= */
