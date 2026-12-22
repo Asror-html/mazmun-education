@@ -254,6 +254,19 @@
   .duel-btns button:active{transform:scale(.95);}
   html[data-theme="light"] .duel-side{background:rgba(255,255,255,.65);}
 
+  /* ---------- TUG OF WAR (Arqon tortish) ---------- */
+  .tug-wrap{max-width:780px;margin:0 auto;}
+  .tug-heads{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:800;margin-bottom:10px;}
+  .tug-track{position:relative;height:44px;border-radius:999px;background:linear-gradient(90deg,rgba(59,130,246,.32) 0%,rgba(255,255,255,.08) 50%,rgba(253,125,0,.32) 100%);border:1px solid rgba(255,255,255,.18);overflow:hidden;margin-bottom:18px;}
+  html[data-theme="light"] .tug-track{background:linear-gradient(90deg,rgba(59,130,246,.22) 0%,rgba(15,23,42,.06) 50%,rgba(253,125,0,.22) 100%);border-color:rgba(15,23,42,.12);}
+  .tug-rope{position:absolute;top:50%;left:0;right:0;height:8px;transform:translateY(-50%);background:repeating-linear-gradient(45deg,#d97706 0 10px,#f59e0b 10px 20px);opacity:.9;}
+  .tug-mid{position:absolute;top:0;bottom:0;left:50%;width:2px;background:rgba(255,255,255,.5);transform:translateX(-50%);}
+  .tug-knot{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid #ef4444;box-shadow:0 4px 14px rgba(0,0,0,.35);transform:translate(-50%,-50%);transition:left .38s cubic-bezier(.22,1,.36,1);}
+  .tug-zone{position:absolute;top:0;bottom:0;width:12px;}
+  .tug-zone.left{left:0;background:#3b82f6;}
+  .tug-zone.right{right:0;background:#fd7d00;}
+  .tug-pips{display:flex;justify-content:center;gap:6px;margin:-8px 0 16px;font-size:13px;font-weight:700;opacity:.8;}
+
   /* ---------- KNOWLEDGE TOWER (Bilim minorasi) ---------- */
   .tw-wrap{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap;max-width:780px;margin:0 auto;}
   .tw-stack{width:170px;min-height:240px;display:flex;flex-direction:column-reverse;gap:6px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
@@ -272,13 +285,13 @@
 
   /* ---------- MINI CROSSWORD (Krossvord) ---------- */
   .cw-wrap{display:flex;gap:24px;align-items:flex-start;justify-content:center;flex-wrap:wrap;}
-  .cw-grid{display:grid;gap:4px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
-  .cw-cell{width:34px;height:34px;position:relative;}
-  .cw-cell input{width:100%;height:100%;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff;text-align:center;font-size:16px;font-weight:800;text-transform:uppercase;padding:0;}
+  .cw-grid{display:grid;gap:5px;padding:14px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
+  .cw-cell{width:48px;height:48px;position:relative;}
+  .cw-cell input{width:100%;height:100%;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff;text-align:center;font-size:24px;font-weight:800;text-transform:uppercase;padding:0;}
   .cw-cell input.ok{background:rgba(45,212,191,.35);border-color:#2dd4bf;}
   .cw-cell input.bad{background:rgba(255,138,154,.35);border-color:#ff8a9a;}
-  .cw-num{position:absolute;top:2px;left:4px;font-size:9px;font-weight:800;opacity:.85;pointer-events:none;}
-  .cw-clues{max-width:340px;display:flex;flex-direction:column;gap:8px;font-size:14px;}
+  .cw-num{position:absolute;top:2px;left:5px;font-size:12px;font-weight:800;opacity:.85;pointer-events:none;}
+  .cw-clues{max-width:440px;display:flex;flex-direction:column;gap:10px;font-size:18px;line-height:1.4;}
   html[data-theme="light"] .cw-grid{background:rgba(1,49,131,.06);border-color:rgba(1,49,131,.15);}
   html[data-theme="light"] .cw-cell input{background:#fff;color:var(--text);border-color:rgba(1,49,131,.28);}
 
@@ -596,7 +609,7 @@
   /* ---------- Select styling ---------- */
   .form-row select{-webkit-appearance:none;appearance:none;padding-right:46px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 20px center;}
   .form-row select option{background:#0b2466;color:#fff;padding:10px 14px;}
-  html[data-theme="light"] .form-row select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%230a1f5c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E");}
+  html[data-theme="light"] .form-row select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%230a1f5c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 20px center;}
   html[data-theme="light"] .form-row select option{background:#fff7ef;color:#0a1f5c;}
   /* ---------- Inner pages: book cards, empty states ---------- */
   .card.book{position:relative;overflow:hidden;padding-top:30px;gap:14px;}
@@ -605,6 +618,18 @@
   .card.book .btn{width:100%;}
   .card.book .chip{margin:0;}
   .empty{border:1.5px dashed var(--glass-line);border-radius:28px;background:var(--glass-soft);}
+
+  /* Motion: staggered card entrance + icon wiggle */
+  @keyframes cardIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+  @keyframes iconWiggle{0%,100%{transform:rotate(0)}30%{transform:rotate(-7deg) scale(1.06)}65%{transform:rotate(5deg) scale(1.06)}}
+  .grid>.card,.hero-wrap,.hero{animation:cardIn .42s cubic-bezier(.23,1,.32,1) both}
+  .grid>.card:nth-child(2){animation-delay:.04s}.grid>.card:nth-child(3){animation-delay:.08s}.grid>.card:nth-child(4){animation-delay:.12s}.grid>.card:nth-child(5){animation-delay:.16s}.grid>.card:nth-child(6){animation-delay:.2s}.grid>.card:nth-child(n+7){animation-delay:.24s}
+  @media(hover:hover){.card:hover .g-tile svg,.card:hover>svg:first-child,.hero:hover>svg:first-child{animation:iconWiggle .6s ease-in-out}}
+  @media (prefers-reduced-motion:reduce){.grid>.card,.hero-wrap,.hero,.card:hover svg{animation:none !important}}
+
+  .diff{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 12px;font-weight:700;font-size:14px;color:var(--muted,#6b7280)}
+  .diff button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--glass-line);background:var(--glass-soft);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+  .diff button.on{background:#fd7d00;border-color:#fd7d00;color:#fff}
 </style>
 </head>
 <body>
@@ -657,6 +682,7 @@ const I18N = {
     g_tower:"Bilim minorasi", g_tower_d:"Qavatma-qavat minora quring — ballni saqlang yoki xavf qiling!", tw_bank:"Ballni saqlash (+{0})", tw_floor:"{0}-qavat · Bank: {1}", tw_boom:"Minora quladi! 💥",
     g_clues:"4 imkoniyat", g_clues_d:"Kamroq yordam ochib, atamani toping", cl_len:"{0} ta harf", cl_open:"Yordamni ochish", cl_check:"Tekshirish", cl_found:"Topildi (+{0})", cl_ph:"Atamani yozing...",
     g_crossword:"Mini-krossvord", g_crossword_d:"Mavzu atamalaridan krossvord yeching", cw_across:"Gorizontal", cw_down:"Vertikal", cw_check:"Tekshirish", cw_hint:"Harf ochish", cw_done:"Krossvord yechildi! 🏆",
+    g_tug:"Arqon tortish", g_tug_d:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi!", tug_t1:"Ko'k jamoa", tug_t2:"To'q sariq jamoa", tug_turn:"Navbat: {0}", tug_win:"{0} arqonni tortib yutdi! 🏆", tug_pos:"Pozitsiya: {0}",
     editor_reuses:"Bu o'yin mavjud savollardan avtomatik foydalanadi.",
     qb_cleared:"Barcha savollar tugadi!", qb_cleared_sub:"Doska tozalandi — zo'r o'ynadingiz!", mem_done:"Barcha juftliklar topildi!", restart_hint:"Yana bir bor urinib ko'ring",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
@@ -672,7 +698,7 @@ const I18N = {
     tab_students:"O'quvchilar", st_all:"Hammasi", st_search:"Ism bo'yicha qidirish", st_import:"Excel'dan yuklash", st_export:"Excel'ga yuklab olish", st_export_class:"Sinfni yuklab olish", st_count:"{0} ta o'quvchi", st_none:"O'quvchilar hali yuklanmagan. Excel faylini yuklang.",
     st_name:"F.I.SH.", st_class:"Sinf", st_birth:"Tug'ilgan sana", st_gender:"Jins", st_m:"Erkak", st_f:"Ayol", st_add:"O'quvchi qo'shish", st_del_confirm:"O'quvchini o'chirasizmi?",
     imp_title:"Yuklashni tasdiqlang", imp_found:"Topildi: {0} ta o'quvchi, {1} ta sinf", imp_errors:"Xato qatorlar: {0}", imp_confirm:"Yuklash", imp_cancel:"Bekor qilish", imp_done:"Qo'shildi: {0}, takrorlanganlar o'tkazib yuborildi: {1}", imp_bad_file:"Faylni o'qib bo'lmadi yoki ustunlar topilmadi (F.I.SH., Sinf)", imp_working:"Yuklanmoqda...",
-    nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", cont_btn:"Davom ettirish", cont_lbl:"Davom eting", subjects_h:"Fanlar",
+    nav_home:"Bosh sahifa", nav_games:"O'yinlar", nav_books:"Kitoblar", home_title:"Xush kelibsiz", home_sub:"Fanni tanlang yoki o'yinni davom ettiring.", recent_title:"So'nggi o'yinlar", cont_btn:"Davom ettirish", diff_l:"Qiyinlik", diff_easy:"Oson", diff_mid:"O'rta", diff_hard:"Qiyin", cont_lbl:"Davom eting", subjects_h:"Fanlar",
     hub_title:"Qaysi o'yinni o'ynaymiz?", hub_sub:"O'yinni tanlang, keyin fanni belgilang.", hub_pick_subject:"Fanni tanlang", allbooks_title:"Barcha kitoblar", allbooks_sub:"Fanlar bo'yicha guruhlangan kitob va mavzular.", allbooks_empty:"Hali kitob qo'shilmagan", allbooks_empty_sub:"Kitobni fan sahifasidan qo'shing: Bosh sahifa → fan.", books_n:"{0} ta",
     dlg_ok:"Tushunarli", dlg_yes:"Ha, o'chirish", dlg_no:"Bekor qilish", dlg_notice:"Diqqat",
     pack_label:"Tayyor savollar to'plami", pack_none:"— Yo'q (umumiy savollar)", pack_badge:"Tayyor savollar",
@@ -709,6 +735,7 @@ const I18N = {
     g_tower:"Башня знаний", g_tower_d:"Стройте башню этаж за этажом — заберите баллы или рискните!", tw_bank:"Забрать (+{0})", tw_floor:"Этаж {0} · Банк: {1}", tw_boom:"Башня рухнула! 💥",
     g_clues:"4 подсказки", g_clues_d:"Угадайте термин, открыв минимум подсказок", cl_len:"Букв: {0}", cl_open:"Открыть подсказку", cl_check:"Проверить", cl_found:"Угадано (+{0})", cl_ph:"Введите термин...",
     g_crossword:"Мини-кроссворд", g_crossword_d:"Решите кроссворд по терминам темы", cw_across:"По горизонтали", cw_down:"По вертикали", cw_check:"Проверить", cw_hint:"Открыть букву", cw_done:"Кроссворд решён! 🏆",
+    g_tug:"Перетягивание каната", g_tug_d:"Битва 2 команд: верный ответ тянет канат на вашу сторону!", tug_t1:"Синяя команда", tug_t2:"Оранжевая команда", tug_turn:"Ход: {0}", tug_win:"{0} перетянула канат и победила! 🏆", tug_pos:"Позиция: {0}",
     editor_reuses:"Эта игра автоматически использует вопросы из существующих наборов.",
     qb_cleared:"Все вопросы разобраны!", qb_cleared_sub:"Доска очищена — отличная игра!", mem_done:"Все пары найдены!", restart_hint:"Попробуйте ещё раз",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
@@ -724,7 +751,7 @@ const I18N = {
     tab_students:"Ученики", st_all:"Все", st_search:"Поиск по ФИО", st_import:"Загрузить из Excel", st_export:"Скачать в Excel", st_export_class:"Скачать класс", st_count:"Учеников: {0}", st_none:"Ученики ещё не загружены. Загрузите файл Excel.",
     st_name:"ФИО", st_class:"Класс", st_birth:"Дата рождения", st_gender:"Пол", st_m:"Мужской", st_f:"Женский", st_add:"Добавить ученика", st_del_confirm:"Удалить ученика?",
     imp_title:"Подтвердите загрузку", imp_found:"Найдено: {0} учеников, {1} классов", imp_errors:"Строк с ошибками: {0}", imp_confirm:"Загрузить", imp_cancel:"Отмена", imp_done:"Добавлено: {0}, дубликатов пропущено: {1}", imp_bad_file:"Не удалось прочитать файл или не найдены колонки (ФИО, Класс)", imp_working:"Загрузка...",
-    nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", cont_btn:"Продолжить", cont_lbl:"Продолжайте", subjects_h:"Предметы",
+    nav_home:"Главная", nav_games:"Игры", nav_books:"Книги", home_title:"Добро пожаловать", home_sub:"Выберите предмет или продолжите игру.", recent_title:"Недавние игры", cont_btn:"Продолжить", diff_l:"Сложность", diff_easy:"Легко", diff_mid:"Средне", diff_hard:"Сложно", cont_lbl:"Продолжайте", subjects_h:"Предметы",
     hub_title:"Во что играем?", hub_sub:"Выберите игру, затем предмет.", hub_pick_subject:"Выберите предмет", allbooks_title:"Все книги", allbooks_sub:"Книги и темы, сгруппированные по предметам.", allbooks_empty:"Книги ещё не добавлены", allbooks_empty_sub:"Добавьте книгу на странице предмета: Главная → предмет.", books_n:"{0} шт.",
     dlg_ok:"Понятно", dlg_yes:"Да, удалить", dlg_no:"Отмена", dlg_notice:"Внимание",
     pack_label:"Готовый набор вопросов", pack_none:"— Нет (общие вопросы)", pack_badge:"Готовые вопросы",
@@ -761,6 +788,7 @@ const I18N = {
     g_tower:"Knowledge Tower", g_tower_d:"Stack floors with right answers — bank points or risk it!", tw_bank:"Bank (+{0})", tw_floor:"Floor {0} · Bank: {1}", tw_boom:"Tower collapsed! 💥",
     g_clues:"4 Clues", g_clues_d:"Guess the term using as few clues as possible", cl_len:"{0} letters", cl_open:"Reveal clue", cl_check:"Check", cl_found:"Solved (+{0})", cl_ph:"Type the term...",
     g_crossword:"Mini Crossword", g_crossword_d:"Solve an auto-generated crossword from topic terms", cw_across:"Across", cw_down:"Down", cw_check:"Check", cw_hint:"Reveal letter", cw_done:"Crossword complete! 🏆",
+    g_tug:"Tug of War", g_tug_d:"2-team battle: right answers pull the rope to your side!", tug_t1:"Blue team", tug_t2:"Orange team", tug_turn:"Turn: {0}", tug_win:"{0} pulled the rope and won! 🏆", tug_pos:"Position: {0}",
     editor_reuses:"This game automatically reuses questions from your existing sets.",
     qb_cleared:"All questions done!", qb_cleared_sub:"The board is cleared — great game!", mem_done:"All pairs found!", restart_hint:"Give it another try",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
@@ -776,7 +804,7 @@ const I18N = {
     tab_students:"Students", st_all:"All", st_search:"Search by name", st_import:"Import from Excel", st_export:"Download as Excel", st_export_class:"Download class", st_count:"{0} students", st_none:"No students yet. Import an Excel file.",
     st_name:"Full name", st_class:"Class", st_birth:"Date of birth", st_gender:"Gender", st_m:"Male", st_f:"Female", st_add:"Add student", st_del_confirm:"Delete this student?",
     imp_title:"Confirm import", imp_found:"Found: {0} students, {1} classes", imp_errors:"Rows with errors: {0}", imp_confirm:"Import", imp_cancel:"Cancel", imp_done:"Added: {0}, duplicates skipped: {1}", imp_bad_file:"Could not read the file or find the columns (Full name, Class)", imp_working:"Importing...",
-    nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", cont_btn:"Continue", cont_lbl:"Pick up where you left off", subjects_h:"Subjects",
+    nav_home:"Home", nav_games:"Games", nav_books:"Books", home_title:"Welcome", home_sub:"Pick a subject or continue a game.", recent_title:"Recent games", cont_btn:"Continue", diff_l:"Difficulty", diff_easy:"Easy", diff_mid:"Medium", diff_hard:"Hard", cont_lbl:"Pick up where you left off", subjects_h:"Subjects",
     hub_title:"What shall we play?", hub_sub:"Choose a game, then a subject.", hub_pick_subject:"Choose a subject", allbooks_title:"All books", allbooks_sub:"Books and topics grouped by subject.", allbooks_empty:"No books added yet", allbooks_empty_sub:"Add a book on a subject page: Home → subject.", books_n:"{0}",
     dlg_ok:"Got it", dlg_yes:"Yes, delete", dlg_no:"Cancel", dlg_notice:"Notice",
     pack_label:"Ready-made question set", pack_none:"— None (general questions)", pack_badge:"Ready questions",
@@ -855,7 +883,8 @@ const CONTENT = {
     { id:"duel", title:"Tezkor duel", emoji:"⚡", desc:"1 ga 1 tezlik bellashuvi" },
     { id:"tower", title:"Bilim minorasi", emoji:"🧱", desc:"Qavatma-qavat minora quring" },
     { id:"clues", title:"4 imkoniyat", emoji:"🔍", desc:"Kamroq yordam bilan atamani toping" },
-    { id:"crossword", title:"Mini-krossvord", emoji:"🧩", desc:"Mavzu atamalaridan krossvord yeching" }
+    { id:"crossword", title:"Mini-krossvord", emoji:"🧩", desc:"Mavzu atamalaridan krossvord yeching" },
+    { id:"tug", title:"Arqon tortish", emoji:"🪢", desc:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi" }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -991,14 +1020,15 @@ const GEM_SVG = {
   duel:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
   tower:'<rect x="5" y="16" width="14" height="4" rx="1"/><rect x="6" y="10" width="12" height="4" rx="1"/><rect x="8" y="4" width="8" height="4" rx="1"/>',
   clues:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>',
-  crossword:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="15" y="9" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/>'
+  crossword:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="15" y="9" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/>',
+  tug:'<path d="M2 12h20"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M5 9l-3 3 3 3M19 9l3 3-3 3"/>'
 };
 function gem(id, size){
   if(GEM_SVG[id]) return `<span class="ico-wrap" style="width:${size}px;height:${size}px;display:inline-flex;align-items:center;justify-content:center"><svg width="${Math.round(size*.72)}" height="${Math.round(size*.72)}" viewBox="0 0 24 24" fill="none" stroke="var(--icon,#fff)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GEM_SVG[id]}</svg></span>`;
   const u = `url(icons/${id}.png)`;
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
-const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16' };
+const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16', tug:'#dc2626' };
 const subjTitle = id => t('s_'+id);
 /* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
 const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
@@ -1840,11 +1870,12 @@ function renderGame(){
     ${crumbs(parts)}
     <div class="page-head"><h1>${t('g_'+gid)}</h1><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn ghost" onclick="togglePresent()">${document.body.classList.contains('present') ? t('exit_fullscreen') : t('fullscreen')}</button><button type="button" class="btn ghost" onclick="${back}">${t('back_games')}</button></div></div>
     <div id="teams-bar">${teamsBar()}</div>
+    ${diffBar()}
     <div id="game-root"></div>
     <div id="editor-root"></div>`);
   refreshGame();
 }
-const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword };
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword, tug:renderTug };
 function refreshGame(){
   const root = document.getElementById('game-root'); if(!root) return;
   GAME_RENDER[state.game](root, state.subject);
@@ -1956,8 +1987,14 @@ function popFx(el){ if(!el) return; el.classList.remove('pop-correct'); void el.
 function shakeFx(el){ if(!el) return; el.classList.remove('shake-wrong'); void el.offsetWidth; el.classList.add('shake-wrong'); }
 /* ---------- Taymer-bar: savolga bosim qo'shadi ---------- */
 let GTIMERS = {};
-function timerBarHTML(id, seconds){ return `<div class="gtimer"><div class="gtimer-fill" id="${id}" style="transition-duration:${seconds}s"></div></div>`; }
+const DIFF_MUL = {easy:1.5, mid:1, hard:0.6};
+function diffKey(){ const d = localStorage.getItem("otp_diff"); return DIFF_MUL[d] ? d : "mid"; }
+function diffSecs(sec){ return Math.max(3, Math.round(sec * DIFF_MUL[diffKey()])); }
+function setDiff(d){ localStorage.setItem("otp_diff", d); render(); }
+function diffBar(){ const cur = diffKey(); return `<div class="diff" role="group" aria-label="${t("diff_l")}"><span>${t("diff_l")}</span>${["easy","mid","hard"].map(k=>`<button type="button" class="${k===cur?"on":""}" aria-pressed="${k===cur}" onclick="setDiff('${k}')">${t("diff_"+k)}</button>`).join("")}</div>`; }
+function timerBarHTML(id, seconds){ seconds = diffSecs(seconds); return `<div class="gtimer"><div class="gtimer-fill" id="${id}" style="transition-duration:${seconds}s"></div></div>`; }
 function startTimerBar(id, seconds, onExpire){
+  seconds = diffSecs(seconds);
   clearTimeout(GTIMERS[id]);
   const el = document.getElementById(id); if(!el) return;
   el.classList.remove('warn','danger');
@@ -2767,6 +2804,60 @@ function snAnswer(subjectId, choice){
   snTimer = setTimeout(()=>drawSnakes(subjectId), 1100);
 }
 
+/* ================= TUG OF WAR (Arqon tortish) ================= */
+let TUG = null, tugTimer = null;
+const TUG_MAX = 4;
+function renderTug(root, subjectId){
+  clearTimeout(tugTimer);
+  const qs = getGameData(subjectId, 'tfrush');
+  if(!qs || !qs.length){ root.innerHTML = emptyState(); return; }
+  TUG = { qs: qs.slice().sort(()=>Math.random()-0.5), idx:0, pos:0, turn:1, busy:false };
+  drawTug(subjectId);
+}
+function drawTug(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !TUG) return;
+  if(Math.abs(TUG.pos) >= TUG_MAX){
+    const winner = TUG.pos <= -TUG_MAX ? t('tug_t1') : t('tug_t2');
+    const pct = TUG.pos <= -TUG_MAX ? 4 : 96;
+    root.innerHTML = `<div class="tug-wrap">
+      <div class="tug-heads"><span>🔵 ${t('tug_t1')}</span><span>${t('tug_t2')} 🟠</span></div>
+      <div class="tug-track"><div class="tug-zone left"></div><div class="tug-zone right"></div><div class="tug-rope"></div><div class="tug-mid"></div><div class="tug-knot" style="left:${pct}%"></div></div>
+      ${winScreen(t('tug_win', winner), '')}
+      <div style="text-align:center"><button type="button" class="btn" onclick="renderTug(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div>
+    </div>`;
+    return;
+  }
+  if(TUG.idx >= TUG.qs.length) TUG.idx = 0;
+  const q = TUG.qs[TUG.idx];
+  const pct = 50 + (TUG.pos / TUG_MAX) * 44;
+  const teamLabel = TUG.turn===1 ? `🔵 ${t('tug_t1')}` : `🟠 ${t('tug_t2')}`;
+  TUG.busy = false;
+  root.innerHTML = `<div class="tug-wrap">
+    <div class="tug-heads"><span>🔵 ${t('tug_t1')}</span><span>${t('tug_t2')} 🟠</span></div>
+    <div class="tug-track"><div class="tug-zone left"></div><div class="tug-zone right"></div><div class="tug-rope"></div><div class="tug-mid"></div><div class="tug-knot" style="left:${pct}%"></div></div>
+    <div class="tug-pips">${t('tug_turn', teamLabel)} · ${t('tug_pos', TUG.pos > 0 ? '+'+TUG.pos : TUG.pos)}</div>
+    ${qImg(q)}<div class="tf-question" id="tug-q" style="margin:10px 0 20px">${esc(q.q)}</div>
+    <div class="duel-btns" style="max-width:440px;margin:0 auto">
+      <button type="button" class="tf-true" onclick="tugAnswer('${subjectId}',true)">${t('t_true')}</button>
+      <button type="button" class="tf-false" onclick="tugAnswer('${subjectId}',false)">${t('t_false')}</button>
+    </div>
+    <div class="feedback" id="tug-fb" aria-live="polite"></div>
+  </div>`;
+}
+function tugAnswer(subjectId, choice){
+  if(!TUG || TUG.busy) return;
+  TUG.busy = true;
+  const q = TUG.qs[TUG.idx], ok = choice===q.a;
+  const dir = TUG.turn===1 ? -1 : 1;
+  TUG.pos += ok ? dir : -dir;
+  const fb = document.getElementById('tug-fb');
+  (ok ? sfxCorrect : sfxWrong)();
+  if(fb) fb.textContent = ok ? '✓' : '✕';
+  TUG.idx++;
+  TUG.turn = TUG.turn===1 ? 2 : 1;
+  tugTimer = setTimeout(()=>drawTug(subjectId), 750);
+}
+
 /* ================= SPEED DUEL (Tezkor duel) ================= */
 let DUEL = null, duelTimer = null;
 const DUEL_GOAL = 5;
@@ -3055,12 +3146,12 @@ function drawCrossword(subjectId, marks){
     const k = `${r}-${c}`, cell = CW.cells[k];
     if(!cell){ gridHTML += `<div></div>`; continue; }
     const cls = marks && marks[k] ? ' '+marks[k] : '';
-    gridHTML += `<div class="cw-cell">${cell.num?`<span class="cw-num">${cell.num}</span>`:''}<input maxlength="1" class="${cls}" data-k="${k}" value="${esc(cell.val)}" oninput="cwInput('${subjectId}','${k}',this.value)"></div>`;
+    gridHTML += `<div class="cw-cell">${cell.num?`<span class="cw-num">${cell.num}</span>`:''}<input maxlength="1" class="${cls}" data-k="${k}" value="${esc(cell.val)}" oninput="cwInput('${subjectId}','${k}',this.value)" onkeydown="cwKey('${k}',event)"></div>`;
   }
   const across = CW.placed.filter(p=>p.dir==='H'), down = CW.placed.filter(p=>p.dir==='V');
   root.innerHTML = `
     <div class="cw-wrap">
-      <div class="cw-grid" style="grid-template-columns:repeat(${CW.cols},34px)">${gridHTML}</div>
+      <div class="cw-grid" style="grid-template-columns:repeat(${CW.cols},48px)">${gridHTML}</div>
       <div class="cw-clues">
         ${across.length ? `<h4>${t('cw_across')}</h4>` + across.map(p=>`<div><b>${p.num}.</b> ${esc(p.def)} (${p.w.length})</div>`).join('') : ''}
         ${down.length ? `<h4 style="margin-top:8px">${t('cw_down')}</h4>` + down.map(p=>`<div><b>${p.num}.</b> ${esc(p.def)} (${p.w.length})</div>`).join('') : ''}
@@ -3073,8 +3164,28 @@ function drawCrossword(subjectId, marks){
 }
 function cwInput(subjectId, k, v){
   if(!CW || !CW.cells[k]) return;
-  CW.cells[k].val = v.trim().toUpperCase().slice(0,1);
-  if(Object.keys(CW.cells).every(x=>CW.cells[x].val===CW.cells[x].ans)){ sfxCorrect(); drawCrossword(subjectId); }
+  const ch = v.trim().toUpperCase().slice(0,1);
+  CW.cells[k].val = ch;
+  if(Object.keys(CW.cells).every(x=>CW.cells[x].val===CW.cells[x].ans)){ sfxCorrect(); drawCrossword(subjectId); return; }
+  if(ch){
+    const [r, c] = k.split('-').map(Number);
+    const nextK = CW.cells[`${r}-${c+1}`] ? `${r}-${c+1}` : (CW.cells[`${r+1}-${c}`] ? `${r+1}-${c}` : null);
+    if(nextK){
+      const el = document.querySelector(`.cw-cell input[data-k="${nextK}"]`);
+      if(el){ el.focus(); el.select(); }
+    }
+  }
+}
+function cwKey(k, e){
+  if(!CW || e.key !== 'Backspace') return;
+  const cur = document.querySelector(`.cw-cell input[data-k="${k}"]`);
+  if(cur && cur.value) return;
+  const [r, c] = k.split('-').map(Number);
+  const prevK = CW.cells[`${r}-${c-1}`] ? `${r}-${c-1}` : (CW.cells[`${r-1}-${c}`] ? `${r-1}-${c}` : null);
+  if(prevK){
+    const el = document.querySelector(`.cw-cell input[data-k="${prevK}"]`);
+    if(el){ e.preventDefault(); el.focus(); el.select(); }
+  }
 }
 function cwCheck(subjectId){
   if(!CW) return;
