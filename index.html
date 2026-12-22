@@ -279,6 +279,18 @@
   html[data-theme="light"] .bg-cell.hit{background:rgba(16,185,129,.22);border-color:#059669;color:#065f46;}
   .bg-cell.bad{background:rgba(239,68,68,.28);border-color:#ef4444;}
 
+  /* ---------- CHRONO BATTLE (Oldinmi yoki keyinmi?) ---------- */
+  .ch-wrap{max-width:680px;margin:0 auto;text-align:center;}
+  .ch-score{font-size:15px;font-weight:800;opacity:.85;margin-bottom:14px;}
+  .ch-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px;}
+  @media (max-width:560px){.ch-cards{grid-template-columns:1fr;}}
+  .ch-card{padding:20px 18px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);display:flex;flex-direction:column;gap:8px;justify-content:center;min-height:130px;}
+  html[data-theme="light"] .ch-card{background:rgba(255,255,255,.78);border-color:rgba(1,49,131,.16);}
+  .ch-year{font-size:26px;font-weight:900;color:#fd7d00;}
+  .ch-ev{font-size:17px;font-weight:700;line-height:1.35;}
+  .ch-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+  .ch-btns .btn{min-width:170px;}
+
   /* ---------- KNOWLEDGE TOWER (Bilim minorasi) ---------- */
   .tw-wrap{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap;max-width:780px;margin:0 auto;}
   .tw-stack{width:170px;min-height:240px;display:flex;flex-direction:column-reverse;gap:6px;padding:12px;border-radius:20px;background:var(--glass-soft);border:1px solid rgba(255,255,255,.2);}
@@ -696,6 +708,7 @@ const I18N = {
     g_crossword:"Mini-krossvord", g_crossword_d:"Mavzu atamalaridan krossvord yeching", cw_across:"Gorizontal", cw_down:"Vertikal", cw_check:"Tekshirish", cw_hint:"Harf ochish", cw_done:"Krossvord yechildi! 🏆",
     g_tug:"Arqon tortish", g_tug_d:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi!", tug_t1:"Ko'k jamoa", tug_t2:"To'q sariq jamoa", tug_turn:"Navbat: {0}", tug_win:"{0} arqonni tortib yutdi! 🏆", tug_pos:"Pozitsiya: {0}",
     g_bingo:"Dars bingosi", g_bingo_d:"Ta'rifga mos atamani 3×3 jadvaldan topib, bir qator yig'ing!", bg_win:"BINGO! G'alaba qozondingiz! 🏆", bg_left:"Qoldi: {0}",
+    g_chrono:"Oldinmi yoki keyinmi?", g_chrono_d:"Yangi voqea ko'rsatilgan sanadan oldin yoki keyin bo'lganini toping", ch_earlier:"⬅ Oldin", ch_later:"Keyin ➡", ch_streak:"Seriya: {0} / {1}", ch_win:"Xrono-battl yakunlandi! 🏆",
     editor_reuses:"Bu o'yin mavjud savollardan avtomatik foydalanadi.",
     qb_cleared:"Barcha savollar tugadi!", qb_cleared_sub:"Doska tozalandi — zo'r o'ynadingiz!", mem_done:"Barcha juftliklar topildi!", restart_hint:"Yana bir bor urinib ko'ring",
     points_n:"{0} ball", show_answer:"Javobni ko'rsatish", close:"Yopish", question:"Savol", spin:"Aylantirish",
@@ -750,6 +763,7 @@ const I18N = {
     g_crossword:"Мини-кроссворд", g_crossword_d:"Решите кроссворд по терминам темы", cw_across:"По горизонтали", cw_down:"По вертикали", cw_check:"Проверить", cw_hint:"Открыть букву", cw_done:"Кроссворд решён! 🏆",
     g_tug:"Перетягивание каната", g_tug_d:"Битва 2 команд: верный ответ тянет канат на вашу сторону!", tug_t1:"Синяя команда", tug_t2:"Оранжевая команда", tug_turn:"Ход: {0}", tug_win:"{0} перетянула канат и победила! 🏆", tug_pos:"Позиция: {0}",
     g_bingo:"Бинго урока", g_bingo_d:"Найдите термин по определению на сетке 3×3 и соберите линию!", bg_win:"БИНГО! Вы собрали линию! 🏆", bg_left:"Осталось: {0}",
+    g_chrono:"Раньше или позже?", g_chrono_d:"Определите, произошло ли событие раньше или позже указанной даты", ch_earlier:"⬅ Раньше", ch_later:"Позже ➡", ch_streak:"Серия: {0} / {1}", ch_win:"Хроно-баттл завершён! 🏆",
     editor_reuses:"Эта игра автоматически использует вопросы из существующих наборов.",
     qb_cleared:"Все вопросы разобраны!", qb_cleared_sub:"Доска очищена — отличная игра!", mem_done:"Все пары найдены!", restart_hint:"Попробуйте ещё раз",
     points_n:"{0} баллов", show_answer:"Показать ответ", close:"Закрыть", question:"Вопрос", spin:"Крутить",
@@ -804,6 +818,7 @@ const I18N = {
     g_crossword:"Mini Crossword", g_crossword_d:"Solve an auto-generated crossword from topic terms", cw_across:"Across", cw_down:"Down", cw_check:"Check", cw_hint:"Reveal letter", cw_done:"Crossword complete! 🏆",
     g_tug:"Tug of War", g_tug_d:"2-team battle: right answers pull the rope to your side!", tug_t1:"Blue team", tug_t2:"Orange team", tug_turn:"Turn: {0}", tug_win:"{0} pulled the rope and won! 🏆", tug_pos:"Position: {0}",
     g_bingo:"Lesson Bingo", g_bingo_d:"Find the matching term on a 3×3 grid and get 3 in a row!", bg_win:"BINGO! You completed a line! 🏆", bg_left:"Left: {0}",
+    g_chrono:"Earlier or Later?", g_chrono_d:"Guess whether the new event happened before or after the reference year", ch_earlier:"⬅ Earlier", ch_later:"Later ➡", ch_streak:"Streak: {0} / {1}", ch_win:"Chrono Battle complete! 🏆",
     editor_reuses:"This game automatically reuses questions from your existing sets.",
     qb_cleared:"All questions done!", qb_cleared_sub:"The board is cleared — great game!", mem_done:"All pairs found!", restart_hint:"Give it another try",
     points_n:"{0} points", show_answer:"Show answer", close:"Close", question:"Question", spin:"Spin",
@@ -900,7 +915,8 @@ const CONTENT = {
     { id:"clues", title:"4 imkoniyat", emoji:"🔍", desc:"Kamroq yordam bilan atamani toping" },
     { id:"crossword", title:"Mini-krossvord", emoji:"🧩", desc:"Mavzu atamalaridan krossvord yeching" },
     { id:"tug", title:"Arqon tortish", emoji:"🪢", desc:"2 jamoa bellashuvi: to'g'ri javob arqonni o'z tomoningizga tortadi" },
-    { id:"bingo", title:"Dars bingosi", emoji:"🎯", desc:"Ta'rifga mos atamani 3×3 jadvaldan topib, bir qator yig'ing" }
+    { id:"bingo", title:"Dars bingosi", emoji:"🎯", desc:"Ta'rifga mos atamani 3×3 jadvaldan topib, bir qator yig'ing" },
+    { id:"chrono", title:"Oldinmi yoki keyinmi?", emoji:"⏱️", desc:"Yangi voqea ko'rsatilgan sanadan oldin yoki keyin bo'lganini toping", only:["tarix"] }
   ],
 
   /* Har bir fan uchun namuna (demo) ma'lumotlar.
@@ -1038,14 +1054,15 @@ const GEM_SVG = {
   clues:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>',
   crossword:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/><rect x="15" y="9" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/>',
   tug:'<path d="M2 12h20"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M5 9l-3 3 3 3M19 9l3 3-3 3"/>',
-  bingo:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>'
+  bingo:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>',
+  chrono:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'
 };
 function gem(id, size){
   if(GEM_SVG[id]) return `<span class="ico-wrap" style="width:${size}px;height:${size}px;display:inline-flex;align-items:center;justify-content:center"><svg width="${Math.round(size*.72)}" height="${Math.round(size*.72)}" viewBox="0 0 24 24" fill="none" stroke="var(--icon,#fff)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GEM_SVG[id]}</svg></span>`;
   const u = `url(icons/${id}.png)`;
   return `<span class="ico-wrap" style="width:${size}px;height:${size}px"><span class="ico" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat"></span></span>`;
 }
-const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16', tug:'#dc2626', bingo:'#059669' };
+const GAME_COLOR = { quizbattle:'#3b82f6', wheel:'#f59e0b', memory:'#8b5cf6', tfrush:'#eab308', timeline:'#14b8a6', hangman:'#64748b', race:'#ef4444', millionaire:'#6366f1', scramble:'#ec4899', bomb:'#f97316', snakes:'#10b981', duel:'#06b6d4', tower:'#a16207', clues:'#0ea5e9', crossword:'#84cc16', tug:'#dc2626', bingo:'#059669', chrono:'#0284c7' };
 const subjTitle = id => t('s_'+id);
 /* Savol rasmi: { q, a, img:"assets/q/..." } — rasm bo'lmasa hech narsa chiqmaydi */
 const qImg = it => it && it.img ? `<img class="q-img" src="${esc(it.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
@@ -1892,7 +1909,7 @@ function renderGame(){
     <div id="editor-root"></div>`);
   refreshGame();
 }
-const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword, tug:renderTug, bingo:renderBingo };
+const GAME_RENDER = { quizbattle:renderQuizBattle, wheel:renderWheel, memory:renderMemory, tfrush:renderTFRush, timeline:renderTimeline, hangman:renderHangman, race:renderRace, millionaire:renderMillionaire, scramble:renderScramble, bomb:renderBomb, snakes:renderSnakes, duel:renderDuel, tower:renderTower, clues:renderClues, crossword:renderCrossword, tug:renderTug, bingo:renderBingo, chrono:renderChrono };
 function refreshGame(){
   const root = document.getElementById('game-root'); if(!root) return;
   GAME_RENDER[state.game](root, state.subject);
@@ -2819,6 +2836,56 @@ function snAnswer(subjectId, choice){
   }
   SN.roll = null; SN.idx++;
   snTimer = setTimeout(()=>drawSnakes(subjectId), 1100);
+}
+
+/* ================= CHRONO BATTLE (Oldinmi yoki keyinmi?) ================= */
+let CH = null, chTimer = null;
+const CH_GOAL = 7;
+function renderChrono(root, subjectId){
+  clearTimeout(chTimer);
+  const items = (getGameData(subjectId, 'timeline') || []).filter(x=>x && x.event && typeof x.year === 'number');
+  if(items.length < 2){ root.innerHTML = emptyState(); return; }
+  const pool = items.slice().sort(()=>Math.random()-0.5);
+  CH = { pool, idx:1, ref:pool[0], streak:0, busy:false };
+  drawChrono(subjectId);
+}
+function drawChrono(subjectId){
+  const root = document.getElementById('game-root'); if(!root || !CH) return;
+  if(CH.streak >= CH_GOAL){
+    award(150);
+    root.innerHTML = `<div class="ch-wrap">${winScreen(t('ch_win'), '')}
+      <div style="text-align:center"><button type="button" class="btn" onclick="renderChrono(document.getElementById('game-root'),'${subjectId}')">${t('restart')}</button></div></div>`;
+    return;
+  }
+  if(CH.idx >= CH.pool.length) CH.idx = 0;
+  let cur = CH.pool[CH.idx];
+  if(cur.year === CH.ref.year){ CH.idx = (CH.idx + 1) % CH.pool.length; cur = CH.pool[CH.idx]; }
+  CH.cur = cur; CH.busy = false;
+  root.innerHTML = `<div class="ch-wrap">
+    <div class="ch-score">${t('ch_streak', CH.streak, CH_GOAL)}</div>
+    <div class="ch-cards">
+      <div class="ch-card"><div class="ch-year">${fmtYear(CH.ref.year)}</div><div class="ch-ev">${esc(CH.ref.event)}</div></div>
+      <div class="ch-card"><div class="ch-year" id="ch-ny">?</div><div class="ch-ev">${esc(cur.event)}</div></div>
+    </div>
+    <div class="ch-btns">
+      <button type="button" class="btn ghost" onclick="chronoPick('${subjectId}',-1)">${t('ch_earlier')}</button>
+      <button type="button" class="btn" onclick="chronoPick('${subjectId}',1)">${t('ch_later')}</button>
+    </div>
+    <div class="feedback" id="ch-fb" aria-live="polite"></div>
+  </div>`;
+}
+function chronoPick(subjectId, dir){
+  if(!CH || CH.busy) return;
+  CH.busy = true;
+  const ok = dir === -1 ? (CH.cur.year < CH.ref.year) : (CH.cur.year > CH.ref.year);
+  const ny = document.getElementById('ch-ny'), fb = document.getElementById('ch-fb');
+  if(ny) ny.textContent = fmtYear(CH.cur.year);
+  (ok ? sfxCorrect : sfxWrong)();
+  if(fb) fb.textContent = ok ? '✓' : '✕';
+  if(ok) CH.streak++; else CH.streak = 0;
+  CH.ref = CH.cur;
+  CH.idx++;
+  chTimer = setTimeout(()=>drawChrono(subjectId), 900);
 }
 
 /* ================= BINGO (Dars bingosi) ================= */
