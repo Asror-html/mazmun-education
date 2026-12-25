@@ -683,7 +683,7 @@ const I18N = {
     brand_h:"Darsni o'yinga aylantiring", brand_p:"Har bir kitob va mavzu uchun tayyor o'yinlar: Bilimlar Jangi, Omad g'ildiragi va boshqalar.", for_teachers:"O'qituvchilar uchun",
     login_title:"O'qituvchi kirishi", signup_title:"Ro'yxatdan o'tish", email:"Email", password:"Parol",
     login:"Kirish", signup:"Ro'yxatdan o'tish", no_account:"Hali hisobingiz yo'qmi?", have_account:"Hisobingiz bormi?", logout:"Chiqish",
-    err_empty:"Email va parolni kiriting", err_short:"Parol kamida 6 belgidan iborat bo'lishi kerak", err_creds:"Email yoki parol noto'g'ri",
+    err_empty:"Email va parolni kiriting", err_network:"Server ishga tushmoqda yoki internet uzildi. 1–2 daqiqa kutib, qayta urinib ko'ring.", err_short:"Parol kamida 6 belgidan iborat bo'lishi kerak", err_creds:"Email yoki parol noto'g'ri",
     err_registered:"Bu email allaqachon ro'yxatdan o'tgan", err_confirm:"Avval emailingizni tasdiqlang", signup_ok:"Ro'yxatdan o'tish muvaffaqiyatli! Emailingizni tasdiqlang va kiring.",
     nav_subjects:"Fanlar", subjects_title:"Qaysi fanni o'rganamiz?", subjects_sub:"Fanni tanlang, kitobni oching va o'yin orqali mavzuni mustahkamlang.",
     s_math:"Matematika", s_adabiyot:"Adabiyot", s_tarix:"Tarix", s_ingliz:"Ingliz tili", s_biologiya:"Biologiya", s_geografiya:"Geografiya", s_astronomiya:"Astronomiya",
@@ -738,7 +738,7 @@ const I18N = {
     brand_h:"Превратите урок в игру", brand_p:"Готовые игры для каждой книги и темы: «Битва знаний», «Колесо удачи» и другие.", for_teachers:"Для учителей",
     login_title:"Вход для учителя", signup_title:"Регистрация", email:"Email", password:"Пароль",
     login:"Войти", signup:"Зарегистрироваться", no_account:"Ещё нет аккаунта?", have_account:"Уже есть аккаунт?", logout:"Выйти",
-    err_empty:"Введите email и пароль", err_short:"Пароль должен содержать не менее 6 символов", err_creds:"Неверный email или пароль",
+    err_empty:"Введите email и пароль", err_network:"Сервер запускается или нет связи. Подождите 1–2 минуты и попробуйте снова.", err_short:"Пароль должен содержать не менее 6 символов", err_creds:"Неверный email или пароль",
     err_registered:"Этот email уже зарегистрирован", err_confirm:"Сначала подтвердите email", signup_ok:"Регистрация прошла успешно! Подтвердите email и войдите.",
     nav_subjects:"Предметы", subjects_title:"Какой предмет изучаем?", subjects_sub:"Выберите предмет, откройте книгу и закрепите тему в игре.",
     s_math:"Математика", s_adabiyot:"Литература", s_tarix:"История", s_ingliz:"Английский язык", s_biologiya:"Биология", s_geografiya:"География", s_astronomiya:"Астрономия",
@@ -793,7 +793,7 @@ const I18N = {
     brand_h:"Turn every lesson into a game", brand_p:"Ready-made games for every book and topic: Quiz Battle, Wheel of Fortune and more.", for_teachers:"For teachers",
     login_title:"Teacher sign in", signup_title:"Create account", email:"Email", password:"Password",
     login:"Sign in", signup:"Sign up", no_account:"Don't have an account yet?", have_account:"Already have an account?", logout:"Sign out",
-    err_empty:"Enter your email and password", err_short:"Password must be at least 6 characters", err_creds:"Incorrect email or password",
+    err_empty:"Enter your email and password", err_network:"Server is waking up or connection failed. Wait 1–2 minutes and try again.", err_short:"Password must be at least 6 characters", err_creds:"Incorrect email or password",
     err_registered:"This email is already registered", err_confirm:"Please confirm your email first", signup_ok:"Signed up successfully! Confirm your email, then sign in.",
     nav_subjects:"Subjects", subjects_title:"Which subject shall we study?", subjects_sub:"Pick a subject, open a book and reinforce the topic with a game.",
     s_math:"Mathematics", s_adabiyot:"Literature", s_tarix:"History", s_ingliz:"English", s_biologiya:"Biology", s_geografiya:"Geography", s_astronomiya:"Astronomy",
@@ -1383,6 +1383,7 @@ function renderLogin(){
 }
 function toggleAuthMode(){ authMode = authMode==='login' ? 'signup' : 'login'; renderLogin(); }
 function authError(msg){
+  if(/failed to fetch|networkerror|fetch failed|load failed/i.test(msg)) return t('err_network');
   if(/invalid login credentials/i.test(msg)) return t('err_creds');
   if(/already registered/i.test(msg)) return t('err_registered');
   if(/email not confirmed/i.test(msg)) return t('err_confirm');
@@ -1395,16 +1396,20 @@ async function submitAuth(e){
   const errEl = document.getElementById('auth-error');
   errEl.className = 'msg-err'; errEl.textContent = '';
   if(!email || !password){ errEl.textContent = t('err_empty'); return false; }
-  if(authMode==='login'){
-    const { data, error } = await sb.auth.signInWithPassword({ email, password });
-    if(error){ errEl.textContent = authError(error.message); return false; }
-    currentUser = data.user; await afterLogin();
-  } else {
-    if(password.length < 6){ errEl.textContent = t('err_short'); return false; }
-    const { data, error } = await sb.auth.signUp({ email, password });
-    if(error){ errEl.textContent = authError(error.message); return false; }
-    if(data.session){ currentUser = data.user; await afterLogin(); }
-    else { errEl.className = 'msg-err msg-ok'; errEl.textContent = t('signup_ok'); }
+  try {
+    if(authMode==='login'){
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if(error){ errEl.textContent = authError(error.message); return false; }
+      currentUser = data.user; await afterLogin();
+    } else {
+      if(password.length < 6){ errEl.textContent = t('err_short'); return false; }
+      const { data, error } = await sb.auth.signUp({ email, password });
+      if(error){ errEl.textContent = authError(error.message); return false; }
+      if(data.session){ currentUser = data.user; await afterLogin(); }
+      else { errEl.className = 'msg-err msg-ok'; errEl.textContent = t('signup_ok'); }
+    }
+  } catch(err) {
+    errEl.textContent = authError(err && err.message ? err.message : 'Failed to fetch');
   }
   return false;
 }
