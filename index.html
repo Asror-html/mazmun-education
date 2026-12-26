@@ -683,7 +683,7 @@ const I18N = {
     brand_h:"Darsni o'yinga aylantiring", brand_p:"Har bir kitob va mavzu uchun tayyor o'yinlar: Bilimlar Jangi, Omad g'ildiragi va boshqalar.", for_teachers:"O'qituvchilar uchun",
     login_title:"O'qituvchi kirishi", signup_title:"Ro'yxatdan o'tish", email:"Email", password:"Parol",
     login:"Kirish", signup:"Ro'yxatdan o'tish", no_account:"Hali hisobingiz yo'qmi?", have_account:"Hisobingiz bormi?", logout:"Chiqish",
-    err_empty:"Email va parolni kiriting", err_network:"Server ishga tushmoqda yoki internet uzildi. 1–2 daqiqa kutib, qayta urinib ko'ring.", err_short:"Parol kamida 6 belgidan iborat bo'lishi kerak", rand_game:"Tasodifiy o'yin", err_creds:"Email yoki parol noto'g'ri",
+    err_empty:"Email va parolni kiriting", err_network:"Server ishga tushmoqda yoki internet uzildi. 1–2 daqiqa kutib, qayta urinib ko'ring.", err_short:"Parol kamida 6 belgidan iborat bo'lishi kerak", rand_game:"Tasodifiy o'yin", search_ph:"O'yin qidirish...", err_creds:"Email yoki parol noto'g'ri",
     err_registered:"Bu email allaqachon ro'yxatdan o'tgan", err_confirm:"Avval emailingizni tasdiqlang", signup_ok:"Ro'yxatdan o'tish muvaffaqiyatli! Emailingizni tasdiqlang va kiring.",
     nav_subjects:"Fanlar", subjects_title:"Qaysi fanni o'rganamiz?", subjects_sub:"Fanni tanlang, kitobni oching va o'yin orqali mavzuni mustahkamlang.",
     s_math:"Matematika", s_adabiyot:"Adabiyot", s_tarix:"Tarix", s_ingliz:"Ingliz tili", s_biologiya:"Biologiya", s_geografiya:"Geografiya", s_astronomiya:"Astronomiya",
@@ -738,7 +738,7 @@ const I18N = {
     brand_h:"Превратите урок в игру", brand_p:"Готовые игры для каждой книги и темы: «Битва знаний», «Колесо удачи» и другие.", for_teachers:"Для учителей",
     login_title:"Вход для учителя", signup_title:"Регистрация", email:"Email", password:"Пароль",
     login:"Войти", signup:"Зарегистрироваться", no_account:"Ещё нет аккаунта?", have_account:"Уже есть аккаунт?", logout:"Выйти",
-    err_empty:"Введите email и пароль", err_network:"Сервер запускается или нет связи. Подождите 1–2 минуты и попробуйте снова.", err_short:"Пароль должен содержать не менее 6 символов", rand_game:"Случайная игра", err_creds:"Неверный email или пароль",
+    err_empty:"Введите email и пароль", err_network:"Сервер запускается или нет связи. Подождите 1–2 минуты и попробуйте снова.", err_short:"Пароль должен содержать не менее 6 символов", rand_game:"Случайная игра", search_ph:"Поиск игры...", err_creds:"Неверный email или пароль",
     err_registered:"Этот email уже зарегистрирован", err_confirm:"Сначала подтвердите email", signup_ok:"Регистрация прошла успешно! Подтвердите email и войдите.",
     nav_subjects:"Предметы", subjects_title:"Какой предмет изучаем?", subjects_sub:"Выберите предмет, откройте книгу и закрепите тему в игре.",
     s_math:"Математика", s_adabiyot:"Литература", s_tarix:"История", s_ingliz:"Английский язык", s_biologiya:"Биология", s_geografiya:"География", s_astronomiya:"Астрономия",
@@ -793,7 +793,7 @@ const I18N = {
     brand_h:"Turn every lesson into a game", brand_p:"Ready-made games for every book and topic: Quiz Battle, Wheel of Fortune and more.", for_teachers:"For teachers",
     login_title:"Teacher sign in", signup_title:"Create account", email:"Email", password:"Password",
     login:"Sign in", signup:"Sign up", no_account:"Don't have an account yet?", have_account:"Already have an account?", logout:"Sign out",
-    err_empty:"Enter your email and password", err_network:"Server is waking up or connection failed. Wait 1–2 minutes and try again.", err_short:"Password must be at least 6 characters", rand_game:"Random game", err_creds:"Incorrect email or password",
+    err_empty:"Enter your email and password", err_network:"Server is waking up or connection failed. Wait 1–2 minutes and try again.", err_short:"Password must be at least 6 characters", rand_game:"Random game", search_ph:"Search games...", err_creds:"Incorrect email or password",
     err_registered:"This email is already registered", err_confirm:"Please confirm your email first", signup_ok:"Signed up successfully! Confirm your email, then sign in.",
     nav_subjects:"Subjects", subjects_title:"Which subject shall we study?", subjects_sub:"Pick a subject, open a book and reinforce the topic with a game.",
     s_math:"Mathematics", s_adabiyot:"Literature", s_tarix:"History", s_ingliz:"English", s_biologiya:"Biology", s_geografiya:"Geography", s_astronomiya:"Astronomy",
@@ -1734,10 +1734,20 @@ function renderHome(){
         </button>`; }).join('')}
     </div></section>`);
 }
+function filterGamesHub(q){
+  const term = q.trim().toLowerCase();
+  document.querySelectorAll('#hub-grid .card').forEach(card=>{
+    const txt = card.textContent.toLowerCase();
+    card.style.display = !term || txt.includes(term) ? '' : 'none';
+  });
+}
 function renderGamesHub(){
   app.innerHTML = shell(`
-    <div><h1 style="font-size:36px;font-weight:800">${t('hub_title')}</h1><p class="sub" style="margin-top:8px">${t('hub_sub')}</p></div>
-    <section class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap">
+      <div><h1 style="font-size:36px;font-weight:800">${t('hub_title')}</h1><p class="sub" style="margin-top:8px">${t('hub_sub')}</p></div>
+      <div class="form-row" style="margin:0;min-width:240px;max-width:340px;flex:1"><input type="search" placeholder="🔍 ${esc(t('search_ph'))}" oninput="filterGamesHub(this.value)" aria-label="${esc(t('search_ph'))}"></div>
+    </div>
+    <section class="grid" id="hub-grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
       ${CONTENT.games.map(g=>`<button type="button" class="card" onclick="hubPick('${g.id}')"><span class="g-tile" style="--gc:${GAME_COLOR[g.id]||'#3b82f6'}">${gem(g.id,44)}</span><span><h3>${t('g_'+g.id)}</h3><p>${t('g_'+g.id+'_d')}</p></span></button>`).join('')}
     </section>`);
 }
