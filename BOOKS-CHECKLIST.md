@@ -7,19 +7,19 @@
 Загрузите PDF с тем же названием, чтобы книга и пакет совпали.
 
 ### Тарих (История)
-- [ ] 5-sinf · Tarixdan hikoyalar
-- [ ] 6-sinf · Qadimgi dunyo tarixi
-- [ ] 7-sinf · O'zbekiston tarixi (IV–XVI asrlar)
-- [ ] 8-sinf · O'zbekiston tarixi (XIII-XV asrlar)
-- [ ] 8-sinf · Jahon tarixi (XIII-XV asrlar)
-- [ ] 9-sinf · O'zbekiston tarixi (XVI-XIX asrlar)
-- [ ] 9-sinf · Jahon tarixi (Yangi davr)
+- [x] 5-sinf · Tarixdan hikoyalar
+- [x] 6-sinf · Qadimgi dunyo tarixi
+- [x] 7-sinf · O'zbekiston tarixi (IV–XVI asrlar)
+- [x] 8-sinf · O'zbekiston tarixi (XIII-XV asrlar)
+- [x] 8-sinf · Jahon tarixi (XIII-XV asrlar)
+- [x] 9-sinf · O'zbekiston tarixi (XVI-XIX asrlar)
+- [x] 9-sinf · Jahon tarixi (Yangi davr)
 
 ### Geografiya
-- [ ] 7-sinf · Materiklar va okeanlar
+- [x] 7-sinf · Materiklar va okeanlar
 
 ### Astronomiya
-- [ ] 11-sinf · Astronomiya
+- [x] 11-sinf · Astronomiya
 
 ## 2. Предметы без пакетов (список книг нужно определить)
 Впишите книги, по которым хотите делать игры, и отметьте загрузку.
